@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:30:25.773749+00:00",
+  "updated": "2026-12-08T12:14:10.803846+00:00",
   "assets": [
     {
       "symbol": "AAPL",
@@ -20,9 +20,9 @@
       "eps": 8.98,
       "dividendYield": 0.31,
       "beta": 1.07,
-      "sma50": 344.52,
-      "sma200": 306.61,
-      "rsi": 46.9,
+      "sma50": 344.69,
+      "sma200": 307.03,
+      "rsi": 50.9,
       "signal": "COMPRA",
       "signalScore": 41,
       "signalReasons": [
@@ -30,23 +30,22 @@
         "Precio sobre SMA200 (tendencia larga alcista)",
         "Golden cross (SMA50 > SMA200)",
         "MACD bajo señal (momentum bajista)",
-        "RSI 47: neutral"
+        "RSI 51: neutral"
       ],
       "quant": {
-        "volAnnual": 25.02,
-        "sharpe": 1.02,
-        "sortino": 1.5,
+        "volAnnual": 24.99,
+        "sharpe": 1.06,
+        "sortino": 1.56,
         "maxDrawdown": -12.71,
         "var95": -2.14,
-        "ret1m": -0.97,
-        "ret3m": 8.18,
-        "ret1y": 24.9,
-        "macd": -1.091,
+        "ret1m": 1.61,
+        "ret3m": 10.6,
+        "ret1y": 26.19,
+        "macd": -1.017,
         "macdState": "bajista",
-        "bollPctB": 19.6
+        "bollPctB": 36.7
       },
       "spark": [
-        336.38,
         340.71,
         341.01,
         342.7,
@@ -85,7 +84,8 @@
         351.19,
         350.95,
         346.85,
-        345.87
+        345.87,
+        349.46
       ],
       "currency": "USD"
     },
@@ -108,9 +108,9 @@
       "eps": 0.91,
       "dividendYield": 0.0,
       "beta": 1.71,
-      "sma50": 382.28,
-      "sma200": 381.15,
-      "rsi": 56.6,
+      "sma50": 382.2,
+      "sma200": 380.94,
+      "rsi": 43.1,
       "signal": "MANTENER",
       "signalScore": -15,
       "signalReasons": [
@@ -118,23 +118,22 @@
         "Precio bajo SMA200 (tendencia larga bajista)",
         "Golden cross (SMA50 > SMA200)",
         "MACD sobre señal (momentum alcista)",
-        "RSI 57: neutral"
+        "RSI 43: neutral"
       ],
       "quant": {
-        "volAnnual": 47.47,
-        "sharpe": 0.09,
-        "sortino": 0.13,
+        "volAnnual": 48.51,
+        "sharpe": -0.12,
+        "sortino": -0.17,
         "maxDrawdown": -39.1,
-        "var95": -4.17,
-        "ret1m": 6.61,
-        "ret3m": 15.98,
-        "ret1y": -6.58,
-        "macd": 4.078,
+        "var95": -4.57,
+        "ret1m": 7.11,
+        "ret3m": -0.01,
+        "ret1y": -16.26,
+        "macd": 0.424,
         "macdState": "alcista",
-        "bollPctB": 74.5
+        "bollPctB": 21.7
       },
       "spark": [
-        382.7,
         378.03,
         375.23,
         367.16,
@@ -173,7 +172,8 @@
         424.46,
         424.59,
         424.76,
-        410.65
+        410.65,
+        368.12
       ],
       "currency": "USD"
     },
@@ -194,11 +194,11 @@
       "pe": 14.06,
       "forwardPe": 7.88,
       "eps": 9.31,
-      "dividendYield": 0.72,
+      "dividendYield": 0.76,
       "beta": 2.32,
-      "sma50": 194.41,
-      "sma200": 201.22,
-      "rsi": 34.6,
+      "sma50": 192.54,
+      "sma200": 200.93,
+      "rsi": 31.9,
       "signal": "VENTA",
       "signalScore": -41,
       "signalReasons": [
@@ -206,23 +206,22 @@
         "Precio bajo SMA200 (tendencia larga bajista)",
         "Death cross (SMA50 < SMA200)",
         "MACD sobre señal (momentum alcista)",
-        "RSI 35: neutral"
+        "RSI 32: neutral"
       ],
       "quant": {
-        "volAnnual": 53.09,
-        "sharpe": -0.29,
-        "sortino": -0.47,
+        "volAnnual": 53.29,
+        "sharpe": -0.4,
+        "sortino": -0.64,
         "maxDrawdown": -47.53,
-        "var95": -4.4,
-        "ret1m": -30.53,
-        "ret3m": -39.58,
-        "ret1y": -24.9,
-        "macd": 1.145,
+        "var95": -4.42,
+        "ret1m": -27.82,
+        "ret3m": -41.87,
+        "ret1y": -29.19,
+        "macd": 0.328,
         "macdState": "alcista",
-        "bollPctB": 16.4
+        "bollPctB": 4.5
       },
       "spark": [
-        228.91,
         225.96,
         228.16,
         220.95,
@@ -261,7 +260,8 @@
         156.42,
         151.72,
         150.57,
-        138.81
+        138.81,
+        130.87
       ],
       "currency": "USD"
     },
@@ -269,21 +269,21 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "type": "crypto",
-      "price": 46853.0,
-      "change": 741.2,
-      "changePct": 1.55,
-      "dayHigh": 48702.0,
+      "price": 47873.0,
+      "change": 590.4,
+      "changePct": 1.11,
+      "dayHigh": 48213.0,
       "dayLow": 46159.0,
       "week52High": 126080.0,
       "week52Low": 67.81,
-      "volume": 49339390412,
-      "marketCap": 942682574718,
-      "circulatingSupply": 20119925.0,
+      "volume": 38734702186,
+      "marketCap": 963332498703,
+      "circulatingSupply": 20122709.375,
       "ath": 126080.0,
-      "athChangePct": -62.84,
-      "sma50": 67761.36,
-      "sma200": 70417.52,
-      "rsi": 25.0,
+      "athChangePct": -62.03,
+      "sma50": 67782.14,
+      "sma200": 70422.71,
+      "rsi": 27.0,
       "signal": "VENTA",
       "signalScore": -40,
       "signalReasons": [
@@ -291,20 +291,20 @@
         "Precio bajo SMA200 (tendencia larga bajista)",
         "Death cross (SMA50 < SMA200)",
         "MACD bajo señal (momentum bajista)",
-        "RSI 25: sobreventa"
+        "RSI 27: sobreventa"
       ],
       "quant": {
         "volAnnual": 39.57,
-        "sharpe": -0.95,
-        "sortino": -1.26,
+        "sharpe": -0.91,
+        "sortino": -1.21,
         "maxDrawdown": -55.58,
         "var95": -3.85,
-        "ret1m": -27.84,
-        "ret3m": -45.26,
-        "ret1y": -48.33,
-        "macd": -779.427,
+        "ret1m": -26.24,
+        "ret3m": -44.04,
+        "ret1y": -47.19,
+        "macd": -713.116,
         "macdState": "bajista",
-        "bollPctB": 12.7
+        "bollPctB": 16.3
       },
       "spark": [
         77275.05,
@@ -346,7 +346,7 @@
         43042.39,
         46403.46,
         47418.04,
-        46824.89
+        47863.96
       ],
       "currency": "USD"
     },
@@ -354,42 +354,42 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "type": "crypto",
-      "price": 1433.17,
-      "change": 3.09,
-      "changePct": 0.15,
-      "dayHigh": 1515.68,
-      "dayLow": 1430.86,
+      "price": 1456.34,
+      "change": -14.99,
+      "changePct": -1.1,
+      "dayHigh": 1481.2,
+      "dayLow": 1424.56,
       "week52High": 4946.05,
       "week52Low": 0.432979,
-      "volume": 14743771003,
-      "marketCap": 175251284129,
-      "circulatingSupply": 122282198.3174373,
+      "volume": 11725260988,
+      "marketCap": 178089168857,
+      "circulatingSupply": 122285142.33425221,
       "ath": 4946.05,
-      "athChangePct": -71.02,
-      "sma50": 1950.97,
-      "sma200": 2071.58,
-      "rsi": 28.5,
+      "athChangePct": -70.56,
+      "sma50": 1951.43,
+      "sma200": 2071.69,
+      "rsi": 30.4,
       "signal": "VENTA",
-      "signalScore": -40,
+      "signalScore": -65,
       "signalReasons": [
         "Precio bajo SMA50 (tendencia corta bajista)",
         "Precio bajo SMA200 (tendencia larga bajista)",
         "Death cross (SMA50 < SMA200)",
         "MACD bajo señal (momentum bajista)",
-        "RSI 29: sobreventa"
+        "RSI 30: neutral"
       ],
       "quant": {
-        "volAnnual": 50.97,
-        "sharpe": -0.8,
-        "sortino": -1.12,
+        "volAnnual": 50.98,
+        "sharpe": -0.78,
+        "sortino": -1.09,
         "maxDrawdown": -60.36,
         "var95": -4.99,
-        "ret1m": -21.41,
-        "ret3m": -46.88,
-        "ret1y": -54.14,
-        "macd": -3.928,
+        "ret1m": -20.14,
+        "ret3m": -46.03,
+        "ret1y": -53.4,
+        "macd": -2.453,
         "macdState": "bajista",
-        "bollPctB": 13.7
+        "bollPctB": 17.8
       },
       "spark": [
         2242.5,
@@ -431,7 +431,7 @@
         1328.51,
         1431.28,
         1443.47,
-        1432.62
+        1455.74
       ],
       "currency": "USD"
     }

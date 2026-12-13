@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:14:47.693984+00:00",
+  "updated": "2026-12-13T16:00:01.881477+00:00",
   "assets": [
     {
       "symbol": "AAPL",
@@ -13,7 +13,7 @@
       "dayLow": 338.17,
       "week52High": 360.83,
       "week52Low": 243.42,
-      "volume": 40734396,
+      "volume": 41328814,
       "marketCap": 4921323159552,
       "pe": 37.71,
       "forwardPe": 32.03,
@@ -189,7 +189,7 @@
       "dayLow": 123.88,
       "week52High": 243.37,
       "week52Low": 123.88,
-      "volume": 271591579,
+      "volume": 273731713,
       "marketCap": 3060719943680,
       "pe": 13.7,
       "forwardPe": 7.66,
@@ -269,21 +269,21 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "type": "crypto",
-      "price": 47884.0,
-      "change": 453.9,
-      "changePct": 0.94,
-      "dayHigh": 48218.0,
-      "dayLow": 47369.0,
+      "price": 47814.0,
+      "change": -276.92,
+      "changePct": -0.56,
+      "dayHigh": 48652.0,
+      "dayLow": 47432.0,
       "week52High": 126080.0,
       "week52Low": 67.81,
-      "volume": 16635758298,
-      "marketCap": 963645070344,
-      "circulatingSupply": 20124387.5,
+      "volume": 17492352088,
+      "marketCap": 962225584119,
+      "circulatingSupply": 20124390.625,
       "ath": 126080.0,
-      "athChangePct": -62.02,
-      "sma50": 64360.99,
-      "sma200": 69714.07,
-      "rsi": 33.0,
+      "athChangePct": -62.08,
+      "sma50": 64359.56,
+      "sma200": 69713.71,
+      "rsi": 32.8,
       "signal": "VENTA",
       "signalScore": -41,
       "signalReasons": [
@@ -294,17 +294,17 @@
         "RSI 33: neutral"
       ],
       "quant": {
-        "volAnnual": 40.29,
+        "volAnnual": 40.28,
         "sharpe": -0.88,
         "sortino": -1.17,
         "maxDrawdown": -55.58,
         "var95": -3.87,
-        "ret1m": -21.72,
-        "ret3m": -42.78,
-        "ret1y": -46.94,
-        "macd": 233.032,
+        "ret1m": -21.83,
+        "ret3m": -42.87,
+        "ret1y": -47.02,
+        "macd": 228.476,
         "macdState": "alcista",
-        "bollPctB": 30.0
+        "bollPctB": 29.7
       },
       "spark": [
         80442.71,
@@ -346,7 +346,7 @@
         46899.54,
         46947.14,
         47613.85,
-        47887.62
+        47816.22
       ],
       "currency": "USD"
     },
@@ -354,21 +354,21 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "type": "crypto",
-      "price": 1466.72,
-      "change": 10.8,
-      "changePct": 0.72,
-      "dayHigh": 1475.91,
+      "price": 1481.31,
+      "change": 9.14,
+      "changePct": 0.63,
+      "dayHigh": 1494.23,
       "dayLow": 1452.9,
       "week52High": 4946.05,
       "week52Low": 0.432979,
-      "volume": 4710238634,
-      "marketCap": 179374670440,
-      "circulatingSupply": 122296604.30582263,
+      "volume": 6270048180,
+      "marketCap": 181163582939,
+      "circulatingSupply": 122299599.62347218,
       "ath": 4946.05,
-      "athChangePct": -70.35,
-      "sma50": 1856.6,
-      "sma200": 2056.12,
-      "rsi": 35.7,
+      "athChangePct": -70.05,
+      "sma50": 1856.89,
+      "sma200": 2056.19,
+      "rsi": 37.3,
       "signal": "VENTA",
       "signalScore": -41,
       "signalReasons": [
@@ -376,20 +376,20 @@
         "Precio bajo SMA200 (tendencia larga bajista)",
         "Death cross (SMA50 < SMA200)",
         "MACD sobre señal (momentum alcista)",
-        "RSI 36: neutral"
+        "RSI 37: neutral"
       ],
       "quant": {
-        "volAnnual": 50.86,
-        "sharpe": -0.77,
-        "sortino": -1.07,
+        "volAnnual": 50.87,
+        "sharpe": -0.75,
+        "sortino": -1.05,
         "maxDrawdown": -60.36,
         "var95": -4.99,
-        "ret1m": -14.79,
-        "ret3m": -42.12,
-        "ret1y": -52.91,
-        "macd": 14.871,
+        "ret1m": -13.97,
+        "ret3m": -41.56,
+        "ret1y": -52.46,
+        "macd": 15.777,
         "macdState": "alcista",
-        "bollPctB": 32.4
+        "bollPctB": 35.2
       },
       "spark": [
         2423.08,
@@ -431,7 +431,7 @@
         1448.65,
         1449.09,
         1458.02,
-        1466.94
+        1481.13
       ],
       "currency": "USD"
     }

@@ -1,42 +1,1619 @@
 {
-  "updated": "2026-12-19T06:52:42.898684+00:00",
+  "updated": "2026-12-19T12:50:04.783906+00:00",
   "categories": [
     {
       "key": "tech",
       "label": "Big 7 / Tecnología",
-      "items": []
+      "items": [
+        {
+          "title": "Acciones de Tesla, hoy: suben con fuerza un 4,60% hasta 393,33 dólares",
+          "source": "The Officer",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOajdOSldKNWsydHh3V09OTFBGUkFCblMxSU5VNVA5dWV5SXN3VExzZzlnbHp5SDMxTWhhX1VvOEZhUFhaWXpEaWdaeWZ3U2ROVEtwcjhJMUJidWVzOHNlTTZFTVdBanVMdjQ5ZGpzMk1WSGQwWnpSQ2hjVzdaTTY1dGVFLTUtLTlhT29GVTBiMkhBZw?oc=5",
+          "ts": 1797645900000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "TSLA",
+              "name": "Tesla",
+              "pct": 3.2,
+              "dir": 1
+            }
+          ],
+          "category": "tech"
+        },
+        {
+          "title": "Acciones de Amazon hoy: suben un 1,91% hasta 264,38 dólares",
+          "source": "The Officer",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUFczWkFuTGp4NjB4aG1GNWhYS1B5SGVHU0ZRMzlLVVZqTGpCUFNRUzc3RWk4WTE3WUdXTlh4TFpoRkNaTmhOQW9mUTVib0ZRRmlQcFJYMG9YcFlJSUlzZ2ZpTy1VVEtCSjRRRld6cU1CdEJjdkxLMTlPcThHSllnTFZWcng?oc=5",
+          "ts": 1797638100000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "AMZN",
+              "name": "Amazon",
+              "pct": 1.7,
+              "dir": 1
+            }
+          ],
+          "category": "tech"
+        },
+        {
+          "title": "Acciones de Microsoft hoy: suben un 2,95% hasta 452,15 dólares",
+          "source": "The Officer",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZTZ6YXU5cFVfRGM2LU8xWVh6d0lIZ2NaWXN6OHYwdXBGRzRqQWVQc3FXdC1YdkFob0hNMnBnZ1g4dlhMaW9SWlVxamF0cnc0M1RBaVBiZlNTRDNkeUlWNFhZQlc0blVqTlRSd0lEcFFhMk5sZlJZZWh6cWdnX0RIME5SdjR1aFJO?oc=5",
+          "ts": 1797636000000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "MSFT",
+              "name": "Microsoft",
+              "pct": 1.4,
+              "dir": 1
+            }
+          ],
+          "category": "tech"
+        },
+        {
+          "title": "Acciones de Nvidia hoy: suben un 2,50% hasta 141,22 dólares",
+          "source": "The Officer",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONFp5Q3pHWlZ2TktrRXNueWdBQ25uYlZHMzlVd2hxZHhvZGROeDBwRUNHWE9xU21CMVlVYjc5eUdJQzkyQzVKYkFZSXEtR3BhM3R2dDB1dUNvRzhuSUhEdGE5N2d0SHgzdU1fcFVFRmtpSjRIN1lDWnYwMUVBZXdfYmJaMkw?oc=5",
+          "ts": 1797632169000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": 3.1,
+              "dir": 1
+            }
+          ],
+          "category": "tech"
+        },
+        {
+          "title": "¿Por qué las acciones de Apple suben hoy?",
+          "source": "Investing.com México - Finanzas, Bolsa y Forex",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb1BkZzdmS2hhalVaUy1KY2tzYUpnclZLSi01c3pPdzRIYnpsWVNSaHl1MUY1WVRDVG52VnBHSk9xTkdjazF4WXl5WV9wYzAxZkZTOC1WYjFuU1c4WHhrcGJETjNTdHdBMTk3VHJjZW1uSl9RNm9sRlB6SnZRTEhXRnZULWZyc0VKTXRqdXdIZ3VlR2g0WGpQY1ozTGg0Z1hQckE?oc=5",
+          "ts": 1797621089000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "AAPL",
+              "name": "Apple",
+              "pct": 1.4,
+              "dir": 1
+            }
+          ],
+          "category": "tech"
+        },
+        {
+          "title": "¿Por qué se disparan las acciones de Reddit pese a la incertidumbre sobre su acuerdo con Google?",
+          "source": "Benzinga España",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSWdZNXlhOFd6ZXd3cjIzMW1DUkNxLWRCSGtkTGxtZ0N0U190Ti03SDZaQlFuQ2VkSlhEZU10WUYxdmEzMHUxcVZ0MVd1bEhWRE40TU1pcDFSWkRjdE4wS2JyY3dHTVBVTWV5N1duVTFqSElpVmpRYjAtTTZkYjlseFo1aEVESzJZa1ZCSU1Dc0JJUWRRLUt2RGxIbGdESDU2Wmg0SVNORnl5QnFzZWpwdXBzWEVxVW9jblFYTVByWk10UQ?oc=5",
+          "ts": 1797613146000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "GOOGL",
+              "name": "Alphabet",
+              "pct": 1.6,
+              "dir": 1
+            }
+          ],
+          "category": "tech"
+        },
+        {
+          "title": "Costco, Apple o Visa: así son las 'Cloud 9', acciones refugio que han subido un 15,5% mientras el S&P 500 caía",
+          "source": "Finect",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUlRWOFN5NnVTUDZMbUlialVlZzV5YlJaVHRkUjd6UGJHcGlZb3JkNGY4MHVTNHhQdWdKX05YRWtyanphY0hSVkxORXpQMms1U3B5ZmR0S2MxMDlLa3RoWE9fYnhaSktfUXlKWjJnc2NoM0gtSmVvVmtnYWd2c1BFZEdlM3NIemU1Z1h4UEZFU3YyMEVRSzZFQ1RBa2FSMGF5Ukdib2d1UUx5Tm05cVJmVXRBWTc5a0xNOGZ6MTJXdEl4NWJQeFp2M29FYXQyWk5XUkNFZVRUckR6Z1RBcEV1MHJaWWNyQlp3M2VEdTBWajNhYUJIWG93NQ?oc=5",
+          "ts": 1797609600000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "AAPL",
+              "name": "Apple",
+              "pct": 0.7,
+              "dir": 1
+            },
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": 0.6,
+              "dir": 1
+            }
+          ],
+          "category": "tech"
+        },
+        {
+          "title": "Acciones de Nvidia: Lutnick declara, ¿qué les espera a Huang y a NVDA?",
+          "source": "Invezz",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTTExWEhfa2RHWEpSTWlXVFZtMGswbFZNclJlNWRoZFotWThWdmxua3lURlZic29WX1RYZHVWNkplUGhaUVdqN0xUc0k1LXBwN2lMOWJETHF3MFlpTFFVUFNxODlRNVF3QVVuQjAtRmVPSjJMZ0ptU0U1MFBFNFFCU2VZTmowSGs0M0ZJb3dHNmRGN2kyQ1pFSTJkRzJ6Z2dnR0E5bU1QQVNDX3EyY2c?oc=5",
+          "ts": 1797608866000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": 1.5,
+              "dir": 1
+            }
+          ],
+          "category": "tech"
+        },
+        {
+          "title": "Acciones de valor favoritas de JPMorgan para 2027: Microsoft, Broadcom, CVS y más",
+          "source": "Invezz",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaTFDYzVYMS16b2swTU4zblpEbXBDZ0lGWUczOGhKakVFdGMzaV9ZRU9pNnZRTm13b192TEFEbjFDU0FPSHFMNGcyc3dmbndBNXhTSURKZkw0WHM4U3owemRrZnZ6SEExWlY4Yjd3VllOVlVtd0c2c0RJbDN1VnBHdXE4VkIzV3JMTzhtM1Ewc0dodW9tcXlFWXRsUTItM1lSSnYyTGJNU21ib0ZtckpBZHQ5bS1ydmp3Wl93amx3?oc=5",
+          "ts": 1797602680000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "AVGO",
+              "name": "Broadcom",
+              "pct": 1.1,
+              "dir": 1
+            },
+            {
+              "sym": "MSFT",
+              "name": "Microsoft",
+              "pct": 0.7,
+              "dir": 1
+            }
+          ],
+          "category": "tech"
+        },
+        {
+          "title": "Aproximadamente 40 legisladores poseen hasta $62 millones en acciones de Nvidia.",
+          "source": "Quartz",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaGRpejNaUi0tX3dUb3dDX09KTWJrWmxqSXJlRUxUMEdSdDRvSTVzMVBxVTJiXzNsU1Q2WTBXMy1FTFBKR2VJdWQ3LTQwZjZfYWpNQng0MXV4dVYyaG8tLVZIVE94M192STNndHFWcm84b0Y1ZWo4U3Z4eFhlLUlmcHBxRThoZw?oc=5",
+          "ts": 1797599487000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": 1.5,
+              "dir": 1
+            }
+          ],
+          "category": "tech"
+        }
+      ]
     },
     {
       "key": "semis",
       "label": "Semiconductores / IA",
-      "items": []
+      "items": [
+        {
+          "title": "La inteligencia artificial ayuda a Microsoft a reescribir código de Windows para reducir fallas de seguridad",
+          "source": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRV9IczhURVBINjk2VWxKY2FsVTl3T0RINDBxTmZ1S3FwVVFzQmphd2ZBeVoxZUJuNF81OGdOMDVkVGc5VVNRbF9hOFlUbEEtSDl5QVpVRUZtMHdaRmdiWXVOSkdQVnFmZThfbFZmVEd3OHFENUdYVWptVXRVMGtfWUMzSVJjdGlWaWRtcDMxcDh4UEl2RG83NHFjeHVnTHdxWHFWN0lGVnVQaXpWZ1A4RnMwd2M0VVdOcUc0R1NXRVZmaERkR2V2UFdCeHc5VzJJUHZ2Ml9UOEVOWnk0aW5RbGkwbGnSAf8BQVVfeXFMTlVfcFVtcktXa1pMSlQyTHlFT0pKTGk1aUZyZUpxMEVWNEljdlF4S041OW80LWROZ0ZrZ3RONmxpSDdWODVrcmFkaHVtYWZFTzM5bmcxUGJTOTN0TkVVT21XSTFiaHFxUGZtaHFpdy1sZi1wVGZUNG1YdG9SdHo1WVVHdHlpOHJXTWpwejJmTllDVTRNLXB4Qm5IaUx0ZmVBaUdWUzBIV0EwSFNwNTRrTl8xTzczVHgxUnIwUEF1UzJJSTBldjkwVkZkb2FPVEd1RXQ4WTFfZzVSQlVVZ241RXBmY29xenNlSHJOZ295NWJJek1tN3doOWpXdm83c0NB?oc=5",
+          "ts": 1797683880000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "SMH",
+              "name": "ETF Semiconductores",
+              "pct": 1.0,
+              "dir": 1
+            },
+            {
+              "sym": "MSFT",
+              "name": "Microsoft",
+              "pct": 0.8,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "El Gobierno catalán estrena un asistente con inteligencia artificial para detectar ciberestafas en WhatsApp e internet",
+          "source": "El Triangle",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTV9nTUJ0TDVsb09yakhfa2MyWnNJbTNSeHhjemczdDlXbDFNUk8yOVN4QjFmZjlrOWIyeERlZEpxSFl3Q3pERXZYd2FhOFJQNjVWU2k0b1hqWGJxa0k5VVNaZllXQ3hLdmUyRHU3bVktYWNVT0hRWmxNQ1ZRbGNzdTRxa3MxS1RtLXVmM19qbmVWQWNxdkZ4QzYyR2dRVXp6cXRsUFhHQUlGNkpjdEZjdzNTV1hVaDI5elJpY0pFT1lkMWtYV01XZHVPZUx4blNQeEFPcFBSQ1IxS3lrcW9kWnk0ZTU4R0llemw1dWNUeFo?oc=5",
+          "ts": 1797680929000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "META",
+              "name": "Meta",
+              "pct": 1.2,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "Cartagena contará con un laboratorio de inteligencia artificial y ciberseguridad para empresas con una inversión de 1,7 millones",
+          "source": "Cadena SER",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNGdPWUw4VUl5bjBPbk54aVVVSjVoczRkSzdVN1Y1X0w2WlQzczEtOTV5VGYzaTNWeERFY2M3ZGdRS290STViWUVINW1PdnVodU9RYXM5cmlFREpDdHdmX0VpZmFFakZ5cmVwM3htX1RIQnNxNWJkUkI2a29jRUY1aWZDekV2R2xPeEdqcVJLUFRvUHg4eVYzaXVZb0wyQVZCWHM5ZWtGUXd2MzRmUENVSlA4eThlVE9PcXZHT3dzUklWOGZhdnBHWWRDYktEamlnMFBiRjlibXFHSGFrVWgza0V5cjhYMGxJMW5EaU9LblJ2eTd5OWdlRDJnUXI5Z3FMcTNHVEcwcjJrUTlwLXfSAaICQVVfeXFMUGR5Rjl0TncwR0U0cUliTmgxRk8zTnJfQmd5eVg1QU04RVpGbFBka3Q0X0Q5YVY3VVlUb2FELW9RSU53N1IyLU10Szk0MjNtWTUwS3ZLNHliQUt4bllUSmdYa0lVZFptaUVHWjRiRmF4QU5ISktTcXg3WTNLNkdtNHpHVkk3R1JncWpzRTllUkNBdmJSZkR3enhNVElNN0kxbFRQbWtITkFrbzZ3NTgtZUlwaEo5V28yTXVUSlc1eklBR0RZT1g5NVEwcElpNHptWTFCUUFyZ3k1QmpNWndJcy1zVkJTZUJZNHAwbURRZ0hmTDB2aElmUXFPcTM3bDBINXBDT3RqMno1cmpPd1RQd2EtVG50YkJfT2R3M2tVUzRJZ1E?oc=5",
+          "ts": 1797678847000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "SMH",
+              "name": "ETF Semiconductores",
+              "pct": 1.0,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "Cerca de 100 chips de IA de Nvidia fueron robados de una fábrica de Foxconn.",
+          "source": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUkxYNENkRXZyWll6Z2xEUzg0WDh0b2dFZTR0d01nOTBuWlNyc0VOUUt5X0xXbFgzZWwtRTIxQktBX0c0dmd3c0tnMHVOVFNjLTk3bm5aUUlHUE52eHNyOEllamFnVXpya3dQTDZwTHk0UmVzcHRlVjR1bnJIX0xjdmw3QS15ams?oc=5",
+          "ts": 1797667429000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": 1.8,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "¿Por qué importa Nvidia? Es un pilar de la IA, de Wall Street y de la economía de EEUU",
+          "source": "AP News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR29zVkFJWEFZdklJU2hqUUMxa2ZRTTJkU05iam1mZm4xRlZsXzhSQ3FWS1RYb2J3cEZYa3VBc0tQdWpybzBTSlNiNEttYmtSYnY1aWpKZF9oWDFpOWEtd19ieGVadF9heHJoclhXTmc0RHlFSDdxbEdRM2tCZ0pmNk5GZnRzTHhPYlBqd3NLVGtZZy1KVUxUMm5hcGN5ZmtyWk5QVA?oc=5",
+          "ts": 1797663240000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": 1.8,
+              "dir": 1
+            },
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": 0.7,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "DeepSeek combina chips de Nvidia y Huawei, manteniendo el mismo precio.",
+          "source": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNzFqNGY4TjdWU0liZUQ4ZllHYVdJcjQyWE92NXRIZjhGWHJBZzlwY09MS1NiOFRBZGxjbk1Nb3FSZmtGQlVxVWdzS0ZLOXZwTGhDWVk0T2NJMDhDU2tERnIwLU85NUR6a0I0SzFzYkhUZ3liVDB0OXNsVTlibFhVOWc5ZDZLbkEtdnJF?oc=5",
+          "ts": 1797655155000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": 1.5,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "De los call centers a los supermercados: cómo la inteligencia artificial cambiará el empleo en RD",
+          "source": "Diario Libre",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY29wR0dNTnRDclVxdXpjMmpYdkVBMlZfMHl0dmhfQkRNam41aEY4d2VDb0Y2ajk0UllkalRUcFFHeE95VjJucmZ5dlVibGpmTkFQemxMbmJpVy1oekVhakpvbUVDMFF4X2NvR3h6aUZERjQ0cE5kdjVDUnZRa29hb1ltaktlbHlGMWZxUnJqXzJSXzdoM2w2YVlHNjlGdHpBWlBsZ0EyakxXQ3FTRVZKOV90RmpmOWhpb25F0gHAAUFVX3lxTE1pa1NZV1g4ZXhydGNjRlZjVnEyMXZOaFJoQXUtTG5CTWNkeXRHQmg3a0xoMnloMjYzcEZZcTBfUldVSGhKTzVlQmlHamR1dzV6a3ZJSEd2SWhUZXgyaHkwcGt3Xy1aX3lua3JxcGc5Tm4zMFJSSEZjWDloaFEtSTNQU3NoUWZpRzY5UjRUY3lfYW1wNUZfVnNuLXZTeGxUdlNlc2VwaUx0YktUSTBESmw3UlI0QUF0bGpSb3JtWWUwUw?oc=5",
+          "ts": 1797652860000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "SMH",
+              "name": "ETF Semiconductores",
+              "pct": 0.8,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "¿Quiénes son las figuras clave implicadas en el escándalo de Nvidia?",
+          "source": "CNN en Español",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZUp6NGxHN3ZDU2pkWDA0NTRlbjdaMnlEZUY1SFQzNzlvUnVIbzNSQzZpRldYMG4yUWFHVWNSd0RVbXp5TUJwV0l2ZjJrM3haWnRiZ2VXbnZXeWo3U05IQjZBNVpaMzFVNEZzLWZwckhaMkcxX2JzTWR2Tmg4dXBZcHhNTnRGSlNXT1hybFZ3elAxMjA?oc=5",
+          "ts": 1797643980000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": 1.5,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "La empresa de inteligencia artificial Anthropic supera por primera vez los 2 billones de dólares de capitalización bursátil.",
+          "source": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeGxXSDJ1ME1wV21peXFZR0RrQS1NM0VTdEJhN2hKb2NjV1NRbGpJb1Y0Z3JTZmhtQ2lQekhDYWRqZUdlM1FwQUI3VnVJMWlZRm91bldBNE1Ed25MWm9rdHM4Nl9oNWJwY3VKXzdDSDNIVFdOb2kyWDd1dVNrSk5SM28zazA5R2t3Zzd0Qw?oc=5",
+          "ts": 1797643315000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "SMH",
+              "name": "ETF Semiconductores",
+              "pct": 1.7,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "¿Cómo transforma la inteligencia artificial el trabajo de los equipos de ventas?",
+          "source": "ESAN Graduate School of Business",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQTlWM0M1SnZ3VDFoWmFkUXpBUDRoNWwyUDFhaVowcUxwTW1Hem5oU1JIU2FIMUswOGtnRm5fZnc4eWtKVGNtSUdQYzd4endROWh4bWN6WHNwYTZLUmNDVTV3alowRDlMSjNac0lELTg3cFRidnhxemdmRWtzNVRQYWVZTnpQazl2cHNVYWhnRG5FcWdSd2k1YTlVYzhveVFzYXVHQVp0a1FVSERvcGdGbHhsemJOVUE?oc=5",
+          "ts": 1797632522000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "SMH",
+              "name": "ETF Semiconductores",
+              "pct": 0.8,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        }
+      ]
     },
     {
       "key": "space",
       "label": "Satelital / Espacio",
-      "items": []
+      "items": [
+        {
+          "title": "El imperio de Musk empieza a tambalearse: Tesla pierde un 15% en Bolsa y SpaceX deberá financiar en solitar...",
+          "source": "OkDiario",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRWVCR0NvRllud0FybWFqSl8tcGwwaE9XR0Fubm1obFotUzBoSlV6TWYtbmRSQjFZamNmQ1FVQldWVWpqT3Q2aWN6b0FCRktYSDM5X1ZwWHd3VHROZ0J4RDYtQ1hrelUySWtrcU1uSDRUTFNTdzdKanNXVzEydFBDX1NQUzd2OUxQaGxwMV9KWm5xV3g4U0Z6bkRTYmdTQldoQ2YzY2hRWGpMbXNtYW5rYjlpV1dONVdKZ1U1NXJfV1dPWGotM1dxOHdiQTVNY0NfVmtFV3FpMmZDM2Zya0tDQ2M5dzdQajjSAewBQVVfeXFMT2ZCdHEtWmFWVWZZTWhGVzhRUTM2a3Z1UmxPYXltZW01c0VkemNxUDhkZndXLUNkVHFMUzNiSGxjTGFHSUR1dENCdEFlYTVQYWM2VFc0UXB6ZnBLRHZZUXJzQnFvZEJzTHAyeS1GSWFhYjU1Zk1WMDlveWxnakZ2bmZrTk51ZlkyMVhxY0toaUZCSzNEclN2UHU3MEI5bmVfYUtDT0tQdkgzaFM3SkJ6cG43cnRlVzlNNm5oUWFaZ25YYXVBWUI5bTAyZ0lQUG9Xcy1Yc29GbFZ1d2diQkxVNndDZ2E4TjlxWEJjelc?oc=5",
+          "ts": 1797137113000,
+          "sentiment": -0.5,
+          "tickers": [
+            {
+              "sym": "TSLA",
+              "name": "Tesla",
+              "pct": -2.1,
+              "dir": -1
+            }
+          ],
+          "category": "space"
+        },
+        {
+          "title": "Quien más cayó en bolsa fue Tesla, pero es SpaceX quien más pierde con la ruptura",
+          "source": "El Confidencial",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWVEcFpoZzNrV3J6TWljYm5OUFdOLUZ2Q2lZNVlINV9TcDlSbUxoTnFVMHRtaXRCX3k2QzRFT2xkMEdrSk56V0JMWFFHWWlNU05vdnQ2Q3FiVW54V2ZuYUR5NXowX2hWLXlpWXNpYWVBV1RzeE5yZXNnYkdTU25EdEhZX2xpZXlTbEdER0ZZNkpyTjVsc1lR?oc=5",
+          "ts": 1796716800000,
+          "sentiment": -0.67,
+          "tickers": [
+            {
+              "sym": "TSLA",
+              "name": "Tesla",
+              "pct": -2.4,
+              "dir": -1
+            }
+          ],
+          "category": "space"
+        },
+        {
+          "title": "Tesla y SpaceX cancelan su fusión por desacuerdos sobre la valoración y Tesla se desploma en bolsa",
+          "source": "MercoPress",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdnduMERvUFpKck1vT0FXYk4xeVdibUxiV3NoaDBiX0NlN0t3bGo2VmM3eDVVb25YcUpHYWdRTFM4bTUzenRkd0wxbnE1Vzhlb3hRc1c0SW1RVXExRkh5SmZQNTNLZzJIc3o2c3ZlZG1FS2hLZkpVLV9wMnQ0VmVQX3MxQVhrR3dESWVjVFdPNHA1N0lyNWVQcXktMTE5LU0yeXA1bV9WTHN0YlJQSjd0TE1iamZFNFJWV0lyUGIzSEJ0N0FRdlg1UDNWLTU4b1dC?oc=5",
+          "ts": 1796670480000,
+          "sentiment": -0.5,
+          "tickers": [
+            {
+              "sym": "TSLA",
+              "name": "Tesla",
+              "pct": -2.1,
+              "dir": -1
+            }
+          ],
+          "category": "space"
+        },
+        {
+          "title": "Tesla y SpaceX se disparan en bolsa ante una posible fusión",
+          "source": "The Officer",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORmtRYXF6eElpOVlhWlEtMVpNbDI5LXE0T3JTam53OWFMZ0MtQjFCNzdCSW10M3VzM0RMcWcxeVdINkZuanVWNUd2Xzl2WU1YTXVoUGZYYnN3M1lLVGMxVERZZGRXWTRtV09uODJTWDBQVlBaY1JYNVcxcC1Fc0Q0bkoxcllmVjNkTVE?oc=5",
+          "ts": 1796112000000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "TSLA",
+              "name": "Tesla",
+              "pct": 1.0,
+              "dir": 1
+            }
+          ],
+          "category": "space"
+        },
+        {
+          "title": "¿Qué pasaría si Tesla y SpaceX se fusionaran?",
+          "source": "Morningstar",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNzRhcWZ4RWx6d0NONlk3RFozczJsZDBaTkZsY2sxcEFhQlNBdVZTelVTekx1ZjBkeE1pVVVBWDAyTEY2MnA5VlIwMU1qaUU4b1ltbGFFNWY1UlU1amx0ZkExY1Jicko1X1VWLUFUWEgwWDJlODMtaXdLNUNlUGN1VWlKb1A1OVV1UFhUXw?oc=5",
+          "ts": 1795680000000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "TSLA",
+              "name": "Tesla",
+              "pct": 1.0,
+              "dir": 1
+            }
+          ],
+          "category": "space"
+        },
+        {
+          "title": "La bolsa de Wall Street cae con fuerza en medio del desplome de las acciones de las tecnológicas y registra su peor semana desde la pandemia",
+          "source": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPOTlBSXdxakpsNC11eXM3bm5IczMwUzZRTE1MdEZ5bFNJanE5TG9VWFR1RlNia3QyTzJJQ0dTWUFJeXdTeFdyaEhKUllBU1d6eVE4bXN2THFqYmFC0gFiQVVfeXFMTW5fa2lXa0lNSDJETWJMMVZLTjVtd2VUSkpXT0RraDREUDExbnprQ29WVTNQLVJoWlFUQWFOaFJBSk1FUU9ubFNMdUhwX3dsdFpGRDdsUG5WU2pMcFFUMFhGeUE?oc=5",
+          "ts": 1795161600000,
+          "sentiment": -0.67,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": -0.8,
+              "dir": -1
+            }
+          ],
+          "category": "space"
+        },
+        {
+          "title": "La salida a bolsa de Anthropic podría beneficiar a Alphabet y Amazon: ¿cuánto durará?",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3TlBIQlQtQTVvckJXWVB5bFFBSU4wdXREUElDcjFKSXJ6SV82LUNRQTZnaTdCOUpoZi1GN0x0Z1RjMC1ZS1ViWHUwMUNadDIzR2lXdEhDbDZOZEZMa0NITlhLb1Bzdw?oc=5",
+          "ts": 1795075200000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "AMZN",
+              "name": "Amazon",
+              "pct": 0.6,
+              "dir": 1
+            },
+            {
+              "sym": "GOOGL",
+              "name": "Alphabet",
+              "pct": 0.5,
+              "dir": 1
+            }
+          ],
+          "category": "space"
+        },
+        {
+          "title": "De Anthropic a General Motors: las 10 mayores salidas a bolsa en la historia de Wall Street",
+          "source": "EL CEO",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT1ZoZkVJaVFzVk5ncXRreVZsSW10MTJBVWdMRzBwaU5xTEdzaDBSTWVvb043aFBFRzBjU083T2loNjZDUzlGTXhNR25TbHE0dGNQYUpDLWpuWlF4WkJXdVFtN0ZiR011eHp0c3FSWXl2d19waFRVeWhHMnVEOXJxY0xtVl90dzdCMnpURmFxeFFwQmd1eDBiTmFWOER3WEtTNHVxSXNrYk1yd0VNSUE2YXcydjdtekV6TFE?oc=5",
+          "ts": 1795075200000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": 0.4,
+              "dir": 1
+            }
+          ],
+          "category": "space"
+        },
+        {
+          "title": "Las acciones de Anthropic empezaron a cotizar en Wall Street: subieron 17% después de una salida récord a la bolsa",
+          "source": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOTVxWGl5LTB4TkVRUV9ZT1kwZ2pvVDZlaGRCME1ldGdST0s2N1JPb1VacGlTX3lvWWtEdmVtWnpMNllXOFhFeFZwS1BTMUNuY1U1NURmVm1pQ1lxZ2NTTE9KV2NhUnhBVF8xQjRmUUZFMzBVelAxZExzQzdGRWdmNlZiMWh4QVpZMkd5MWl4ZXdfS180ODFKMWpFNzRIVDJQOUVGTFB4NUpyN2V2VWZLUGw2VFByUlY3elZiWV9NeFY3YlAxcFZxUXhpaXdVV2ZZS3BVc1liQkprbnZF0gH3AUFVX3lxTE10RGFkUzdZODZyaFBhc3pjblVOa2VuRGZ1ZWtiZlBranNKTTlYeWhXZVcwakt1MENhN04yZTRnUms1UWhJeUZqZkVXd2JfVW1QNFpzZ1JkN25KVXlBRHlEcGFFVVFSd19MTUROSGVOZFdNLUVYRVpfdWM3OWNfNUdSTDltWUFRWlYwMVNBZEFHdnFHcEtlTm9EVGU1MEc3WXdYZ1dVUEEtOUU3MGQwZmtUN29mSk5lR3pYNm5BTTE3WklkUFBXZzkzRzdVSWtNa0k4RzUxMDRoNlZjWGp6UERNMFd4QS1NV2NCU0tHSmZaNWQya3ZjUFE?oc=5",
+          "ts": 1795075200000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": 0.7,
+              "dir": 1
+            }
+          ],
+          "category": "space"
+        },
+        {
+          "title": "Anthropic debuta con la mayor salida a bolsa y rompe el récord de SpaceX de Elon Musk",
+          "source": "Nación321",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQkhOWnJaTmRXZUVSSHVBS3R1WTZJcWgtaFF4SGg2ZTU0NmE1YXdBYlRBaGRIYkw5anoyUUJrcTVNQkFTaldvV0ZBb0JMT0lEYUtmMU5sclBFTVF5YzM5aHdoUHEzWEpJWWxzZmlNTUR6UW56QTdzNVVMZy04bHlpRmdnbUpXbnJjZmxMd3J1RUpkd3YxcDFLMnN2VDZoNkUydDJGQUREYi04RU5sZ0M5SEZMSWVaN2ZEVVhVdy0zbEcxbVhsbmF0ZjBJLXo?oc=5",
+          "ts": 1795075200000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "TSLA",
+              "name": "Tesla",
+              "pct": 2.1,
+              "dir": 1
+            }
+          ],
+          "category": "space"
+        }
+      ]
     },
     {
       "key": "defense",
       "label": "Defensa / Armamento",
-      "items": []
+      "items": [
+        {
+          "title": "Von der Leyen y Costa apoyan a Ucrania con 2.900 millones y un pacto militar: \"Estimado Volodímir Zelenski, estamos contigo\"",
+          "source": "Diario de Sevilla",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWUt6YXZVTUNxMXN4a2xmSzZfOHNwck5iRTBaRkxxZXVjTnhUWFZldDNTZDlRTHZDVDlqRDg4WDYwRU5RUG5xakZuWkNuSjVYQnp6c3JWRGFqWmRiNXd6d2pJUFB6RnlzWmQ5amNLY1o4RnIwY0p3SGNvTFo3OFFnMEwzbmFEMFpVMENR0gGQAUFVX3lxTFAwZEpKOXlqaUY5S21jR3dibl9jMk16YVhlX0VNcS1Qb3lvTDlSX3B5SXhESHpGbV9sbmFzV2h6cEM1SHdCSmROR2F5QWF5M0ptUGVRcEMwTnJuLVdBa3V2SmJpU1FhZlRVbVBIcHpQVEhrVHYxSU03N3AtME5QWWZLb2s3eDlyOE1fdWhyeFlPLQ?oc=5",
+          "ts": 1797539833000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": -0.8,
+              "dir": -1
+            },
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": -0.6,
+              "dir": -1
+            },
+            {
+              "sym": "SPY",
+              "name": "S&P 500",
+              "pct": 0.3,
+              "dir": 1
+            }
+          ],
+          "category": "defense"
+        },
+        {
+          "title": "Alemania: el rearme europeo impulsa un negocio de EUR 2.420 millones para fabricar misiles Patriot en Baviera",
+          "source": "Argentinisches Tageblatt",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNzhxcTRuSHZkOEZZS0RuRkFjUUNsNzJYVmJZeE0xTWREcGhQZTktWm1wUS1NZkhNekNyYW9vMFZ5eXNSSWFDbzcxQ1I4c05UNy1xd1hVMnlJMDIxVF9XUldtWVlsbk1wZEdFTUFVTEZBNzk0b1k0Ry1iWWl0VHlTeUtCYy1LS093OWFJb0Vlb0h5UVlJX095X293?oc=5",
+          "ts": 1797516056000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": -1.7,
+              "dir": -1
+            },
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 1.1,
+              "dir": 1
+            },
+            {
+              "sym": "SPY",
+              "name": "S&P 500",
+              "pct": 0.7,
+              "dir": 1
+            }
+          ],
+          "category": "defense"
+        },
+        {
+          "title": "Bruselas moviliza 1.000 millones para reforzar las capacidades militares europeas en defensa antimisiles y drones",
+          "source": "Notimérica",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNN0hmTWJZTk4wQ0ZxR0gxUm5yOWg5YjJneHcyTWgtWkNkbF9EMklZUTZ0eVROSUFkNjhXWFYwaWtsZEgyRGZOVjVjVzAza0prUV9vVnVZNS1MSjQyRjJsUGVHZkx6NFJsUE96NWRPR2hIbWRhZnRMSE9CS0ZzdE5aTk1UN2Q2SEtfWHdWRHdNMDBKMVZsQTIwOXNDbEFNc21FcnF0NUNPWWRhOW9CM0NsY2tibGQ1VFBOMi1uRzlRYkJFZVM2cGtyNUJ6SzB1ZV9FNUY3NkdYeTZKSUYtVTcyWU1MT0dnZkhIT2wxUDBIaWJ1VmZa?oc=5",
+          "ts": 1797424352000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 0.4,
+              "dir": 1
+            }
+          ],
+          "category": "defense"
+        },
+        {
+          "title": "El rearme global llevó a las 100 mayores empresas de armas a facturar un récord de USD 766.000 millones en 2025",
+          "source": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcWZtLUFmZkhiN19xQWs5b3R1YmJLbm83ZGRkeXNraFFUTm1nVG4yMDN1eTlYTThESDE1aE4zT2R1bTdMWWxNSmdiMENKczRpTV9mQVFUS0dpV0t0WVdJOGxqZ19tOXF2bTBqbWhIOUNjXzVNSllFaHdVRGtTYnBOSXc5NEg0VlRrbmJJZlIyUWpBNmNtQ1BKWGNYT1lrVFFiSGFBT3F6czdGMHhqemNyb09GUGg5R2RBcXJHQ1Q5TkEzSnpCUUJVNHZJdHJYUjhQakFSVFNuOEx3N1FGeWZtbUZuR0hRMmQyd2JkRTNJaWx1QdIBjAJBVV95cUxQYWJ3RlYzZ0hkTWtXTlRTQktwdUstOEQ5dWNvYWV0MjF5N1c5dGsxUG1qeFV0OWxBekprTmpLWktjRGV6cHo4ak8wYzc1eUhkNzBGN2haRzZjMkJFQTdFUjFEQUJJZkdoM2l3RUVLdFBfSmNjMzh6QkFwNFFDaW9uREplS3lQRklyT1BCZ3VpTktsUGdzWGtYYlhmY0FWUlJXbHFqT3FfUkdNajlMTzc5SE5WTGZKTnU3WXRFYU9jeTlBOXlaakhMQXRXV2FwTEtSOG1JUjRRc3BZWnB5TmUwZS1rdmg0NHcxQWo0UGZ0MTRvblo5cFYyMmIxOGFVc0xMcHpKcm5TbFFuaWst?oc=5",
+          "ts": 1796716800000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 0.9,
+              "dir": 1
+            }
+          ],
+          "category": "defense"
+        },
+        {
+          "title": "La industria de defensa mundial marca un récord y Navantia es la única española del Top 100 del SIPRI: sube seis puestos, vende un 26 % más y el 76 % de lo que ingresa es negocio militar",
+          "source": "Autonocion.com",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSENhSGhsQ2tJWE9fNWhCc2JyRi12ZXVjcVVRM3huOUxfVmxHLTVoc1luTFJ1TElYckZkUzFFSWxHNW9jWXpuNGctRVFpQ0FMWllsN3lEd21tc1ZjT2dMRUVUbDFRZkhqc0U2VWw4TzJVdjdxUnROUkNQTUhqSFhFMktNdU9TMWhTOXlWRkV3?oc=5",
+          "ts": 1796716800000,
+          "sentiment": 0.67,
+          "tickers": [
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 1.0,
+              "dir": 1
+            }
+          ],
+          "category": "defense"
+        },
+        {
+          "title": "Palantir y Anduril entran al top 100 de armas: US$766.000M",
+          "source": "El Ecosistema Startup",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUWZ4YTh5TkwyTG1BajI5OFN5VU5icWtobnA4OUtab0Njb0twWWVzOGZnbVl6UXJqVDNvMElzVTlIVmxyYnlLYkJ4c3hkZTJyVmVHaU5sVk1MdVMzSHgzcEdkQ3Q0VUhlRkl2Ym9PNDJ0UFBJWEEtb2R0bk9xYWo0enlNMkx3amN5Wml0R2tFeFQ?oc=5",
+          "ts": 1796663029000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 0.4,
+              "dir": 1
+            }
+          ],
+          "category": "defense"
+        },
+        {
+          "title": "El rearme europeo dispara las ventas de armas hasta un récord de 707.700 millones de euros: Navantia crece un 26%",
+          "source": "El Español",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeFB1TTRqQ01YdlpXdWJMWC1XdHV0elpCVjRhOHpfa3ZRVjUzOVhOSndYcW51UllPWDdlRU5QaUl1RWpldnJjMnQtaGRnZE1mV0R6a1JPYVdlRnZmblpFSnBNbG9mYnhOUm50NnZGVHAtcms2TkpZaXEyek9tcldzckpDbk0tTElCcmdjSE9jOG1VeFoxQXFiTXJ6c1MwODdxVHU5STU2amVnYVZiRW5najFNN0xnQUhTNk5mN3V6NGhJX3dZNTFyM0FDMVBJb3dIOHBhUnY4TjcyZ9IB3wFBVV95cUxPQlV2Xzhxby1aNFZDcDhwa2kya05id2kxWGg4MVhyN3VGVUJraHB2cnlYTjNCbktnQkdqWk42V0U1YUJ5dm5wMmNIVnRRWTBrZlh6SDBKV0FUcWtVek5ySmFkdVJvLXFPS1ZVVEdsbklEalkyTkhhbVZJcmJiTEJwdl9LVmFZQk9oeS1TdEZVS0xEeWZ6Yno5V3Q5QnZGSnVMRFkxQVhncklpZ0dROHJUSkpzMVhWSEJCd0JhcTV6T3M0ekhlWWp4bnlYYzBXQVQzMS1nWEhQRmhmNmplV19Z?oc=5",
+          "ts": 1796630400000,
+          "sentiment": 0.75,
+          "tickers": [
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 1.1,
+              "dir": 1
+            }
+          ],
+          "category": "defense"
+        },
+        {
+          "title": "Estas son las compañías que lideran el negocio mundial de las armas, que ya factura 766.000 millones de dólares",
+          "source": "Escudo Digital",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZDdEQUowX0hINXdKN3BlWUFabldlQnIyelJNMVo3VzYwWnl2SWlZYUJNeFUzTUNrOUdqXzk0ZXJITV9wYmlURndaQkdaSDFsLXdaRWFlOFZWUF84UkM1YUZ5NmpsblJRZDlZQUwwbHRlOWtGdkthNWxvTUJib0xYdENrSWo2aWRYVWJGLVBfeGVMeXFZMXJ4LTY4RmhTOEdOcExKUmhVX3M2UlB5Nzd3aDlxMk9uWWprNFp2NTBkYTl0bUdIdzJqVzZKMWpJSnVZRDgybVB1aEdBbFZvWjU2NEc4NHd6WUU?oc=5",
+          "ts": 1796625840000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 0.4,
+              "dir": 1
+            }
+          ],
+          "category": "defense"
+        },
+        {
+          "title": "España dispara en 2025 su gasto militar un 46% y ya absorbe más de 23.000 millones de dinero público",
+          "source": "Diario Público",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU1pueFBBTkRJVUpOUWdWb09DS1YxXzZoSmlkTk1nZTdXRTZmNVhDUEtfejFYTmJHSW8zZUpHZUZZWGFfNkZuZTRxZUdRMTFLcXVna3JoVE9aSXZudm55X2M2c21pemVMLW45dUtENXZlNHNJMHVqUjlSTm9KMmJCV20zXzNQdHVSSzJ5bHlsMHZNQTAtanQ2ZGVDSjdWNVBCVWV6R2t1d0tJT3h1NFdCRW1R0gG3AUFVX3lxTE81WnR2UnBSUnV4T0pXNXZsLWhPaFZGZ3Z1QV9ldUZ4MktUVUFCb0FWNWNOX3pJeXhCR21hSURXbEtyVVpGbnRwUGZOeUFIMkUwSVFYYlRseWxPVlhRZlRXSWtXaUdNNTFWeWcyS3BzWjhsNnE3X2MwaVdtOXEzQzlCMzluMHgwRHhzZVFtaGJ0NERsRlh2dWhTbnZPRFczU3FuWFNwR09iZVdCTTNfYlY3ZXVMN3Bldw?oc=5",
+          "ts": 1796457600000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 0.9,
+              "dir": 1
+            }
+          ],
+          "category": "defense"
+        },
+        {
+          "title": "Getac conquista el mercado de defensa con 'tablets' militares e inteligencia artificial",
+          "source": "El Economista",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUzZZSVNoOVlDU0Q4aGxUQ3RZUmE3Zm4wc0pQcHRYbXBtdHFXS2k1SmxXeFNaNlZJSmotQ1IxMTRkbUdzTU1WTlZ3ZVkyZzY3YTJjUHBZX2RPSzYtX0Rzc2ZSUVZrOUVtSFdlc3V1SWRrUUxqeVlneWx1LW53cjdLTmZ2MXY4RmVHZ244S2tSVVpoTEVTLVFBbVpUSzZIUHc0c0RfYTlWX1V0Rm5CQTQzRnRPSDdQU0dxVGp4LVdwdjVvOXVnalZGOGluUFV1SnFhRTdoRWtIekNrc1dndV9qTEJYUVFDNVHSAdIBQVVfeXFMUEI5U2dQY09BTWdGdHA4aFZvY3U5YjVXWFg2VUFrdzd4TzlOMHB3VkJrdGJTMXBIZ21ERHppY2RNTWNOOWNMTWExT0p5VW9ZSWNqT1JuWGpYeWV2dlZSR3lDcnJZU2hPZDluelViTmE1SWNRdUdRQ2JhNWhvcE1QdUMwOHRYVFZOMGdqcjV2N3Z1ZG11T1pEOFptUGNsRG1iWFg5YU9oYVZXcUNTbzJTVkI0cmg4bHlVLXBobFFfaGNiMENQTkxTMm5ZNlBhbXhpaE5B?oc=5",
+          "ts": 1795593600000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "SMH",
+              "name": "ETF Semiconductores",
+              "pct": 0.6,
+              "dir": 1
+            },
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 0.4,
+              "dir": 1
+            }
+          ],
+          "category": "defense"
+        }
+      ]
     },
     {
       "key": "oil",
       "label": "Petróleo / Energía",
-      "items": []
+      "items": [
+        {
+          "title": "Noticias del petróleo: Vuelve la prima de riesgo y el WTI y el Brent apuntan a ganancias semanales",
+          "source": "FXEmpire",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUTFBRGhqVkJSdGxIYmFXVk92MFQxUVB5QkFrWEM5aGpPaGtnYnBjQlhlbXJ0bEpObFE1S2xLSnJJYUNmNlhzRmJUNUQyN1M1V0x3TTBVTmNfQW9udEIzemxkQk9RdEdGWjNFdWppZUR0Nkg5RURmNnpXNk5WRHoxdEctd2Z1U0VFRG0yeXE0VXYtWi1LTm9tUGJvMlZNYkQ4YzVLN2llX244VW1sTlpJbFMtSlVGY0VVd3I5d1VDbHhRMkY3QjhJN3BqSjZwNlpWUnBTSmRSNEJ0bnNSY2Rn?oc=5",
+          "ts": 1797582975000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": 1.7,
+              "dir": 1
+            }
+          ],
+          "category": "oil"
+        },
+        {
+          "title": "El Brent rebota a 87,75 $ mientras Ormuz se queda en un solo tránsito",
+          "source": "Euribor.com.es",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR0I2YXhGdHVLaTFhUkhwQ2NaVXVSZ0prN253QWFXX294SHQ0b1lUREozX1A3Y2NZMG51bTlmTThRaGdydGFtb29GZmNoOTBOMlJYSUdzZ3NrTWRubm1lQmcxem5ReHY3RzNhSTF0X0ZzUjhpaVRXSlQtRklZUkNxV2JR?oc=5",
+          "ts": 1797582074000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": 1.7,
+              "dir": 1
+            }
+          ],
+          "category": "oil"
+        },
+        {
+          "title": "El precio del petróleo Brent sube más de 3% tras el rebrote de los ataques en el Golfo Pérsico",
+          "source": "MDZ Online",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSFZUbDdlNWhNYmRpdU13LUM4S2dRNGxYSHZMRDBMT2Q4ZktIai0xTm14eUJaN3FmWDhnNmRFRy13ZmhCbUFLWEQyQ0RvaHBYQ0Y3d0VqQTFxNklrLU5CVDRUSDg2RlNpaUFaYXY0XzZGWXpXcUx5VllDa0hzbHRwUURXd2xsNjVmR1Y2cXpWdkZJUi1mVVlsWjk5a2w1VE5zYXlxaUJxUlFYT3F5MkU3aXMzMDNNTC0zY0tiTU9zMW43WU5aaml6NkQ4WjZZclpOZzFDMHFIV1ZxVHhUSmUwNEd3?oc=5",
+          "ts": 1797535140000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": 1.7,
+              "dir": 1
+            }
+          ],
+          "category": "oil"
+        },
+        {
+          "title": "Precio del petróleo hoy: Brent a 88,83 $ tras ataques a petroleros cerca de Fujairah y Basra",
+          "source": "FinanceFeeds",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTld5Qm8yUGtZY29BTzlzYTJneFdvdGFtYnJEc1dYREpGMTVpSXVPS25ZOS1Lc2xKc2o1NFRSMXJ2QnlvbGdjNVZRMUl2OC03SGRqaXEzZDdqbjhVRzNybFZ3SUh1ZUlxZkQwVk44WnNXbjFIVnlGRnh0QVRwY1o3OXhTUTJJa1FCQWRYNDZkMGQ?oc=5",
+          "ts": 1797520945000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": 0.8,
+              "dir": 1
+            }
+          ],
+          "category": "oil"
+        },
+        {
+          "title": "El petróleo sube por los ataques de Irán: ¿adiós a la gasolina barata?",
+          "source": "Euribor.com.es",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeDYwQUkyRWdyX1R1bml1V0FySTRBd3kxWGVENGhGalJaWVFuYnphRFo4Mk83OThzaldfUDZkZWYyeUwzSUR6U0lyT0JlVzV2dlVWeVZBYWtFUnJBZzZwbXZLc0lxTTBEX0lwTVVpanZESlo5Mk5KOG1SMWFDQndBSE1n?oc=5",
+          "ts": 1797495640000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": 1.3,
+              "dir": 1
+            },
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": -0.9,
+              "dir": -1
+            },
+            {
+              "sym": "SPY",
+              "name": "S&P 500",
+              "pct": 0.6,
+              "dir": 1
+            }
+          ],
+          "category": "oil"
+        },
+        {
+          "title": "El precio del petróleo tropieza más de 2% hasta US$83, su menor nivel más bajo en cinco meses",
+          "source": "MDZ Online",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaVZRem5qSFZNLWFVUnpFWjdfanRnaXNpWVBkMUs2Zko3T2VHUE9qOWxSVm91V3ZjQnd5c3dBYmtPMDNOUktFRHllcmZaWlZmSHNRcDJlMnVKWGp2aXhxT1BGWGFjdGQtN3NSVXRLRE5tT2JwQU1kazNjcFVkMGw2alB3bE9JSFI3d01aZkF4ZWFVVjQ0bjUzUUV0NURZNUhqT0t5VjFNTzVwN2tLOG9PNmRicDBkQWRjNnhWRmZ6d0QtVTV1OTZuT1BPWkNha2RISkdTWlBrWm1DMHNla1E?oc=5",
+          "ts": 1797354300000,
+          "sentiment": -0.5,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": -1.3,
+              "dir": -1
+            }
+          ],
+          "category": "oil"
+        },
+        {
+          "title": "Previsión del precio petróleo para 2027: ¿qué esperan los analistas para el Brent y el WTI?",
+          "source": "XTB.com",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IUkJiMlU5R3JQVVBQQ1V1Z2VRMXdFVWRnSkxsSFhyVTI2SmNrVTNWZ2trSm9WWVpMaXNEc1BQbWtVV0MzZzVmck11UC02X2JFT1VDUTVCcm9WT0NhQ3V6eFhJZzYzcW5GOHhMVjhqV0NxVVp1T2M4VFpR?oc=5",
+          "ts": 1797351639000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": 0.7,
+              "dir": 1
+            }
+          ],
+          "category": "oil"
+        },
+        {
+          "title": "Precio del petróleo hoy: el brent se mantiene estable y el WTI sube a 77.52 dólares",
+          "source": "Diario de Yucatán",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHhQdEFodjhfUGdRS2M1dEpqMUVoaU8xdGtYU1N0VnJnZ1A2em1GdnZFU0FZeGFYM2sxX20xUFN2U3g5MUY0cWpoZ2dsVUF4eFBrZVRsSWpoUnZsMFVyX2FnemEtV0h3VzloVTN1Rm1iY3loN1RXMGhmTmV3NGZ3Y090ZzdHbWZWbFZSZXYyOGtBa0dBcjVKeEFKVkRQNnBsZ2xJakhqY2Z0a3pUWVFmSlZGRFVXRzl3ZWNWdEdmSkRSM1JhNWhHZ3dEaFNSeUtaOVE?oc=5",
+          "ts": 1797283543000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": 1.3,
+              "dir": 1
+            }
+          ],
+          "category": "oil"
+        },
+        {
+          "title": "Precio del petróleo hoy: Brent a 85,71 $ y negación de EE.UU.",
+          "source": "FinanceFeeds",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ0NzVGNGNjhCUlROM3B0ZmNNM1NFcEIzR0dWNGJZZEs1NFFmcmtkNWNVVmxIdHdxSWxYa3JGMHRpTXZxLVBPRjJyZ2tCSkJVMElzQ3Z0YXQ5Y3BqWThKZFZYZGl1ZjNQbzNCTUJLdTJHYlRxclp1NWxzU3lZcGstOUlUbkZMRnp5UUpmRkdKN1c2REdTYUR1XzZXcDFKQ2FaOXZxQ0ZYOXFTbjg?oc=5",
+          "ts": 1797240513000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": 0.7,
+              "dir": 1
+            }
+          ],
+          "category": "oil"
+        },
+        {
+          "title": "Precio del petróleo hoy: Brent a 85 dólares tras el impacto en dos tanques frente a Omán",
+          "source": "FinanceFeeds",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajFHc2tLemdhY29hSGd3ZlUtdFR5amFiNHVEdlIyaTF3RWV6d2NVQjhYTS0yUEJYU1FyckdFMEpFc2MtNHFLOEV1QWNfU01XekdwTHVlbkpPN1ZaNU9VUllLMlE0STBVMU5yd29ISEdTU1dieXdtdWpqbms5YzQtR2hlc25kallGNGEtUEZB?oc=5",
+          "ts": 1797235261000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": 0.7,
+              "dir": 1
+            }
+          ],
+          "category": "oil"
+        }
+      ]
     },
     {
       "key": "war",
       "label": "Guerra / Geopolítica",
-      "items": []
+      "items": [
+        {
+          "title": "¿Por qué la bolsa sube mientras el riesgo geopolítico aumenta?",
+          "source": "Rankia",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTTVsaXZtQ2FmT3JwRVZVeWhLZmpiZk5aZTRNNUp4bnBOcGMzYVVpSTBuNEt6dXBLME1WRFpuTExDN2F4MWZNTUtMSkFFcFZoTUNvOTZCTlFqbGJRbm1HbEZvd01vX05OeG4wRWFXQVBsQXNDenBubm5RMVYxZ2twZFo3X3N5MUFJbkI1MFBxM0xJNnpYYkRNUzlMWVZlMk9ER3E4dkNR?oc=5",
+          "ts": 1795593600000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": -1.3,
+              "dir": -1
+            },
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": -0.9,
+              "dir": -1
+            },
+            {
+              "sym": "SPY",
+              "name": "S&P 500",
+              "pct": 0.6,
+              "dir": 1
+            }
+          ],
+          "category": "war"
+        },
+        {
+          "title": "Las bolsas esquivan el impacto de seis meses de guerra en Irán",
+          "source": "La Tribuna de Ciudad Real",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbWdPU3dVd252TVhPTkl5WFFtQmZrNzl5Z01tV2dfakplalFlM2hrV3RKZS1iX1FxZmVERzRzMkktVml6eFhWMmNybGNZamh4QUdpSXMwVEF1UEp0WnRHMVE0NmFhcTF0NXgzX0tnRmVVbWZFUTJlOVFXNVc4SFBfRE02cjdIcDkxaS1lSEU2ZTFFSjlmcjNhX2tYX05iRnhZYjJYV2NlVXkyTWtnd2hFSE1vRFJ2MElpR0xUaTVQTlRWc3RjWXdsMDVnY2puLTI2TWdKMGtvZzFocXkzM3ZyUzZVa2tYUQ?oc=5",
+          "ts": 1787814000000,
+          "sentiment": -0.5,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": 1.3,
+              "dir": 1
+            },
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 0.9,
+              "dir": 1
+            },
+            {
+              "sym": "SPY",
+              "name": "S&P 500",
+              "pct": -0.6,
+              "dir": -1
+            }
+          ],
+          "category": "war"
+        },
+        {
+          "title": "IPSA cierre con leve caída pero retiene los 11.000 puntos mientras inversionistas siguen resultados, tasas de interés y conflicto geopolítico",
+          "source": "Diario Financiero",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90d1B1OFhwYlJPTXc4cWhuZ19vTjQ3XzUtLXZBQ04tVHZFalJwbUNlc3RBQ245UHdCS0FOYWhvN0ZVaGhnS3NOd0ZhLV8taTBOaWhrNzJGYzVsSlduMUZ2SDBaVTI4QmYx?oc=5",
+          "ts": 1785481200000,
+          "sentiment": -0.67,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": 1.5,
+              "dir": 1
+            },
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 1.0,
+              "dir": 1
+            },
+            {
+              "sym": "SPY",
+              "name": "S&P 500",
+              "pct": -0.6,
+              "dir": -1
+            }
+          ],
+          "category": "war"
+        },
+        {
+          "title": "Wall Street cierra en rojo tras asimilar conflicto entre EU e Irán; Dow Jones pierde 0.59%",
+          "source": "El Financiero",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTF9RTDVzR1BiTXY1QU95dXk0RGNuWm5WWW9GaF92VUdFbWlBcTRXWXJxdUVveUZsM2JhTDNVcUJIS0JXZUpQNDFCdHcxTFdROWFEanVSLWt0VndETThDRGVBakpqaW5KWGpHcU4zRUhCdk40NWFfcFYyLW5GUWV5dm8xdzBIWFNKSkNKeXdJam4wV2VuUk4w?oc=5",
+          "ts": 1784530800000,
+          "sentiment": -0.67,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": 1.5,
+              "dir": 1
+            },
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 1.0,
+              "dir": 1
+            },
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": -0.8,
+              "dir": -1
+            },
+            {
+              "sym": "SPY",
+              "name": "S&P 500",
+              "pct": -0.6,
+              "dir": -1
+            }
+          ],
+          "category": "war"
+        },
+        {
+          "title": "Conflicto en Oriente Medio sacude los mercados y presiona al peso mexicano",
+          "source": "Imagen Radio",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdnNTaXVJTHhyNWNYNTM1RXpqaXpfUkMwWDlDRkhFN2I1bHM1eGI4ZVdPVVVoZ1dMMTh5REJXYWl1VzhMc0lCcmFtMUw2SXRtcVM0bEIta0ZyckJMaVJyaVlBT2t3MjFXb2J5ajd6UnRCaGdVWTIzbDZMSGY1UlBmQzVXcFM1RElJOExGVk9FaDdGamhOS1F4aXFMbnA2ZVpHb0RNRNIBqgFBVV95cUxOOXFJeXdnR2JldzViNHZOdjBqWmY0SmhUREVXbmNKcHR3ZWpBeC1OamFEYjN1Z2l6eGFoZkNzVWN2U1dEQXRKbGpqVlI4cVlhU2pQLXFfYUg3N0hodkJDSEl6WE50T2hYUVFBcXcwTXViMG1xUHR2RVlvVzR0QkREa0FmbWt4MF9wbC00NlFBVU52enFsamJuUzRNUzNtOUZmZkowMEhiVTR2QQ?oc=5",
+          "ts": 1784012400000,
+          "sentiment": -0.5,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": 1.3,
+              "dir": 1
+            },
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 0.9,
+              "dir": 1
+            },
+            {
+              "sym": "SPY",
+              "name": "S&P 500",
+              "pct": -0.6,
+              "dir": -1
+            }
+          ],
+          "category": "war"
+        },
+        {
+          "title": "El Ibex registra su peor semana en dos meses mientras la IA mantiene el impulso de Wall Street",
+          "source": "Cinco Días",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeHVkQ2FGZWpOeVZFbUNIUWNVWlFKanRVNG0xejF5cFRIUFo1cFVkX1UzVHhnaVB2UUNOLUhkMjlDYkVsbHFHU3gzUTlYcm9rVVRMbzMwRFVSZUhvRGFaVFpPdjFWV3dfNjNKOVFlZXdrMXhoY29OZW1rd1NTWjl2S01vM3VORS14REYwNWRKdkLSAaQBQVVfeXFMTWZPOGxGWmZ0NHVJZ1pvQkEzSWZSTWd4RmF0OXo5dmFacmhNMks0WXI5VTZhUHBFeWd1SW1VS09KU2RmcmV6QmN2LW1nQTl3RjJjOUwwXy1zcncxRm1HZVlHV3U4MTlLZEhWektCRFZXOUw4R1hvb3g3aXo5Uk81OXJnUERYbnU5RG54amE5RGN4OGVvQ0RNb3ZsU29YTW40LWk5THA?oc=5",
+          "ts": 1783666800000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": 0.4,
+              "dir": 1
+            }
+          ],
+          "category": "war"
+        },
+        {
+          "title": "La Bolsa cede ante el cóctel de guerra, inflación y ajuste tecnológico",
+          "source": "Cinco Días",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFdPMVR0UGdRRVRXTUc2RVMzbm5MZU9yMWpxY2FGVU9ncTluWU9mbDFyYlhGdjFMLXpUX2VIU1lPaTRxMWlVNmt6MWU5Q2JJaDlhVm5LZmpyWTlDWkZZY2RMWDBxeHR1WXlYNUt4SEQ5YXNtM2tUX3JLN0ZnOTRZTlFldHg4Z1VNZ2FMNVBEcjTSAaQBQVVfeXFMT0c1TzRQNEVWYWdWaDJpU0ZFTGJYd2NTdUNubFdqaTlSVVdnU0Z6ZXV6TllsSUhfc1JtUnFycHRKNUNyUXpmY2s5bnlTZHZLcGY0Q2l1R1VuZlVFNXlGQzcycjRDN1ZlTlVRbXVuZ3hnNDMxel84Y0I0dWhkS29kY0RPWWVRcnlXUzY1RWlmcTA3bll6enJfckxoMURnNm9EdHFCNWE?oc=5",
+          "ts": 1781074800000,
+          "sentiment": -0.67,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": 1.5,
+              "dir": 1
+            },
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 1.0,
+              "dir": 1
+            },
+            {
+              "sym": "SPY",
+              "name": "S&P 500",
+              "pct": -0.6,
+              "dir": -1
+            }
+          ],
+          "category": "war"
+        },
+        {
+          "title": "La Bolsa respira por el desplome del petróleo ante la expectativa del fin de la guerra en Irán",
+          "source": "Cinco Días",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSkd1eTl4TmZuQ3gxZDd0cEx1d2QwZC1SWjNlUjR2WjdJQkhrclhBVGh0NnUtemZ4bDBxTTd4VXQ3QTR4OWU0a2R3Yl9EbXQ4aHhSaWEtRThkVlpMeGpsWFY2VV84ZHJBblRlZ3RYU19UNG10SVFVWXNhWHZoQ2hWZUNPUUdQdWF4M1ltalNURUnSAaQBQVVfeXFMT1ZOdm9GSmJnSzV1MjlFSXdEUkY0OUtLNmxJdzdMQ3pYZ19lQkpsWFRuaVJiMkozbHFKeXhjUU11c3prWDZ4a0NYMmxpT3N2czlleDk1YmxLRVV6OVRiMUc4MXYwbGZKNnI2d1RReHdMcG9PQm1LMlh4ZFVTa1R6SlVZVzZBaWF2ZXlOa3BRcW9sU2VTOEhLU3VoMmYwMENCMjFOdWI?oc=5",
+          "ts": 1780038000000,
+          "sentiment": -0.67,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": -1.5,
+              "dir": -1
+            },
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 1.0,
+              "dir": 1
+            },
+            {
+              "sym": "SPY",
+              "name": "S&P 500",
+              "pct": -0.6,
+              "dir": -1
+            }
+          ],
+          "category": "war"
+        },
+        {
+          "title": "La Bolsa se olvida de la guerra y empieza mayo desligada del precio del petróleo",
+          "source": "Cinco Días",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd3RHbkpjaTBENEd5S0FlSjVHaFVBbW5TTW9jRmV2bmkycUhaN0p3MThWZVdpOTlPTEJ6QjNCV3E5dTJpSklERURxWWtyS3V5UzdhQi1GRXFiX1AxcDg4MUk4R3hld2lTM1pqOG1xR1poMGpyUXVlU3RxTl93OHp6VF9kemRMV2RlMUFWeW1BVkwxNDZuWFd3Wk9jcTB3ZjVoQ09ZZ0hfcHJ4QWZqZmFJS1FMVTFQcldOTHpLTEZWWWhfVEVIeVI5NzI0Wk1RdURxQmNLRVhxRkZMSjBHeFZB0gHzAUFVX3lxTFB3YTQxeUlLWlNSaTJ3RW1nS2FtT1BncF9KcWZXeHFkWXd5S3JQYnMtNWNfSTN2VVR6b20tNFl5cG4zdmQxQjBSWVptcUhPRjcwWnR2c3Vhd0hlYnljQmsxWngwR3ZFbUZZcV90ZWQtT3NjTVdfV0t5VERjby1FTzN1cXN4NWFjcjlmTmt4a01kcnVyVVBweUtxbER4OENEMTFDUUNkbUkxZGloNkVKcVFsMVJkdVRUVGxMWjh2MG9XdjhCRE9ZcDctMkxLTGlxVlpPSkllTE8yMjdzOEFVQmstN0pmS1JGQWJxbUNmMjVKOTNUcw?oc=5",
+          "ts": 1777532400000,
+          "sentiment": -0.5,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": -1.3,
+              "dir": -1
+            },
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 0.9,
+              "dir": 1
+            },
+            {
+              "sym": "SPY",
+              "name": "S&P 500",
+              "pct": -0.6,
+              "dir": -1
+            }
+          ],
+          "category": "war"
+        },
+        {
+          "title": "Los mercados se alejan del abismo pero sin despejar las dudas: “El conflicto sigue un patrón de ‘reality show”",
+          "source": "Cinco Días",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOS1RwdDhuQjNzTlNLOGFLSkMxSVZhLUVma1N2NlQzbVpQOW54US1sb3daQy1yMk1KdTdEbkZmaDBPMWFsM1VQQzFjYW9Wb21FQ3FqbEFYYURLa0lYUE5BR2d2dWo3akxhM0JCR2NkTWdaRkVSNjJQVG1lZlFmZmF0YndHUzUxM0I1eUN4MGNHRmp1WkNTNUVMTTRucXFvSUc0Y0VlektjWm1hZjFucmM2Y1lLMUdmNEZ3c1pOaVNVNm5Oc1l5S3pyT0xENnZ1YmVzSE40eDNpY3QyempjaHg2dEdobjlRNUVnblVqOHRrVU1yR2hEWWM4cTRTTEtmT3FVcnfSAZYCQVVfeXFMT2t0RHM0UldzRnY1eG52Q28tb20tUWIzbXJkNUY1MGdHalREajNSOWpaU3FlSnBZR2VseEczMmNZV3RaSnBza2c2RTE2LUpfNEZLQkpPbWhBU2pNQ0FwLVRnbGlfa1RDbUpmN2d3a1lIVDBIQlI4c3BmN29EWmxMSEZyTTRaclVLVmNkZVN6b1RLcVRNNDJ6RWdnNVM1OTM3ZmJPSm1KNmFvZ0VVS1lFd0pXSTRWS3VQVkVYV0lvQnlZb0ViUW1JcWt0UHlzZFlpSFNVbVlFc1dvOHRQUl91V1B3RW81XzZXeWtSSGRqRU9YTHV1NnlzM1JITlFRbDBqak1CamVhTmxTdXR5NHNCZzZhc3MzWFE?oc=5",
+          "ts": 1775631600000,
+          "sentiment": -0.5,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": 1.3,
+              "dir": 1
+            },
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 0.9,
+              "dir": 1
+            },
+            {
+              "sym": "SPY",
+              "name": "S&P 500",
+              "pct": -0.6,
+              "dir": -1
+            }
+          ],
+          "category": "war"
+        }
+      ]
     },
     {
       "key": "macro",
       "label": "Macro / Bolsa",
-      "items": []
+      "items": [
+        {
+          "title": "Wall Street: la Fed y la IA frenan la Bolsa ante el temor a una mayor suba de tasas",
+          "source": "Rosario Finanzas",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNczZUQXN3TTdlSGJEdXF4c2hYZkF4WGhKWTdERzdqSDhMUkNCSk9uSmdYT2RaWDBnNnRKZ1VPQkpZZHFzRWtlWWItcmotMXZwZWx3RFZmLVBOSUdyMWQxUXRmaXJVRTFaTkpDenV4ejhqclB1dUxXdldUQXBUMk5SdWNKQ3dBQjFNcDJqN09YLVBRaWFuc3VKbGE2Sm9hbXhwaFRLR3JmVmF3QVV1NTJSSFJzd000Q3VSRmc?oc=5",
+          "ts": 1797390000000,
+          "sentiment": -0.5,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": -0.7,
+              "dir": -1
+            }
+          ],
+          "category": "macro"
+        },
+        {
+          "title": "Wall Street pierde fuerza y el Dow Jones cae cerca de un 1% pese al fuerte rebote de Oracle",
+          "source": "El Boletín",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS0VNZ19QUlQ3bUlVWW9Qd21xQWZBaDRscGo0dlpoQ2xHN21INmZMU3U2OHJQbUZRa2NIRkotR21sVk9sUHNSTE9fQWZDNTFQZkwxeU0xc3A5YndRSnpIR196ci1DeDRTNnRfTGtHYVpmZ0NzZkt1UzRTcWczRG9XRW1RMU54MVpIUUYyMDZNOEZFMTVwR1d6UlU0bWozZnliYTNNZjM1SW9lZUUtT1owYTE1aXY3R2Fx0gG-AUFVX3lxTFBMUVA4cG10eFl1SEpVSEVjSFI1VnZ4RmwtTF9SQndkdmlvbFJwY29pLWk0ZXpna1JMcHhubjQ3ZDI3VTgwSVJvVTlNMkFjSTBjVFBrNUNuSkZCNFZCZ2hhMnM2NXNKd3VnanJPQ1hvdTJlRXNvSzVkWVpRZ2J6WXRaUmNia3JjOWdMXzBHTEF4OFU1Wm9OUVdkZzRQcEM1UHFYRkdMUzVjWTZydkxySFlPRDE3dEdxQ0tDd3dESXc?oc=5",
+          "ts": 1797355848000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": 0.4,
+              "dir": 1
+            }
+          ],
+          "category": "macro"
+        },
+        {
+          "title": "Wall Street prevé alzas de dos dígitos en la bolsa de EEUU para 2027 pese a las dudas sobre la IA",
+          "source": "Expansión",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbXZuRnl4Y21jQ01feWt0UGlteVZfTl8ycVhDMGhyTXJiMjdDVE93bUZCeVRkNTdmdlJwQ1FoM2U5U1BmUzVQc09vanhMQXZncVN0ajZQR09CYm9salBhQmxMYTRxcmhJVzNSeFRKakRDNTVWajBmaTRKemRKSDVvZG5haU1rMFhmZXF4NVBPTVp6TG9YajRYQ0lsMEs1NkJOSWFUdGtKTEpKSktaM0dwTWcyS1Zyb1E2ZUV3cTVYdjFCYWlkT1NfWkV1ZTlDODJiWWRaNtIB1AFBVV95cUxQbXZuRnl4Y21jQ01feWt0UGlteVZfTl8ycVhDMGhyTXJiMjdDVE93bUZCeVRkNTdmdlJwQ1FoM2U5U1BmUzVQc09vanhMQXZncVN0ajZQR09CYm9salBhQmxMYTRxcmhJVzNSeFRKakRDNTVWajBmaTRKemRKSDVvZG5haU1rMFhmZXF4NVBPTVp6TG9YajRYQ0lsMEs1NkJOSWFUdGtKTEpKSktaM0dwTWcyS1Zyb1E2ZUV3cTVYdjFCYWlkT1NfWkV1ZTlDODJiWWRaNg?oc=5",
+          "ts": 1797329392000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": 0.4,
+              "dir": 1
+            }
+          ],
+          "category": "macro"
+        },
+        {
+          "title": "Bolsas mundiales registran resultados mixtos tras repunte de Wall Street",
+          "source": "El Vocero de Puerto Rico",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQLW9ZR1hNUkNmV2pMV010TG9vM3g1RkFOVnYyV0JRRktvOEV2anZFbzZNMnFyLVFaSFdQQkJfSlNtRExubDFPS0hVZWh4dTFMSmt1T2hiMWFtajlRdE5ZN1lLcEVxNzFLeHFiaDBhUi15N0d0T1JhOHNSb1Bsb3VGUVFGTUhGdkx6bWhZUHU0SFhLaERTcm9OV2EwT2JuWlBoTWV6bGFyaFFEcHZYVWVpdFo0cktSekYtTmhkMkZQYnRxTkJKQy05dTI4eHJhYnpfc3hXT2g1NUpuak1sOV9QenE1NWM5OTBGcE5QNtIB8gFBVV95cUxQeVc1cnBreGk4T0tyTzFFaU9pWnlCa2Q4bkFocGYzZXlMdm5xbGJueU9CcWZMSEJoREZQczc1eEdZLVdia3QyUXpzRkkxaGNzZzdmbnktY2ZjNUk4T1pnUkNTMk9HdDFCNkRKdTBZYVUxZjllaHUzN2xmSHhHTVhqb1lNT2Z1aFFaQzczS01VZFlfb2hHQkpSNUI3blpKTkktZkozaWZLYk00QWhYLTRyYkhCbjFjblYzblZrc2JKNTVNOXMxb2RhZHlMZGh4UzlWTVg0OWRvUVk5aHRNYXhYd0dWOWZGN1lhUTBxRkNZcWFhZw?oc=5",
+          "ts": 1797082020000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": 0.4,
+              "dir": 1
+            }
+          ],
+          "category": "macro"
+        },
+        {
+          "title": "Wall Street: repuntaron las tecnológicas, pero el Dow Jones extendió pérdidas y cayó 3,5% en la semana",
+          "source": "Ambito",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcENaY1hraGZlNFRiVXFpNUctRXFnOW5VblNjaHlTT3QzNXJBZXo1RV9nWDR2YWhtcTBBOHNyaUtzdGI3VHlpQkVLV2VaWkZjMFlmUjdsRlNIZGpRWElYTlYyYXhJSHVGZExUTE5JSWJDWDNwVHFZZnVnbjlCbkdPWGVUWGVvUWRXbkdoVXJ0Q2JOa2U1ODlfbjJSODBYTkF2NUtJRUh6MHZsSlVlLWl4MGo0dkNJcEh5RWF3cS1wclZFWFhmSTlhQUJtUWLSAdIBQVVfeXFMTmNUSG9ZTUlfSS1hd0lPTVpDS2EtNXpHczBaRjRsTTlfbC1LcjhSSWNZbHFHVGUzSGY1UTAxcjVwV18wTHdUSkxqaVJDSmRRZGZhdVlJMXV2QXJYd2dqUjVyTk9ZMS1PS245V2s1eFZyeFJ2SVNqOWJaaXFXQWpxb2plUkg2azMxY0tCeFM2cWxFd0ZzWTlUS25SOW5SalVaZXBFOTBwQlpIOWdLbmZqQVlKcWRmT3dac3ZUNXB5ak9xLXdab3E3VlV2cG5seDluOVFR?oc=5",
+          "ts": 1797036395000,
+          "sentiment": -0.5,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": -0.7,
+              "dir": -1
+            }
+          ],
+          "category": "macro"
+        },
+        {
+          "title": "La oleada bajista de Wall Street se apodera de Europa: el Ibex 35 cae un 1% pero logra salvar los 19.000 puntos",
+          "source": "RTVE.es",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbnJPU1VGREktVTRZWC0zajZveWxNcHk5T2VuSFBUdWxraENkM0hUaVNoLWNlbmFWT0J2NUNFaEhOazBGYzRzamxpdUhENmY4WWI2eGtjQkphWVQ1d3dMNjBaRUpxNzZHYmhfUXhjYk9nUVczMHJfTnZjbVZMM0hQMVZMU0VCOFNoc2Z5RDZBSVRsMmFLMURJSm1aOFpUbHVsdzA2Yy1TalhMVFhUWW1aTmRNQWhzcXRBeExCTHE3ekFMOFZjdlE?oc=5",
+          "ts": 1796986910000,
+          "sentiment": -0.5,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": -0.7,
+              "dir": -1
+            }
+          ],
+          "category": "macro"
+        },
+        {
+          "title": "Wall Street pone a prueba a la red de seguridad de la Fed: ¿cuánto tendría que caer la bolsa para que actúe?",
+          "source": "Bolsamania",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQT0dxeXdhLXpiRnRmaFNjMEpWZldXMmhIcWFtVTNrUUhkOWdxVEZBVUEzN2tFcFI2d1pzT2NtYW1EVWJmMGFOMlpnanMwdFZWN3FpeTlEbmRvVXQwT0pGb0tUZGxZRG4tRkVmQmIwbzA5MXY3azZQV1dMZTR1WlZwSEM0RFRkam83dFByN0pWQW9PWkJBWmVKOU92M2k0azlpVkxLQmZUZWpzWHpqRWlVa0ZLdlpwbUk4Q0lFR3NnSkVaVkxWd0UwNmNVcnBIeEFVVEpmUHdaNzNEQndvRkFuZGpGV3hWOFdHQkZMUG42SE9ETzFveFJXUTdtSDdlaEg0QndVMm9kcEJFMUFiWTM3eTc4UdIBmAJBVV95cUxPM2tBUnZHVHh4aEVPLWdwdThpLUtCWUNNa1ZvVnQ2aV8xR2NpWldVekhNclhQbTFHN0tpQ0JHQlRjcF9DOGpPLTdxNmtRZm81b01zcXc4YTdkLUduQ0ItOXhMMktpQ0xick92X1MwMUlGRDRXZ0g5TzI4d3FDMTg5UUZXamlWMFNtOWVZVC1TVFVYWk80UHppR2lSX181NXBDVjdQdEduZXdjLXBDSG5vcERtcFdpcWk0c254NXJuLTBfWC10Q2hQTEFyajdtR0tnNzExTE9UdWNVUEJKMW5XVWEyN1h2MEJRSzUza2tRaHRuZ1AtbVU5ZXpEZmhFSllYWnRsdTNWc3VTbXJacS1SUldmdFJiS2VG?oc=5",
+          "ts": 1796985466000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": 0.4,
+              "dir": 1
+            }
+          ],
+          "category": "macro"
+        },
+        {
+          "title": "Fed pinta Wall Street de rojo: Escenario de tasas elevadas ‘tira’ a las bolsas a nivel global",
+          "source": "El Financiero",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdkpPNmk5Q2RrbGtvcThUWFlXT0ZQTFIxd3RVeXZ0d1ROeU1lLThfWWFsU0hETzByNVNOcG9iTmk2di04SDZKa3Vwd2g1UFd0RlhsWkpiNjZjVTZRejRHNURiU2RJRGJKdHkzejBjMU84UGRQWldoUHphN2JDRnlMQWUwRzA0TkM4WGp5Vjl2eXVVaTlsdWp6OURadHk0cWtxNVE0Vm9KWnIyTGpiSEN0ZGVEdm5OdkdjNC1oTkFOTU1JRXo2Z3RQTExWaWFpa3JnY1BmOHo0N1U1cjQ?oc=5",
+          "ts": 1796979040000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": 0.4,
+              "dir": 1
+            }
+          ],
+          "category": "macro"
+        },
+        {
+          "title": "BMV y Wall Street hoy: así cierran las bolsas este 10 de diciembre de 2026",
+          "source": "EL CEO",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdERUNXU1YW9HRl9iZ09oUUR0cXpibHRxenlHODY3NXFMRW5BQ0lHSll2djRUdzNZdk12WjdvX1FnMUpyQ2NiTkJJUE5NeEJGSnR3YUtrNEZtNjJJbEJTaTdtTVAxa2FES0FITHh5Y3d2QzEwcXU4QnlqZE9RMHRaZnJjVjlWeWZUb2c?oc=5",
+          "ts": 1796941341000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": 0.4,
+              "dir": 1
+            }
+          ],
+          "category": "macro"
+        },
+        {
+          "title": "Fuerte caída de Wall Street, lastrada por la Fed y la IA",
+          "source": "Acento",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTE13ZlZPS0NKV2NSOUlTYkZzRzMyemY1V09fenBCMjdBdFRhRGhTMWhFSWMzMk5CcWROeE93ajA5Yk9UajB2STg4OGw0dGxYUng0OW9yc3NDeFNRZkNhenNfSkk0X0NHY285NWZVYUh2SndKUDZxR2h1aWlwNWxaejY4WEhMVjBJSndQOWd6SDZuX3BMZ0F1TEhuLW80ZkNv0gGgAUFVX3lxTE9MTXdmVk9LQ0pXY1I5SVNiRnNHMzJ6ZjVXT196cEIyN0F0VGFEaFMxaEVJYzMyTkJxZE54T3dqMDliT1RqMHZJODg4bDR0bFhSeDQ5b3Jzc0N4U1FmQ2F6c19KSTRfQ0djbzk1ZlVhSHZKd0pQNnFHaHVpaXA1bFp6NjhYSExWMElKd1A5Z3pINm5fcExnQXVMSG4tbzRmQ28?oc=5",
+          "ts": 1796934650000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": 0.4,
+              "dir": 1
+            }
+          ],
+          "category": "macro"
+        }
+      ]
     }
   ],
-  "tickerBoard": [],
-  "ecuador": []
+  "tickerBoard": [
+    {
+      "sym": "NVDA",
+      "name": "NVIDIA",
+      "net": 12.0,
+      "n": 7
+    },
+    {
+      "sym": "ITA",
+      "name": "ETF Defensa/Aeroespacial",
+      "net": 11.8,
+      "n": 20
+    },
+    {
+      "sym": "WTI",
+      "name": "Petróleo WTI",
+      "net": 11.1,
+      "n": 21
+    },
+    {
+      "sym": "SMH",
+      "name": "ETF Semiconductores",
+      "net": 5.9,
+      "n": 6
+    },
+    {
+      "sym": "MSFT",
+      "name": "Microsoft",
+      "net": 2.9,
+      "n": 3
+    },
+    {
+      "sym": "SPY",
+      "name": "S&P 500",
+      "net": -2.6,
+      "n": 12
+    },
+    {
+      "sym": "AMZN",
+      "name": "Amazon",
+      "net": 2.3,
+      "n": 2
+    },
+    {
+      "sym": "AAPL",
+      "name": "Apple",
+      "net": 2.1,
+      "n": 2
+    },
+    {
+      "sym": "GOOGL",
+      "name": "Alphabet",
+      "net": 2.1,
+      "n": 2
+    },
+    {
+      "sym": "QQQ",
+      "name": "Nasdaq 100",
+      "net": 1.9,
+      "n": 17
+    },
+    {
+      "sym": "META",
+      "name": "Meta",
+      "net": 1.2,
+      "n": 1
+    },
+    {
+      "sym": "AVGO",
+      "name": "Broadcom",
+      "net": 1.1,
+      "n": 1
+    },
+    {
+      "sym": "TSLA",
+      "name": "Tesla",
+      "net": 0.7,
+      "n": 7
+    }
+  ],
+  "ecuador": [
+    {
+      "title": "Ecuador y Japón trazan la ruta hacia un acuerdo comercial: ¿cuánto compra y vende el país a ese mercado?",
+      "source": "El Universo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN0hxTTBmTzJnTGk1WDYzbTNscGEyNjBVbm4tSEFRMExrSFR5cTVoRVNMQ1Z5b0Mwcnp2ZHlpM0hwenJBZ1FKZS13eE1pR3lpdi1NWEdkTTUwTE9KdUZyLUdpcE13QVFiLVBhQzJRQi1PNE1pQkJFMXVGZTB4djFTbE82MDAzUTBuMXRoa1MzQXdXZy1Pa1FubjVLWHkwNE9xbWJiT25GRVJYb0J1Q0R0NVR0eURnSlFSUmlkSmRxZXVKLXNnMmp4NtIB3AFBVV95cUxPQXd4MjBYeFRnUmtvNW9XX2FKMjBVa21YekNKcTlkcGhwcnh5MEpmcHlKbHQtWmhuWkNpUU1seUhNVTVES1hYOXRiS0lvcXhVLXpINlp6Wm1BeGZvbkRKMzg0Z2pTUnhiaWhtcEdTOHZNRnVrS1pEd2Y0V2hoOGlab1JmZkRXLWQ3TmtuaFItdFVuQlZhTkNTbkJ3ZGRzYmZfSnpGc1RyU0dlc1ZtSmpjUHVReG9JS3ZVSVpOcmNUTWVnZ1pHQ21UbkVjaHVwWmxnZXdLbk9ORWIwa2JD?oc=5",
+      "ts": 1797541200000,
+      "sentiment": 0.5,
+      "tags": []
+    },
+    {
+      "title": "Ecuador gasta más en importar derivados de lo que recibe por exportar petróleo",
+      "source": "Ecuavisa",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeWxxVWd6WjNhb0tQYkNaS3ljRHZRSklVdkFLa0c2S2tmdklBazNEQTJNcEhKbG5oQ0gta0JPdFNtZTJDaXdib1o5clNLTlZmVE0tYXVBTFNDWmItQ1QwaWtzZnM0NHpyaFM5MFdETTFibTB6Uy1Tel9YVkdwRGZtWDZtWUszemE3SlpNbHBmM05GQTdJOXdfMU9zTUjSAaIBQVVfeXFMT3hrVkN0TklZNUtSbHBjbUswa1BlcUtRblFyZjB4SWI5TWxVZ3NkVlNwZEc3YjVrNXUwWmViT0RwMmNlTDA3SThuUmc5ZEJORERlV25EdkxKZEVzd0lDeEhsY0MtNXpxX2FRTjZpNDdJN2xuaWNMN1ZXVmxPNjJjWW5uQndFbDdMcEx6aHJEd3pUWjdaeEFCQmd3UXhnbEpnYm1n?oc=5",
+      "ts": 1797296325000,
+      "sentiment": 0.0,
+      "tags": [
+        {
+          "sym": "WTI",
+          "name": "Petróleo WTI",
+          "pct": 0.7,
+          "dir": 1
+        }
+      ]
+    },
+    {
+      "title": "Mercado de valores de Ecuador proyecta que las negociaciones alcancen el récord de USD 20.000 millones en 2026",
+      "source": "Primicias",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV1JFWTBjUDlYTkFJWl9rWjFaSWIyLU8zaU4wTUFhNnpEWnI1bURrZElzNlJRZmk4MHlxVk11Sk5abjdBVDkxM20tOWVPUW9ZeUFxT29YOTlaRXJtcjc4OTRhUUowM2xXNXA2SXZzT2NRcEdGcG5DQTduZURxa2tOWkVucTJ1OE1PQTF3Smt5OUZLSDhxa1FTeElqeXlEVFdRbThKZmRaTVdMVmIya3JvUkxKaUhMcVUxeHk0QjJETGxsUQ?oc=5",
+      "ts": 1796284800000,
+      "sentiment": 0.5,
+      "tags": []
+    },
+    {
+      "title": "Camarón superó al petróleo en exportaciones de Ecuador en 2025",
+      "source": "Data Portuaria",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOHBiSE5tZHlfOUZ1VU5qc0otc1FvVjItcElrXzdNQU5uWkpYQnRPZTJ5bVFBeF9GMVN2T2lmX1hUa3QxVUxtbFdBdzh4UjlmTno4a2FBV3ItRFFuRlVxaVhRMk9CaElvc3pUQm1zcGhFZmJZc1A1dDR3WjZqY3dhRWtpRHhBb2Y0WHNDTGRGVWo1U3VwXzVqbzVmRDZLcDl3YjNNcW9TdEstVWYzd3cwLVE2NDJma2VfOEhYd2duclNVdw?oc=5",
+      "ts": 1796198400000,
+      "sentiment": 0.5,
+      "tags": [
+        {
+          "sym": "WTI",
+          "name": "Petróleo WTI",
+          "pct": 1.3,
+          "dir": 1
+        }
+      ]
+    },
+    {
+      "title": "Ecuador obtuvo USD 7.004 millones por exportaciones petroleras",
+      "source": "Diario Los Andes",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUtibzFldWNQR3BGM2FNeUF1SHBiT0dIOERhY0p1YVdFbThkV1pjeDZ3a1BsRThMYlFRY0ZQc0RqX1IzeWZoSHZtMzNSbk1yZHhURjFzMTQ1SzFJd2xBN3NnSVMzODJSRTR5UW1saHg1WlllTFNlSDRTdVRiODRVYnJRVGVnRVRKUzlhQ1F1dHlXbGhnSWZCaQ?oc=5",
+      "ts": 1795766400000,
+      "sentiment": 0.0,
+      "tags": []
+    },
+    {
+      "title": "Ecuador alcanzó $7.004 millones por exportaciones petroleras entre enero y octubre de 2026",
+      "source": "El Telégrafo (por eliminar)",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbWRyRGdBU2MxSHZtaExiVDZnZlRjZG5LWDZRSGF1N3ZnNWhKcUhycC03dzFvRkk2U2NvVjVlSG1SV3ZsMUx3NDE0WXdsZDNWd3MwMVlEUXowYmVoTnNsdWF0NGlWNkVobGN5WFNaVFpmS2s5b1o4MHA2NDBlYjE1ZWFKTE10aktJV2Z4dEZYd21VbTg3WmFqY01CSlM4RmhBbUQ0QmdScmhSM3lEbFo4Q2pPQWdabGxGOTRvYTVxLWhUelQ4OUZ4dDhHb0FiZ1NiMC0yOHFBYlU1RXNVa2kxeQ?oc=5",
+      "ts": 1795593600000,
+      "sentiment": 0.0,
+      "tags": []
+    },
+    {
+      "title": "El comercio exterior ecuatoriano sigue apoyado en el crudo en un año de tensiones logísticas",
+      "source": "Infobae",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN1VjTGtzazYycDdjYU9uZngzWDV4Ti10ZW1NQWJpMmZkVmUzekRQdzBsYlQxblVmT3VCTFdqRFdVNk1uM3VKMkktYWViZjVSYm04LXl4bjZERTVJOVBLWWFJM3hQaG1uaEdRejJLZ1BMZlFpcFBMbkRtRDMyVGF1elB2dGFTdC11Si1hUDEzdUFnQlF0RTk5M2xKRjJCM0hLT3pja0w1R0ZzRGFUTmlzT3RuTWotQWQwcUR3bjhOOFVSOW9UenNzNldLODJ5U2N00gHrAUFVX3lxTE5pbE5uTnJGdFBsVkJVNllaRGRLZkpzQ2lzczE3aThyV3M4aWNkZmRJMDZYcFZmZWVwZXNlbFFxVzJTcHFJZTZHTXU4b0Vyb1lOcUk3d0FyREpoeFFEUDE3NmNSekQ3OWIwbk5NalZhNFVfWHJ6QjFMV2FsUmh3aHU4V1NpYldtZzdqS0xVV2VOdUN1LXJ5NE5yZUFSei13VDBwOWI2Z2hhOHB0cmVWTG9MWXVtNjJPUW9lYlZXdU1YODJpXzB2VE1CeHVTaWZrTnJSYlMzWkpmaC1IUWl3NTRwZEFaWHdPdTNJbEE?oc=5",
+      "ts": 1795593600000,
+      "sentiment": 0.0,
+      "tags": [
+        {
+          "sym": "WTI",
+          "name": "Petróleo WTI",
+          "pct": 0.7,
+          "dir": 1
+        }
+      ]
+    },
+    {
+      "title": "Exportaciones petroleras de Ecuador generan USD 7.004 millones en 10 meses de 2026",
+      "source": "El Diario Ecuador",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT1N6OFpCY2ZfUWxHUGRMY3dmQXlORkFDcEhhRnFkWWJaZ2t4WW5uWkZDaXFLY01XOTB3Tm13ajRRelpOSzdUMFNJd21sYzhSOXlKeEV5cDFPQVRPb0l0TE9WdmdhRE15RkJraWxvQl9xNWxEOWdCRHVsemQ3czZFb2lyaVBaTDNZS3ZoUXJoMEdWRkZiOUpkck1TYUNDQ2RET1E?oc=5",
+      "ts": 1795593600000,
+      "sentiment": 0.0,
+      "tags": []
+    },
+    {
+      "title": "Las exportaciones petroleras de Ecuador generaron 7.004 millones de dólares hasta octubre",
+      "source": "El Periódico de la Energía",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOXdIdkYtazNGZWlBaEF2eTYtTTZsb0hKek80Tk9JbkNfNEQ0anJyZUp6bm1fLVhhN0VUbWpvbE9TUEMxTGpwRnVnWFlDSTRuUWFFU3BtUmdYUlViOXBwc21wQnNZTFlGNjBlUHhiM1BvZlQ3MzBQamtOUGdqaTFETTZ4X1RUdktnTXdTVElMaDJMWlpiMnlLRy16aUlaMy1XSmMyNl94NGFrYTl3QnJoNjJxcnhsY3dSaldqRmVOdXA5UVU?oc=5",
+      "ts": 1795507200000,
+      "sentiment": 0.0,
+      "tags": [
+        {
+          "sym": "USD/MACRO",
+          "name": "Macro / dólar",
+          "pct": null,
+          "dir": 1
+        }
+      ]
+    },
+    {
+      "title": "Leve repunte en el riesgo país salvadoreño",
+      "source": "La Prensa Gráfica",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTG9NRE5LM0duSVA1YUZjSS10OGpZYWNSSk5kSElJc2RyLVlkWmo1UWs5UjJTSzNGMkNacGtvZGcybFc3Y1pvbUZmTm5rSzBTTDg2N0RKcFBEUnpKQkIzNjRvWDIzWW9PTmMzLUkyV2tCWWM5LUVSWEJ4cWNsd1FhTjFMemE3VUdoLVJCcC1MU1RfdkdteF9RdUJ5TjgzX2huRGluMA?oc=5",
+      "ts": 1795420800000,
+      "sentiment": 0.0,
+      "tags": [
+        {
+          "sym": "RIESGO PAÍS",
+          "name": "Riesgo país (EMBI)",
+          "pct": null,
+          "dir": -1
+        }
+      ]
+    },
+    {
+      "title": "Deuda interna al 9%: el sobrecosto de financiarse en Ecuador y más de $7.700 millones previstos para 2027",
+      "source": "Diario La Hora",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQT0dWRkVLeVpiYl9YdFNUQ1BiLUo5Z3dNeGN1RTgwVmtFNHJZeGJ6anNTMFBVVm9hNkR1UjE3OEJMREl5VlBrSlVPNG5FeWpmSU56S2l3Um9zZEk5dHZTQ1hMVGhzQ2FLek5YaVh5cmJ6TVotbjJ3bUZwLVpjRlZBbjk1dWtsSTJQQjYtX1AxNHlVUklMSmo5ajdhWDFxdEZqWE1GZGU3cF9ybUNna0t0M0RDMG5YQU4yS0Z2UWZnOVAxd0dQaTNpMWlaYlpoZ3ZicTIybndLTlRFa2Voam1SZks1ODdEd1lzUjAwYQ?oc=5",
+      "ts": 1794988800000,
+      "sentiment": 0.0,
+      "tags": [
+        {
+          "sym": "RIESGO PAÍS",
+          "name": "Riesgo país (EMBI)",
+          "pct": null,
+          "dir": -1
+        }
+      ]
+    },
+    {
+      "title": "Ecuador — BVQ y SEPS renuevan su alianza para acercar el mercado de valores a las organizaciones de la economía popular y solidaria",
+      "source": "Prensa Mercosur",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQXpkQUNXZkhYci1jWmRhMm1YY2pKeDI3cGYtbGRSZ1VNZzJMQ0xMcFhkYXZ4Y25PVGlkb3JvejRlempJdnRZeHZ5eVJibHRJM2NCVTlxQXpBMzJBRXdDT3JDV1RBb1RZRkFhTzdMSmVYLVNlOG9GVS1kUmw1em9qNnJSemhVc1k3WnhIaUZUNGRSMC1LZlk2dllfbktxWlN3bVN6WnhfR2prUDhuX3YtMjZrNkNkM203QTVIdzBQOENIV2MyTFV3MjBHY3UyM3FkblRzVGZEb1VRY1Q0LS14dFNvVmNsUGVnelc0cHNUMEdSSEs3a0Fjay1pckY?oc=5",
+      "ts": 1794902400000,
+      "sentiment": 0.0,
+      "tags": [
+        {
+          "sym": "BVG/BVQ",
+          "name": "Bolsa de Valores",
+          "pct": null,
+          "dir": 1
+        }
+      ]
+    },
+    {
+      "title": "Industria automotriz apunta a captar el 30 % del mercado de camionetas con nuevos proyectos de ensamblaje",
+      "source": "El Universo",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOcWdzRlZGd1M1VjFZOGpvX1dvZTRIWTRTODJDTDdyY2xwQjJRQnBuUm1LTGtnOVh6ZFcxbThROXlFTzVQVHBxNFpnOUFpTHgzM19xaEdqbngyalVGRXFzMnh2RFBqM3l2T185XzVULWpDbS10c2U5REFUYm44SVk5MllNUmd5MURyYVIzQTAwV2NPSkFpRnVaRkpCZ0dueHowZ0VQZ2htenpqQVROVEVFUGs5cFBTVllFYnYtYy1ILU1TbXNNV0p6N1pTZS1aN2FmWlNZQjRyUVB2bGVOVGR0UDF3NFI5a0ZxUXlyUG5pSC1pb3lrcWxDQ0EzVE5mWXA3Ukg0bWdzOU8wYXJsYnVWSk5zRXJtQdIBqgJBVV95cUxOdGVNd25vWGVkMXdUSGVRTmRvQ1ZKeE44VjAwQXJDeUZmbXI0VVZ2aDJqcl9ZUW8xRWFkczdwaGdCbEJJTHo4QnluM0k3RVZvbkpIQW03Tm9OTzNwWUlTVGEwMnBsdEhLMFlQZ1lmY0cyY2lDc2p0aWYzOXdMcWV0ZS1nWVU0eWppbC1pVTdGNmVhSy1iVXdIMkNVQjFadUxJSHFMTktib0J3NXZkeDhYNGs2dWw1VmlSeG41NEg0ZTZTUGhRam5CU2ZRTWV3TGN6YkRDcTdsN0E2YWkzQjJlaS1CTm5rWUxoc0w0LXJqX3B2clpWcXpISVdMYjBZamh0TXBWREZSOWlaUVhXU2lGSHJBUVZodUF5WE01T3VoakZnNm05VllRQm1R?oc=5",
+      "ts": 1794902400000,
+      "sentiment": 0.0,
+      "tags": []
+    },
+    {
+      "title": "Nutresa adquiere La Universal: cómo el nuevo gigante del chocolate reconfigura el mercado en Ecuador",
+      "source": "Diario La Hora",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOVdmQ18ycnM5bUFzejFMWFVjYWxVUDVITkx0UDdYdjdWTVZlZ0lEVThfNVhTcUM4enZIalFQZzAtc0pJNUszcUxwTVpBLUZlZVNwUkN5OUFlbTMxT1lwb0h2M0RaOUdCWDZPbXdkaDVMUDJ5TUJVdHhFVkRFWC1Ra0xwbS1vNURDVktaV1hOVjF3bDJaaDYyVGpPa3VTNEtSRHQ0U2tCOEZyNkc1ZzFwU1VacEdkYnNQR3JEY016RUFuNDgxTEhNSDluUkp1SjhGeWFDTjdWVno5TXZWX2s2RVB5SkEzS09L?oc=5",
+      "ts": 1794816000000,
+      "sentiment": 0.0,
+      "tags": []
+    },
+    {
+      "title": "Banco Mundial aprueba USD 30 millones para impulsar el financiamiento climático y los mercados de carbono e...",
+      "source": "Ecuavisa",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTzJLNzRuc2Qzbjh0TzYtV29XOUF5eDNfR0hMUnpiRTJ0c1cyc2NPUlRNem9lanhOVlZQcG04WUJCWUZybDdBenFHekJzb1o5UUhBTFNPUjY0TnhZVnBuUUczSkZlV0stcU9WOWI0Ykx4LW9FYVc1UmN3YVNNNUstdE8zUGFzLV9LV1JMSFRXckNSVEMtbkY4VVFlVDR4b2xvVDE1UkpxSXBPcWFXWHZqYUV2SGR2bTV0NWszaDVaMm1vV0VJU3YxWG9fR1l4RmhVT2fSAdcBQVVfeXFMUDYzMUo4WHFYWDdpbmhLSFFXRnVpd2twMDA2c2I1NVY2a1lGaHZ6VlRKUW1kZmU3SC1nR0s4aFl0N2ZaT0Q2Rmg2dTRlLXowSzBycVhQUFZWQzlwYm1PWmw0OTNRNTRFUzduUVJwQmwzSUR6bmVENGd1ZGg4N1YwRGpYRkNTeVBBUjNJU05rdVlveTFCUmdFck1iWHZfWG5FQ2h6cUpJTFJ0bmRZVG9za2g2cTBpRUc3ZWE1bnN5WlgtdS1fWVJIUmtnb0p1Z05zdFNHRF84V2c?oc=5",
+      "ts": 1794816000000,
+      "sentiment": 0.5,
+      "tags": []
+    },
+    {
+      "title": "Ecuador prepara su primera emisión de bonos verdes para 2027",
+      "source": "Diario La Hora",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONGd5ZnlkdlR6ZXdiMTdlRzh3S1NwRUx6RG5TZnBqWmktUHpKZVgybDlDX2RDejNhZkFVY1o2ZHV4UHI4ZnRoVk9VS0FqaWJtZjE4S2hNTnNaczZXR1VQREVDb1d3b3BVS0Q3Ukg3YkFkanVXc256X1pjZ3JRQVdOMndOSS15UjVySi1IMjFZU2t2Ui1Na1QzNmtZd0hpSDFhamRjUnpuR3h1ZnhmRnE4Z2pmNEg?oc=5",
+      "ts": 1794816000000,
+      "sentiment": 0.0,
+      "tags": [
+        {
+          "sym": "RIESGO PAÍS",
+          "name": "Riesgo país (EMBI)",
+          "pct": null,
+          "dir": -1
+        }
+      ]
+    }
+  ]
 }

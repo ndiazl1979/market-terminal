@@ -1,10 +1,26 @@
 {
-  "updated": "2026-12-20T13:39:54.619989+00:00",
+  "updated": "2026-12-20T17:56:23.674175+00:00",
   "categories": [
     {
       "key": "tech",
       "label": "Big 7 / Tecnología",
       "items": [
+        {
+          "title": "En lugar de comprar acciones de Nvidia, Berkshire opta por recomprar US$9,6 mil millones",
+          "source": "IDNFinancials",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWFloLXR0QW9VRk9DeUNJbDMydm5VLUw3bjJjeUUxbUYxcGpObkFreDdMazZiZUgtVGpKTmtIeWdJaUktcVZLUWxIRWR0TXZHRFQ2U2hnRTFOVmlweEEtRXFVRFctdFNpQUxGeHlYSHlWZmJLYTZqampQVXNaU0ZPMVJIQTJZZG42WUU0R0hOTGwyUjBZT0JZMXVBUVRnMEJOemZYU0RnSjdLbmEwNkxXWi1KMHMtajMtVlhTRWtXaGZ5b2pyNk5taHNn?oc=5",
+          "ts": 1797775200000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": 1.8,
+              "dir": 1
+            }
+          ],
+          "category": "tech"
+        },
         {
           "title": "Pronóstico del precio de las acciones de Microsoft: ¿cuánto valdrá la acción de MSFT en 2030?",
           "source": "TradingKey",
@@ -15,7 +31,7 @@
             {
               "sym": "MSFT",
               "name": "Microsoft",
-              "pct": 0.8,
+              "pct": 0.7,
               "dir": 1
             }
           ],
@@ -75,7 +91,7 @@
             {
               "sym": "NVDA",
               "name": "NVIDIA",
-              "pct": 3.1,
+              "pct": 2.5,
               "dir": 1
             }
           ],
@@ -91,7 +107,7 @@
             {
               "sym": "NVDA",
               "name": "NVIDIA",
-              "pct": 1.5,
+              "pct": 1.3,
               "dir": 1
             }
           ],
@@ -124,22 +140,6 @@
               "sym": "TSLA",
               "name": "Tesla",
               "pct": 2.7,
-              "dir": 1
-            }
-          ],
-          "category": "tech"
-        },
-        {
-          "title": "Acciones de Amazon hoy: suben un 1,91% hasta 264,38 dólares",
-          "source": "The Officer",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUFczWkFuTGp4NjB4aG1GNWhYS1B5SGVHU0ZRMzlLVVZqTGpCUFNRUzc3RWk4WTE3WUdXTlh4TFpoRkNaTmhOQW9mUTVib0ZRRmlQcFJYMG9YcFlJSUlzZ2ZpTy1VVEtCSjRRRld6cU1CdEJjdkxLMTlPcThHSllnTFZWcng?oc=5",
-          "ts": 1797638100000,
-          "sentiment": 0.5,
-          "tickers": [
-            {
-              "sym": "AMZN",
-              "name": "Amazon",
-              "pct": 1.4,
               "dir": 1
             }
           ],
@@ -184,48 +184,150 @@
       "label": "Semiconductores / IA",
       "items": [
         {
-          "title": "La Inteligencia Artificial dispara de forma preocupante los ciberataques: \"El valor del dato sanitario en el mercado negro es muchísimo más alto en la dark web que el valor de una tarjeta bancaria robada\"",
-          "source": "COPE",
-          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxONGhVaVFkbVVaUVlYbmtQYXlUTG16NThwbXZOTjVRTFFpT2M0X1ZwUXVPbVgtZnVvdS1YX0dFaUhaWi1uQTdncTd1d2xodHc4dUoxVmoxSDlCLUdJWnhtbkt4bk5qSGRSY1JIWVJLcVJkbTRyb2l6ZmJ6eEtZWm5ZZ0sxSkN6Z2VRTHM4NHRHNHl5TExjbWdCSmxrc3FiVnpzSXhEcEg4VjROUXdZeUZfZTRldlpWcnpSaTctZklPWkt6TXpqX1R2MC1vYUZ5UDVaN2V0VUo3djJLaFNkLWNyZkVjbDZLazVSTGg2V0JqTVVzMUJGSlh0VkctZVJLTjNMamtNYmh0XzFlVnM3VGZyVDJFQ0NoLXpRZHlGZU1PU0N3Qk9zUDdtSFdObmdCQUs2YVRTdGRUaG1XUQ?oc=5",
-          "ts": 1797769296000,
-          "sentiment": 0.5,
-          "tickers": [
-            {
-              "sym": "SMH",
-              "name": "ETF Semiconductores",
-              "pct": 2.0,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "Microsoft acelera el desarrollo del cifrado poscuántico: Reuters",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96YXN4SThoRkRTYmdyeEVkR1E1dUJmSXFoSGZTZU03NnBldW5sYlh4UlBGUmQzUF9xYlctWk1fVDFMQ1JGVnZyYU5tNlhnTmY5bzlfOHlPR1RXdXVDdmtMLWdPaDJTdG4wem44cFJiUQ?oc=5",
-          "ts": 1797767580000,
+          "title": "Planes 401(k), IA y economía de EEUU: ¿por qué es tan importante el escándalo de Nvidia?",
+          "source": "Telemundo 52",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRGphOS12eHhiN0xrLVRPRGFPODEtMEhWNGtpN1QxQ3FlcFFFTUlmR0ZSMHI1SWt4UksydlliaXVuWEEzM2RnSnpLbEJDZjlCUDdEcDlJeVlQN19xa0V3bnlud0IyWS1RQXJ2NlduZjhreVQzZlROQ1UyTzIweFNpaUltZFN5M1dDRzZN0gGTAUFVX3lxTE56YjNheXJoaVVMdVRGS191SThTYTllNlNZTEFINGxySjYteVU2SWdFLUlLdUF0SDZLd0xORXVLdUZzUjRxWFVFc1JJZVBsMnZOZVZ0Ri1JVGx0M3RfOVZhOUdCemF5TmJ0ai03OUxoOXc3WUtBWlg3YkRZZm1fN1JtM3FLZ0xaMkpzMmhVME0xMjF6VQ?oc=5",
+          "ts": 1797788745000,
           "sentiment": 0.0,
           "tickers": [
             {
-              "sym": "MSFT",
-              "name": "Microsoft",
-              "pct": 0.8,
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": 1.8,
               "dir": 1
             }
           ],
           "category": "semis"
         },
         {
-          "title": "La inteligencia artificial busca revolucionar la ciencia: Anthropic destina 100 millones de dólares a investigar nuevos hallazgos",
-          "source": "La Razón",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQSkM3cERET3dxa3ZvSDlYNUZGTDk4YWNCZC11ZE4telFSeXcwNmY5LWltVUpzR1VvNzFQUzFTMU9tMjhGNVZSWFducDNLQlN5MjRNcm9zQ0NxZExHOUJkQldxWmdUdkFVZDFvdDRDU3BYODB2X1ZtQktCUUdlVnlsUjJIc1I3R2ZmY2ljeHFOWlNnWEZ4OWFMbnROdFFrbTdPUFBVNzZpckZWejYxMWI1ZUhLbm9FU09vNGFfQVFNa2huOHM2XzdKbWRuZ2xOTUVuQlViUVV3RU5xOEN0WkI3clNvcDZDTzVjd3JtcmNDZW04WGx0TFhUVEJfdVo4b1FDUzBWXy1DTXZVTmJyTHo3dHA4Y2s3cGFw0gGsAkFVX3lxTE9QQkFyR0tFdFRieWRRd3NmX1BOQ2NYOHNuSXdSYlpJT0lXLWZuZWh5cGFSNFI1bFpDYV9Mbk9LTWRoYkM2NkgzUHpBcnJBRUVWTVIxd0F6ZjRhMk1rY1k5dXNUVmhxRXVpUm9aTkhlUjZ5eUxHLTFYRUlkSF9sR3otQVQzN20yOHdpUGM1TUxxTG00ZXhMOXN0cFN0ZzM5U0FKV0NUT3dJRlRnZlFGOGpoM3RYZXl0V0E5eHMwQjIzaWUwbWEtR0Y0UTFJcmZaRmhOSkVSRUVZdVppcVkzd1NwSnB3bWhmYl9LSS1TbU94WFFmaUEzRkoyWnVTM2hVY0I1MG11VnlfcHVJUXVKY1YtSTRFc3FBNE81S3lGdWhoMi1TcXVuZFRFejlLTQ?oc=5",
-          "ts": 1797763139000,
+          "title": "Senado de Estados Unidos aprueba nuevas restricciones a la exportación de chips tras escándalo de Nvidia",
+          "source": "El Economista",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTnNQWEttUTd1WWtqaXo1TmtBanRoT3FpamRMVUhyd21pYkNZVnlWbzdSQVVRektRbGhkcTVZYlEtSEc5aEpqNVV5Qlh4N2lrTUhtTllUaUJ4VFE4Z3E3SGQ0RERKbFZzVU1EbUtwTlA3aDh2Sjk2ZVNqVFpodWsxMFZyNDNhTDJndXJiY2w3emlreGdlXzZTd0JNeVBfVFRqN1A4RmxIZU5GVGFpUGdrcjRrSEtlVEFrdzVOQnhyT2xiMlNVX2hVRUlTbFdEV0ZORnlPSnIyZGwwQmhySWRHa25nS0VYaWZmQXfSAe8BQVVfeXFMUDNqMjA1RlFLZ0w3WFNEbFRtYmZLTzZkdHFqOW5FN1hrei1odWxDS1ZHV0l2a2RpSDd6RHNvay1lbk5xbTR6eEFCU3djYUJORGVVa0Q5R0hfSnZsVXoyN0FHQm9IUkpIQ09MYjltejFlUThKZEduMFctSllvbDBiWHlwaGhKT2prOFF5TE1UeEhZa0FpUXlJcTlCX1Bpb0I1aUtOQ2d1S2prMEhWS2FCdW5naWdsazE5SXZPa0tWSkdHeENxeGp1LU5PcnZUNlZSbmExSFNnY2RPUXY3RmlQdmJlOFM0SFVyM1VaSFcyWEE?oc=5",
+          "ts": 1797788704000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": 3.6,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "EU endurece controles a exportaciones de chips tras escándalo de Nvidia y apunta a China",
+          "source": "Excélsior",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORDZHQWhORFl6U2pZSHluQU14X3M2ekxHMUpISEhMdXJNSFI5OFl4T1BfQXBVYmx5bTczeUpUTWcwamphNWhJZ25Qc1RBTURXQkpKUE5nMWNTU1FIOUEybWx2UTR4MDdnSTd1WVZzSDMyZno0WFVpOWFFdWJNMjZ6ZXVCbUpOUG5uSVZJY1JmRGtockJiRXhmNHF3SjBraGNaTVk2M3FESXVIZ3BzOU5MUWVLYm9tLXpDclpsMjVB0gHDAUFVX3lxTE5UTXIwMWhWVDlSVEl1T19RZXl3S0hQWkpCZGNfa1NwbXJzMGlFTGNTcUdvLWJxTXdkNHBvS1BhbnNEUE5iQWVidF9jdUs2MjhNQmtINjl0OUx5UlRMNWlWd05GeWNJSXBYSGJzMFQ2LTVxMnppUjRlbkZ3R3lZVUNCX01USm83dXhmSDA0QUFhZDhWWWhqVjdCM0xqSmtoZjBZRTlGWEduTXhibS0tRi0zOU1RWWFObzdBVjQ1Z1JfMjFvRQ?oc=5",
+          "ts": 1797787772000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": 1.8,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "Senado de EEUU aprueba más restricciones a exportaciones de chips tras escándalo de Nvidia",
+          "source": "El Nuevo Herald",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXRzSmdZRTh2TFpuMG1ibGF2YVRpRlIwc3dxcjkwbjRKR2l1a1BwZXk1VlpUZHhTSTB6NUM3RmRxdGgwRUF0aXNUR29HTFhSaG5RQ3FrTDlrM0tWV0NPdklzdjVLLVdIRUJ3VnZVYkc5R1VjU2cta0FmUFMtTldnRtIBgAFBVV95cUxPX3pVdFZ2LWRfckE2ZlRaRWp1c3ZOa0RhNW02eXhhTVYzRWd6Rl9GbTBoRjRJMGt1YWU3cWN5ZnJGQUVkeV90clRfVm5KbUtvUFFOdWk5VktYUnlQU1FESzMtVmRTb0lJcjg5S1hGVmRRTG00WkRyc3VfcXZCRllkYg?oc=5",
+          "ts": 1797787704000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": 3.6,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "Nvidia: US$5M en lobby para cambiar las reglas de chips",
+          "source": "El Ecosistema Startup",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN2FocUNEUURhQjJHT2NSY0hXOWpLVHozbjhFWG54ZDRFVWdCSDd3dXpEcHl2bUlLWHZ4TGRGOE1oc1JjcW5rc040MkJUR294NkhJRW5raEtkaHI3aTFUUVRyYnJ0X2haMkxuR1AzRGZhWEo5Sk4tNDNJYnpMeXhxal81TUJQNkd4bVJnUw?oc=5",
+          "ts": 1797785492000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": 1.8,
+              "dir": 1
+            },
+            {
+              "sym": "SMH",
+              "name": "ETF Semiconductores",
+              "pct": 1.0,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "Senado de EU aprueba más restricciones a exportaciones de chips tras escándalo de Nvidia",
+          "source": "El Sol de México",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONDJtbjl1QW9XSzVndHdJYU9RZGFjdm9odWdRZkFndUJGdzBNdzBiWHlGbVFXdXI0NENZZlpPSmFZbW0zdlJFYXdHUFoxMmdMVUdsOXowS1d2U18xSnZNNGhQaVZJMF9qYWE5SHlGMUR3TkVjUG8wcHNOSkU0YzM4UU53MzNLdVJsZ01SdGwyVDFNQnplTXZhM3o2Q1U0S3c1VUZnWDVfVHNMQkFmV2F6NnVXNU00Nmp5eWVDa0kzeXZlYXNBOVNlcnNFQkk0V3ljeHc?oc=5",
+          "ts": 1797784397000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": 3.6,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "Investigador abandona Google y advierte sobre el riesgo de «un Chernóbil de la IA» Tras su renuncia de la empresa, un investigador clave de DeepMind (la división de Inteligencia Artificial de Google), advirtió sobre el riesgo de «un Chernóbil de la IA» si no",
+          "source": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kM2RDc2JYcG1mOHRXQW5TcGtvSGFfcjRJSjA1dTQ2bWltXzBPdzBrR3lzUUFOaXRQUzF6RmlWeUtYendpd1FzOU5FQWNEYy1SNlE?oc=5",
+          "ts": 1797783618000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "GOOGL",
+              "name": "Alphabet",
+              "pct": 0.9,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "La avalancha de libros escritos con inteligencia artificial sacude el mercado editorial mundial",
+          "source": "El Boletín",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQenNvVUM0YlB4c0N1YzQxaEJlWUJBRU1aalhEak8wQjhxbHZXTDVlTWl2bTlxdFEzUkhDeS1pOUpzQV9YRkFrYWNTS1pKdlNZQW44RzY2SlB6djNibnhCbVd4ZV9NbVAtLXg0N3dONmpwSHk4UFJUMl9ySk9QS2hUa3MxMlRlY2NxSE14NnNlM19DZGYzSlV4T0FnSkdyWnFpbnRKTVV3WjJmRkxSS3hFeWRHclFrQ001SEppaWhpa9IBxAFBVV95cUxPUUpxR1Y4VE1vcDdqSE5lN0hsRGEzcmFDdGctYktvRUc4a0drZ2RPN3M3dl9HVnJPaHduUEpMZTgyeGp4S0NCZHV5d2w3bjJfa2hjZkNqbDA2NHRIWXJ3VXJBRjItcG5zMlBHRndHSkl4VzNNdFNwM0VzcTd1QUE3dk9Fbnp5QjZkYVZObUFLRml3TDk1OFJ3Q1Y2cFdKMnNuTDl4M0s3aTlWSi1aRHJ3Tjc1Q3NLQmFkd0pRNlAzVTdTUmJ3?oc=5",
+          "ts": 1797779141000,
           "sentiment": 0.0,
           "tickers": [
             {
               "sym": "SMH",
               "name": "ETF Semiconductores",
               "pct": 1.0,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "Google duplicó el precio de su API de Gemini 4 y encarece programar con inteligencia artificial",
+          "source": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaHk1NHpZWmgwcTRZanUzUmtYVDd6dU1fSndOLUREZ3IwTkVIN25TYVRHM2hFYy1hby1FMTI0YkE5RkVVQVJ6UkhYVFBueDNwcXhUVHpiQ0xDTzNPLXZKOVptdmFJYm9jdXlHVm9pR09xdDJiaW04cS1LTlhUQUVtUk5hSnNnODFReVRTNmdsMDI1UUFXRDNlTzdETE02cVVJOWhIMEJwNWZtYUdWdFRkQWFhRy01TkpsMFptN3hOY1NJYWs4ZzZEb3lOUFZZNnJGcDlz0gHuAUFVX3lxTE5LQkx2YldkRE04UG1GN0tRbGRlQ0tKdVQ1VjRHU1J5bGViX2gwODYzT1FkdEgwdXpGbXFoUDZ5cEV1NV9VMEhId28wdnVOM0x4bVZKOFdaLUlRei1lWmN6MjUyN3hpQTAxLWs4WDlBbjlqZlVfOHZlUGRzT3dOeWlnOUFlU2FVUDJxakhOekVQLUZwRFVJMzl6emhQRDc0MjNTbWJKRm1Ybmx1a2dfeEs5eXJGWFVWWFl5Rm4yYy15aXhMbzMyZnMyQWJBMGR1YnJHMUJCRm82UndjbHh6MFFpVWptR3M2WTh4aWVvOXc?oc=5",
+          "ts": 1797775860000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "GOOGL",
+              "name": "Alphabet",
+              "pct": 0.9,
               "dir": 1
             }
           ],
@@ -242,108 +344,6 @@
               "sym": "GOOGL",
               "name": "Alphabet",
               "pct": 0.8,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "¿La IA se está saliendo de control? Investigador de Google renuncia y lanza advertencia",
-          "source": "Ovaciones",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVEx4MVJTRXl3bGVZMVJ4dGNKVHV6dFFDSjJtY0NoR2wtX29MazRiWXMtcEx2UWVtVU9VcUltX2Z3RlpJdGpReWE4LXBZdjNOMXJZMEZqMkdaZmxZQXNta3FjSWJFVjZtaUJJQ09zQ21Ndzl4U25KeC1udnJpYnE0ZFVGM3lScnpNSUc0LU81Vl9aUkNjRWR0WEhLbG1LY2J6ZzVTS0lwRGM4a09BYklMNnUwdVpmS3NpaGNDc05uRTVTNy1UZGRKTGF3M0ppbXJfb25oWDlYempRUWc?oc=5",
-          "ts": 1797720840000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "GOOGL",
-              "name": "Alphabet",
-              "pct": 0.8,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "Google y Ai2 desarrollan un modelo de inteligencia artificial que requiere 70% menos potencia de cómputo para su preentrenamiento",
-          "source": "BitFinanzas",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN1JodkFxbnVaTnhEaldLZGNxalBrZk5GNzZraFUtRnlqS3drYXE1cWEtY0VtN0tRWFU3X2NhWW1LMmllMHdVUGZVVXVqNXhnLWtNTnZmMUstM29Jbi0ySDFzT241LXNuSUJibUhOeWdHVGtOQUdFYkdDaFBmc0xhRGxxRzdYemxnWWFUb0dzQll1XzN4dTFEQnNrQUh3SnE5ZldDWGczODlwcmpPZEVBZ2dWam1WeXJpRWJMX24zWGdMSDZzbUVKX250ZEU3Q2ZKSWx3clF4N282OWFDVXNDQVpNSDRHZUMw?oc=5",
-          "ts": 1797720071000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "GOOGL",
-              "name": "Alphabet",
-              "pct": 0.8,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "¿Por qué importa Nvidia? El gigante de la IA es un Wall Street y de la economía de Estados Unidos",
-          "source": "Clarin.com",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEdYZUw4UGVpLWRfeDRZckpEZ1pfNkhvODhaeldFT2lrR2JQSWhqZnU4Ymp3bEE1YXVLcWU1cHk3eHN1bWFwSDUxcG15R3JXNTVhbEt4eExiUHg2VVRlSTdjNk52dXFzamd3dU9NUk5LUHZNUHd0S3MzZ1NDNW9lX0R5bTlHLTdNVTAxNm10eFp4eTBVY0xOMm9EZjBZQkJPWWNCb2dBVWo3S3VH?oc=5",
-          "ts": 1797717195000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "NVDA",
-              "name": "NVIDIA",
-              "pct": 1.5,
-              "dir": 1
-            },
-            {
-              "sym": "QQQ",
-              "name": "Nasdaq 100",
-              "pct": 0.6,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "Renuncia otro ingeniero de Google y alerta sobre el acelerado desarrollo de la inteligencia artificial",
-          "source": "El Vocero de Puerto Rico",
-          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOT19YSVU0YjN1S0twTDVpdjlDejRwaHFvS0haWUltNTRGcXN4ci1oTzc1Q09iRUFEYXlsMDQzOGdzU0hQMWVrbXBSSkdmWXpSeV84Q2Y5UHp3M1lrcWtTemdkbXVycGJlUTZlRjVyeTRUYUJWeWJlTXJtRzJndDFpV2Z2OHNXUGZIVjVTcnZVRUtWT0FHbVI2bFNFZmU1dEZQRThVSTlXbkJQSl9ZdDJ0ZlFLOUhSOGF6SHQ3QjVmczhsMmpsa1lYLUtLX3VXd0djN2NWOFpRSUNtWXo4LXBWaDUxZ192T0FKcVhBSzRCRmZFOTM0eE5XbEUyZEdQc3ctcEJoZl9nQmpneHIwWXNxREtxd1ZfR0HSAZwCQVVfeXFMTUFEZWxldGFPRGZQZ0hUcldCOGtrM212eDVtMFNlS2pzUjhPYmU4aHpLWjNTN2k5YjNhR2prOG5MOW9yWF9zeFhxSnhZUDVzVEFJN0FNNTBBc29xc2R6NXZYTnpNZGQzU3NpaGdnNGo1Q3IyUmpTdzhsa3RTMVJHcWlSX3BCaWEtN0FpbkNDZVNDMnBpcVBkWHBRNC1TY3hEUmhqZXU2aEZoZlUxTklGcVRZVkx2cjdrR3FrbXM0dnR4UmZUMm5DdVZCcGZWdzdYYmZtUEVUM2lySDNYNnBiMDdfNnpuN0I4RnExVTZ4NzU2WHdSRmI5YkJTb3dQX25DOWY2YUNDVW9kNWZ5R01fbU1VWERPWG5OMTU3Z0s?oc=5",
-          "ts": 1797712702000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "GOOGL",
-              "name": "Alphabet",
-              "pct": 0.8,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "Inteligencia artificial incrementa el riesgo de estafas durante las compras navideñas: 10 recomendaciones que los costarricenses deben saber para evitar caer en fraudes",
-          "source": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNUnZGRzlqTXJaLUU0c0RRbUMwZm1NNVg1eW5IaW41OWd3Q1lnZnlUSzNvd1dTOUZXZmZmaVNPZTRGeGc4TEJXSGI5WkdHLTJtSWg4ampxeDN1QzZZV3NtbTZzZGkxZmFxdy04TGdGUWV2OG9zSW11aFY4NzZibVRhZW5kcnFVdmVILURQTFBRRUdlcnREMnRyLWxRQnhJTHpHUU1aR2pRUE5SQ2hudjhvMUxIZEYzSjhDZTV1ejVpakpSSno1ejNnY2dfYkVsbHdVbHJwTmdSV1h5QmtJaUY2ZDU2d3NSazhSQkxKN0FwZVk5RTQycGhxbndkeXNpeFhJU1RGR0o3WjVjSE83SW1ER2RSaEJDQ0dLVWs1VF9oX0hvbW9BOVlGUWJmZE1Icng4YTEtUlZnVVFFd9IB1AJBVV95cUxNVmdpTHBRZmtUb2JtNXNmNVJhcW5VdVpXX3Z6dnJ2dVNUYklJcjFydUkxQVFPR3Ywbzc5Y0h3UWNNdlhpV2hpTGhfQkEybzJjc01BdC0wXzkzQVo2V04wMmJ5WUJ0c1BKWi1lMGtib0hIakotUW1OZVZIYmlYQTJPOGVDWnBweS0yQXRqSUJickZteTlNYXQ4N3h1UW1OdERvRTVVTVdiYUgtYmh3Mzhfd3pmRzJZQ3Frd2JjX1pIdkY4Wm9pM1M3bzBGeUJYMkl6bjN0MUpra3ZwT2RiSmpEWTFUOTBXMUtVMWE4cWFTLUZQa1pSZGE3U1NXVUt4dHJ4cVFFazVpREdOcHM4VnNfYVpEMm9EcnVSXzJGWUpTQTkyeWprYmpBbHZidlhTRUw4RGI4N01MT2lUcTFNQk0zLXhPbzl3Q3dDSXQxMlEtMDlSSGlT?oc=5",
-          "ts": 1797700260000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "SMH",
-              "name": "ETF Semiconductores",
-              "pct": 0.8,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "Meta conectará su inteligencia artificial Muse con Facebook e Instagram para conocer los gustos de sus usuarios",
-          "source": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcGZEVlF4bUloZXlSRTI2R0NLZmQzWlgyYnNxMHlnSEhWSFRISkZjbkpsMERZQ3M0UWczcENsd0Mzc1FuMXJfR2pkOHZITFQzTzF1UUVFYlJ1UmFuTXBQeEk3OGtqQmxmejNfajNva3U1YmJqRVR5c1JOcF9RdDFYeEJuTEVHWV9za1M0eHdyb002LWhPOUlMTHJac2F3Ui1vdnNCVU9oeERFMzFoMDJqR2s2T2JURFhPT1ZubzBYSVBUWmw0UlBGRE5oVU05VWhfTW8zb2EwLVk1ZWZnTG44VDlWY1FXaXFG0gGDAkFVX3lxTE5NT0tIMXJkOWs0Yi1LUnFiakZYbDZ5WHRKTnQ3ZEpqZDF5QmVKTFQxOXc0WTBmUDVMQ3RFc1N6ZXBlUzI0UmpxY1JHY1pTelRhYnVIcnBfX08zMGZvc2lOckZyYTR2X0hWTjZ3dnZjRWlmUlVJS2xBV1U4WjJud2lfTklhVlZoWUk1STRlVnVucXp5YnVQUkRnbzQ0SDZEbUNrOXk0aWNUN3RaUUdtTXpyNTZVSXhEd3BXaXJqR3NmcTRnRGZ4ZDgySktwZFIzcWdfWnZ0M1REa3ZEMUNlSTJyeHA0WDY0SVNJRl9vMWVvVFN3ZFBSUElzSk5LWlRseUVsUHc?oc=5",
-          "ts": 1797699780000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "META",
-              "name": "Meta",
-              "pct": 1.0,
               "dir": 1
             }
           ],
@@ -506,16 +506,16 @@
           "category": "space"
         },
         {
-          "title": "Anthropic debuta con la mayor salida a bolsa y rompe el récord de SpaceX de Elon Musk",
-          "source": "Nación321",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQkhOWnJaTmRXZUVSSHVBS3R1WTZJcWgtaFF4SGg2ZTU0NmE1YXdBYlRBaGRIYkw5anoyUUJrcTVNQkFTaldvV0ZBb0JMT0lEYUtmMU5sclBFTVF5YzM5aHdoUHEzWEpJWWxzZmlNTUR6UW56QTdzNVVMZy04bHlpRmdnbUpXbnJjZmxMd3J1RUpkd3YxcDFLMnN2VDZoNkUydDJGQUREYi04RU5sZ0M5SEZMSWVaN2ZEVVhVdy0zbEcxbVhsbmF0ZjBJLXo?oc=5",
-          "ts": 1795075200000,
-          "sentiment": 0.5,
+          "title": "¿La mayor salida a bolsa de la historia? Mañana debuta Anthropic en Wall Street y amenaza el récord de SpaceX",
+          "source": "Revista Semana",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaDVTcWpXM1QtdlJueGtNNG5CT284bDJXRGx2QXgwenVLdlZYM2xPcUtoenpNTkhBVmlHeldubVBXNUxwdTVvTDlCOWRWLWNwZ2xHRG52ZFg2MGE5c1IwWlZ6dEotWC1GV1Vtdm91NUYtZjZEQ1hGN3dLV3NJLVprLXhpdGZYRnlBeUJYbHIzS1N2cFplVjltTmZoZDB4dWY2WER6clVtOGo1cTQ5MWFGNERUUk84NU5KUlVDMHZ6d2hTOVJKcGpKRFdpVWFJMHJOdk1ra2RvVGI4SWN2UkJIa29QQ1NheURsT19fNWhMTlJONDZxNG93MtIB_gFBVV95cUxNVURpeWpCaGs5R2M3OG00ZlBjM2hoX3VkTndOLU1uNHFMcnVSMEd3UVJrSTFUbXBuZHZIUS0tVDdwNFp6SENzNUYtM0haU1BZNnJfbGhRN0Yzd0RIaHdEYl9QZEM4ZE9qdjRmSjZ4bkEyanpHZUFHMGFQNEk1Vnl1cy1BZzY0YWN1RUV4TlFSWF91NkN1NTZ5aU11UC1kdVhPOHRHbExDaG8tSkpaa3BLU3ByR2t2enZzd25IQTdlczdnSHIyNldfNm1tV1pFX1dhYXcwRTVGcmtDdzlSc2JQWXljdWtPS21LdzBqUWFTUkZzXzVEb1lfMm16QWtQQQ?oc=5",
+          "ts": 1794988800000,
+          "sentiment": 0.0,
           "tickers": [
             {
-              "sym": "TSLA",
-              "name": "Tesla",
-              "pct": 2.1,
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": 0.4,
               "dir": 1
             }
           ],
@@ -776,28 +776,32 @@
           "category": "oil"
         },
         {
-          "title": "El petróleo sube por los ataques de Irán: ¿adiós a la gasolina barata?",
-          "source": "Euribor.com.es",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeDYwQUkyRWdyX1R1bml1V0FySTRBd3kxWGVENGhGalJaWVFuYnphRFo4Mk83OThzaldfUDZkZWYyeUwzSUR6U0lyT0JlVzV2dlVWeVZBYWtFUnJBZzZwbXZLc0lxTTBEX0lwTVVpanZESlo5Mk5KOG1SMWFDQndBSE1n?oc=5",
-          "ts": 1797495640000,
-          "sentiment": 0.5,
+          "title": "Precio del petróleo hoy: Brent a 85,54 $ tras caída sorpresa en reservas de EE.UU.",
+          "source": "FinanceFeeds",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWFhEeEt4aFk1aVJJQWRZa2FHWE0yWW1XNVFpZ01nUC1kcFBwMWxMYUwtUVhIUXVLYlFidWQ3RFdRWDNVWmRHSk5RcXdvLXlfblFKY1JjeFlvVHNGSXVzcnF5QkJWWDR5ZE1uUU1MMm1XOGtWUVFWaTc4TGZvMGtXVTNLdXU?oc=5",
+          "ts": 1797518187000,
+          "sentiment": -0.5,
           "tickers": [
             {
               "sym": "WTI",
               "name": "Petróleo WTI",
-              "pct": 1.3,
-              "dir": 1
-            },
-            {
-              "sym": "ITA",
-              "name": "ETF Defensa/Aeroespacial",
-              "pct": -0.9,
+              "pct": -1.3,
               "dir": -1
-            },
+            }
+          ],
+          "category": "oil"
+        },
+        {
+          "title": "Precio del petróleo hoy: Brent a 85 dólares tras dos petroleros alcanzados frente a Omán",
+          "source": "FinanceFeeds",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajFHc2tLemdhY29hSGd3ZlUtdFR5amFiNHVEdlIyaTF3RWV6d2NVQjhYTS0yUEJYU1FyckdFMEpFc2MtNHFLOEV1QWNfU01XekdwTHVlbkpPN1ZaNU9VUllLMlE0STBVMU5yd29ISEdTU1dieXdtdWpqbms5YzQtR2hlc25kallGNGEtUEZB?oc=5",
+          "ts": 1797518187000,
+          "sentiment": 0.0,
+          "tickers": [
             {
-              "sym": "SPY",
-              "name": "S&P 500",
-              "pct": 0.6,
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": 0.7,
               "dir": 1
             }
           ],
@@ -836,6 +840,22 @@
           "category": "oil"
         },
         {
+          "title": "Precio del petróleo hoy: Brent a 84,77 $, el menor cierre desde agosto",
+          "source": "FinanceFeeds",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTBrVTd5RTFzdDFNTDhyaEs0aXVsNVBkY3RnVnB1SnA4SjNhbjZWYWFJcHJ5aHJNWE9QZmxkVlc5RUI4eF9OSkdMNWc2VWZTNnE2ZkVxSHY4VEU3TGZUdXhrMEp1ZUVCM1N1VDJwQnBwcGhCV0VJRDdjWFhBNGVGY1l1clU2M1hfTzF2UDBFb0tfMk51cW5XelFLUQ?oc=5",
+          "ts": 1797321657000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": 0.7,
+              "dir": 1
+            }
+          ],
+          "category": "oil"
+        },
+        {
           "title": "Precio del petróleo hoy: el brent se mantiene estable y el WTI sube a 77.52 dólares",
           "source": "Diario de Yucatán",
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHhQdEFodjhfUGdRS2M1dEpqMUVoaU8xdGtYU1N0VnJnZ1A2em1GdnZFU0FZeGFYM2sxX20xUFN2U3g5MUY0cWpoZ2dsVUF4eFBrZVRsSWpoUnZsMFVyX2FnemEtV0h3VzloVTN1Rm1iY3loN1RXMGhmTmV3NGZ3Y090ZzdHbWZWbFZSZXYyOGtBa0dBcjVKeEFKVkRQNnBsZ2xJakhqY2Z0a3pUWVFmSlZGRFVXRzl3ZWNWdEdmSkRSM1JhNWhHZ3dEaFNSeUtaOVE?oc=5",
@@ -846,38 +866,6 @@
               "sym": "WTI",
               "name": "Petróleo WTI",
               "pct": 1.3,
-              "dir": 1
-            }
-          ],
-          "category": "oil"
-        },
-        {
-          "title": "Precio del petróleo hoy: Brent a 85 dólares tras el impacto en dos tanques frente a Omán",
-          "source": "FinanceFeeds",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajFHc2tLemdhY29hSGd3ZlUtdFR5amFiNHVEdlIyaTF3RWV6d2NVQjhYTS0yUEJYU1FyckdFMEpFc2MtNHFLOEV1QWNfU01XekdwTHVlbkpPN1ZaNU9VUllLMlE0STBVMU5yd29ISEdTU1dieXdtdWpqbms5YzQtR2hlc25kallGNGEtUEZB?oc=5",
-          "ts": 1797235261000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "WTI",
-              "name": "Petróleo WTI",
-              "pct": 0.7,
-              "dir": 1
-            }
-          ],
-          "category": "oil"
-        },
-        {
-          "title": "Precio del petróleo hoy: Brent a 84,77 $, el menor cierre desde agosto",
-          "source": "FinanceFeeds",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTBrVTd5RTFzdDFNTDhyaEs0aXVsNVBkY3RnVnB1SnA4SjNhbjZWYWFJcHJ5aHJNWE9QZmxkVlc5RUI4eF9OSkdMNWc2VWZTNnE2ZkVxSHY4VEU3TGZUdXhrMEp1ZUVCM1N1VDJwQnBwcGhCV0VJRDdjWFhBNGVGY1l1clU2M1hfTzF2UDBFb0tfMk51cW5XelFLUQ?oc=5",
-          "ts": 1797153216000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "WTI",
-              "name": "Petróleo WTI",
-              "pct": 0.7,
               "dir": 1
             }
           ],
@@ -1218,22 +1206,6 @@
           "category": "macro"
         },
         {
-          "title": "Wall Street prevé alzas de dos dígitos en la bolsa de EEUU para 2027 pese a las dudas sobre la IA",
-          "source": "Expansión",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdE0zaE5IRnlIcGcyblRfSHEtTFJYOVp5LW13a2h3eUQ1QUNmUmVCaXBWTzVEbUdYT0JwLVpjQ1pEbi1iYkRJSlVOcE5xc09LQkJlTlo5M3F6WUNLdk5vazFVYkpuSzBfV1lsd2t1UkVMQ0ozMDZ0R2ZMbWstSlFTV0xUXzhRd2JBdjhCclYxcWFKS1g4dHJNZkNvY0s0Q3RGNW5uWVZxWlNIeGV0Vy1VR2V2R1hGWEdoeHJyY2lMd05WZTJKbzBVZEFTVWx1bHByUVZkUdIB1AFBVV95cUxQbXZuRnl4Y21jQ01feWt0UGlteVZfTl8ycVhDMGhyTXJiMjdDVE93bUZCeVRkNTdmdlJwQ1FoM2U5U1BmUzVQc09vanhMQXZncVN0ajZQR09CYm9salBhQmxMYTRxcmhJVzNSeFRKakRDNTVWajBmaTRKemRKSDVvZG5haU1rMFhmZXF4NVBPTVp6TG9YajRYQ0lsMEs1NkJOSWFUdGtKTEpKSktaM0dwTWcyS1Zyb1E2ZUV3cTVYdjFCYWlkT1NfWkV1ZTlDODJiWWRaNg?oc=5",
-          "ts": 1797329392000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "QQQ",
-              "name": "Nasdaq 100",
-              "pct": 0.4,
-              "dir": 1
-            }
-          ],
-          "category": "macro"
-        },
-        {
           "title": "Bolsas mundiales registran resultados mixtos tras repunte de Wall Street",
           "source": "El Vocero de Puerto Rico",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQLW9ZR1hNUkNmV2pMV010TG9vM3g1RkFOVnYyV0JRRktvOEV2anZFbzZNMnFyLVFaSFdQQkJfSlNtRExubDFPS0hVZWh4dTFMSmt1T2hiMWFtajlRdE5ZN1lLcEVxNzFLeHFiaDBhUi15N0d0T1JhOHNSb1Bsb3VGUVFGTUhGdkx6bWhZUHU0SFhLaERTcm9OV2EwT2JuWlBoTWV6bGFyaFFEcHZYVWVpdFo0cktSekYtTmhkMkZQYnRxTkJKQy05dTI4eHJhYnpfc3hXT2g1NUpuak1sOV9QenE1NWM5OTBGcE5QNtIB8gFBVV95cUxQeVc1cnBreGk4T0tyTzFFaU9pWnlCa2Q4bkFocGYzZXlMdm5xbGJueU9CcWZMSEJoREZQczc1eEdZLVdia3QyUXpzRkkxaGNzZzdmbnktY2ZjNUk4T1pnUkNTMk9HdDFCNkRKdTBZYVUxZjllaHUzN2xmSHhHTVhqb1lNT2Z1aFFaQzczS01VZFlfb2hHQkpSNUI3blpKTkktZkozaWZLYk00QWhYLTRyYkhCbjFjblYzblZrc2JKNTVNOXMxb2RhZHlMZGh4UzlWTVg0OWRvUVk5aHRNYXhYd0dWOWZGN1lhUTBxRkNZcWFhZw?oc=5",
@@ -1328,64 +1300,74 @@
             }
           ],
           "category": "macro"
+        },
+        {
+          "title": "Fuerte caída de Wall Street, lastrada por la Fed y la IA",
+          "source": "Acento",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTE13ZlZPS0NKV2NSOUlTYkZzRzMyemY1V09fenBCMjdBdFRhRGhTMWhFSWMzMk5CcWROeE93ajA5Yk9UajB2STg4OGw0dGxYUng0OW9yc3NDeFNRZkNhenNfSkk0X0NHY285NWZVYUh2SndKUDZxR2h1aWlwNWxaejY4WEhMVjBJSndQOWd6SDZuX3BMZ0F1TEhuLW80ZkNv0gGgAUFVX3lxTE9MTXdmVk9LQ0pXY1I5SVNiRnNHMzJ6ZjVXT196cEIyN0F0VGFEaFMxaEVJYzMyTkJxZE54T3dqMDliT1RqMHZJODg4bDR0bFhSeDQ5b3Jzc0N4U1FmQ2F6c19KSTRfQ0djbzk1ZlVhSHZKd0pQNnFHaHVpaXA1bFp6NjhYSExWMElKd1A5Z3pINm5fcExnQXVMSG4tbzRmQ28?oc=5",
+          "ts": 1796889600000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": 0.4,
+              "dir": 1
+            }
+          ],
+          "category": "macro"
         }
       ]
     }
   ],
   "tickerBoard": [
     {
+      "sym": "NVDA",
+      "name": "NVIDIA",
+      "net": 12.0,
+      "n": 11
+    },
+    {
       "sym": "ITA",
       "name": "ETF Defensa/Aeroespacial",
       "net": 12.0,
-      "n": 20
+      "n": 19
     },
     {
       "sym": "WTI",
       "name": "Petróleo WTI",
-      "net": 11.0,
+      "net": 8.4,
       "n": 20
-    },
-    {
-      "sym": "NVDA",
-      "name": "NVIDIA",
-      "net": 10.1,
-      "n": 5
-    },
-    {
-      "sym": "SMH",
-      "name": "ETF Semiconductores",
-      "net": 5.2,
-      "n": 5
-    },
-    {
-      "sym": "GOOGL",
-      "name": "Alphabet",
-      "net": 3.7,
-      "n": 5
     },
     {
       "sym": "SPY",
       "name": "S&P 500",
-      "net": -3.0,
-      "n": 11
+      "net": -3.6,
+      "n": 10
     },
     {
-      "sym": "AMZN",
-      "name": "Amazon",
-      "net": 2.8,
-      "n": 3
+      "sym": "SMH",
+      "name": "ETF Semiconductores",
+      "net": 3.4,
+      "n": 4
+    },
+    {
+      "sym": "GOOGL",
+      "name": "Alphabet",
+      "net": 3.1,
+      "n": 4
     },
     {
       "sym": "MSFT",
       "name": "Microsoft",
-      "net": 2.7,
-      "n": 3
+      "net": 1.8,
+      "n": 2
     },
     {
-      "sym": "TSLA",
-      "name": "Tesla",
-      "net": 1.8,
-      "n": 8
+      "sym": "AMZN",
+      "name": "Amazon",
+      "net": 1.4,
+      "n": 2
     },
     {
       "sym": "AAPL",
@@ -1394,16 +1376,16 @@
       "n": 1
     },
     {
-      "sym": "META",
-      "name": "Meta",
-      "net": 1.0,
-      "n": 1
-    },
-    {
       "sym": "QQQ",
       "name": "Nasdaq 100",
-      "net": 0.7,
+      "net": 0.5,
       "n": 16
+    },
+    {
+      "sym": "TSLA",
+      "name": "Tesla",
+      "net": -0.3,
+      "n": 7
     }
   ],
   "ecuador": [

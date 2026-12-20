@@ -1,10 +1,26 @@
 {
-  "updated": "2026-12-20T01:55:56.855526+00:00",
+  "updated": "2026-12-20T07:29:28.597584+00:00",
   "categories": [
     {
       "key": "tech",
       "label": "Big 7 / Tecnología",
       "items": [
+        {
+          "title": "Pronóstico del precio de las acciones de Tesla para 2030: ¿Puede TSLA alcanzar los $1,000?",
+          "source": "TradingKey",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ2ZXN3ZUQ1c3X25ySVJkNmxmbGNMU3N2djljQ1JLdV9UR2hldms4eWVwN0FWNVhRaUlZQVE2NzRFV0JleTRoYWVpZFFnX0pQSmZIMHB1MS1YVUViTWNDOVhyOVlfMGU0cWNCMVdfc3JMTVR2R0JJTmZTQjh2TFVnSV9JSks4WUxNVlEwQWlPRjFXWlVYZ0F4cHZQWVBGQ2QzdU5rREdpR1hxazNjaTZxLXRXTHctOEdMUmpoMHFn?oc=5",
+          "ts": 1797740372000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "TSLA",
+              "name": "Tesla",
+              "pct": 1.9,
+              "dir": 1
+            }
+          ],
+          "category": "tech"
+        },
         {
           "title": "Nvidia: Directivos venden acciones por 3,9 millones de dólares",
           "source": "BitFinanzas",
@@ -47,7 +63,7 @@
             {
               "sym": "TSLA",
               "name": "Tesla",
-              "pct": 3.2,
+              "pct": 2.7,
               "dir": 1
             }
           ],
@@ -80,22 +96,6 @@
               "sym": "MSFT",
               "name": "Microsoft",
               "pct": 1.1,
-              "dir": 1
-            }
-          ],
-          "category": "tech"
-        },
-        {
-          "title": "Acciones de Nvidia hoy: suben un 2,50% hasta 141,22 dólares",
-          "source": "The Officer",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONFp5Q3pHWlZ2TktrRXNueWdBQ25uYlZHMzlVd2hxZHhvZGROeDBwRUNHWE9xU21CMVlVYjc5eUdJQzkyQzVKYkFZSXEtR3BhM3R2dDB1dUNvRzhuSUhEdGE5N2d0SHgzdU1fcFVFRmtpSjRIN1lDWnYwMUVBZXdfYmJaMkw?oc=5",
-          "ts": 1797632169000,
-          "sentiment": 0.5,
-          "tickers": [
-            {
-              "sym": "NVDA",
-              "name": "NVIDIA",
-              "pct": 2.5,
               "dir": 1
             }
           ],
@@ -178,6 +178,38 @@
       "label": "Semiconductores / IA",
       "items": [
         {
+          "title": "análisis: La factura de la inteligencia artificial llega al mercado de bonos",
+          "source": "La Región",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPalBFZUtzNktaM0lod2U4bUQwOTBRMmpIclI1WnJjNjh2bEd6UnRjTXVBYVlvNU1WTGhyLUNheDliTTVzbjFtbjVyQXk5OVY4ZEc2UmVNNnNhYWxwVzhyaTVyajQwZWZxb2VfMTVnTlI5QVdGbW1pT2Z1ZjJZX1VUdElwUUV5dVNPZGtrYzlfTDZYc2lYQ1lZVERuQTNoNWthYTA3U0hWMjZrX0NKVmc?oc=5",
+          "ts": 1797732180000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "SMH",
+              "name": "ETF Semiconductores",
+              "pct": 1.0,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "El principal experto en inteligencia artificial de Google dimite, advirtiendo de un desastre similar al de Chernóbil tecnológico.",
+          "source": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLVV3VG5xOHkzOHZMbFdZR2NjT3BPNFRaZktoZjBDLTdhYS1LSVdzNjFlTEttTmhKTmFwRkViNDQ1ZHowNUxBQ1hxMjZvMElRLUlnUVpvSHkxUk9mejd0eXpGMzVhQ1cwX3NMcUtLTzg0Skk5cWxoMktWd1E1eW9oS0FGbEwtcjZUSUdlYTJ1MXAwXzdpTDFvTFpGajkwOGdmbHQ5TEoyVFI?oc=5",
+          "ts": 1797730913000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "GOOGL",
+              "name": "Alphabet",
+              "pct": 0.9,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
           "title": "Renuncia otro ingeniero de Google por riesgos de la inteligencia artificial",
           "source": "sipse.com",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVdNM0h0ZUFXekdqZzg4ZjZrOXFiZVloMTVwbHBiUWxxWHIyVDdSQ2VwaVpiQVVNUkx0bHBNV3FJdEVYMzA0NmtqZ1JwZ01rYzMwbDZkeUYyYTBNU04yb0VtdklVaVFtcFdrNElQY0V2cTI3YkVGSW1VUXJQM1hWNmRyY1dRNFJocVRKZVpBbGR0MlhITHBETHNqS0J0S0EwLWRXS1Z4b2JHSGFrUW9GNGl0QU5QQUU?oc=5",
@@ -187,7 +219,23 @@
             {
               "sym": "GOOGL",
               "name": "Alphabet",
-              "pct": 0.9,
+              "pct": 0.8,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "¿Qué está pasando con la inteligencia artificial? 24 expertos en seguridad dejan OpenAI, Anthropic y Google",
+          "source": "altavoz.pe",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUzRjN2JVWDVOeEZmd21fUU0yem1PamNjMFpwa09jZFhWX0Ixa2lPRXJLcWFNU0hzLTBuNDlCWlJGekFweFhLV2txallIWWpUYk1FSTRDcy1kbENTZUFrd0YydzJVdG9lTktOR3VLamwxYVVSRWUzRWdyRGx3bXh3alFNcDNzYTNTUzB5RG1vNTJzQ0NnMnI0QnVqYVdWbmRiWFVqM3JoUlZBM04yc2t5Z0RLcG53R1cxU0VwdFZrUmNXMEtBWXhzRUJuQmEwdl82OFlScUdmcE1JWFdQclFNQ1hIZTJsRG9TZWYyMA?oc=5",
+          "ts": 1797727942000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "GOOGL",
+              "name": "Alphabet",
+              "pct": 0.8,
               "dir": 1
             }
           ],
@@ -203,7 +251,7 @@
             {
               "sym": "META",
               "name": "Meta",
-              "pct": 1.2,
+              "pct": 1.0,
               "dir": 1
             }
           ],
@@ -219,7 +267,7 @@
             {
               "sym": "MSFT",
               "name": "Microsoft",
-              "pct": 0.8,
+              "pct": 0.7,
               "dir": 1
             }
           ],
@@ -235,7 +283,7 @@
             {
               "sym": "GOOGL",
               "name": "Alphabet",
-              "pct": 0.9,
+              "pct": 0.8,
               "dir": 1
             }
           ],
@@ -251,7 +299,7 @@
             {
               "sym": "GOOGL",
               "name": "Alphabet",
-              "pct": 0.9,
+              "pct": 0.8,
               "dir": 1
             }
           ],
@@ -259,7 +307,7 @@
         },
         {
           "title": "¿Por qué importa Nvidia? El gigante de la IA es un Wall Street y de la economía de Estados Unidos",
-          "source": "Clarin.com",
+          "source": "Clarín",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaEdYZUw4UGVpLWRfeDRZckpEZ1pfNkhvODhaeldFT2lrR2JQSWhqZnU4Ymp3bEE1YXVLcWU1cHk3eHN1bWFwSDUxcG15R3JXNTVhbEt4eExiUHg2VVRlSTdjNk52dXFzamd3dU9NUk5LUHZNUHd0S3MzZ1NDNW9lX0R5bTlHLTdNVTAxNm10eFp4eTBVY0xOMm9EZjBZQkJPWWNCb2dBVWo3S3VH?oc=5",
           "ts": 1797717195000,
           "sentiment": 0.0,
@@ -267,29 +315,13 @@
             {
               "sym": "NVDA",
               "name": "NVIDIA",
-              "pct": 1.8,
+              "pct": 1.5,
               "dir": 1
             },
             {
               "sym": "QQQ",
               "name": "Nasdaq 100",
-              "pct": 0.7,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "Ex investigador de Google advirtió por el desarrollo acelerado de la Inteligencia Artificial: «Podría provocar un nuevo Chernobyl»",
-          "source": "Diario Digital Conclusión",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPN1Z4S04zUDZzX201TG9UTHRKOHRVY3JKRDA3WVV5ejNYb2lCYjVjRzJqMWxTWkNGbVgzbUNsVmZsemY2X1FzWW5xLUJDZkVLdEMzbnJTcGNuelotUXg3NTNoRU1PekRoTnJyV25OcldQeGk1aHBBcnduZmVnb3Z0LXhzUmc1Yi1kc1lMWWVoNF9ubFhlRVVyTVFMNHN3cFAtdUJBbERJem5BdWpTSTM2Vk9OQzktNVZkak5XTHl2X1RnRXVxR1U4UFVuQWZVa1YweU1WdDU5NW5WeE1PSldpTXh4c0FrWWQ1QXhTNDR4eE5wMVpEZ0dpRDN3SjRHNHg3eVpLUXkzM3N3Tjg?oc=5",
-          "ts": 1797715878000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "GOOGL",
-              "name": "Alphabet",
-              "pct": 0.9,
+              "pct": 0.6,
               "dir": 1
             }
           ],
@@ -300,38 +332,6 @@
           "source": "El Vocero de Puerto Rico",
           "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOT19YSVU0YjN1S0twTDVpdjlDejRwaHFvS0haWUltNTRGcXN4ci1oTzc1Q09iRUFEYXlsMDQzOGdzU0hQMWVrbXBSSkdmWXpSeV84Q2Y5UHp3M1lrcWtTemdkbXVycGJlUTZlRjVyeTRUYUJWeWJlTXJtRzJndDFpV2Z2OHNXUGZIVjVTcnZVRUtWT0FHbVI2bFNFZmU1dEZQRThVSTlXbkJQSl9ZdDJ0ZlFLOUhSOGF6SHQ3QjVmczhsMmpsa1lYLUtLX3VXd0djN2NWOFpRSUNtWXo4LXBWaDUxZ192T0FKcVhBSzRCRmZFOTM0eE5XbEUyZEdQc3ctcEJoZl9nQmpneHIwWXNxREtxd1ZfR0HSAZwCQVVfeXFMTUFEZWxldGFPRGZQZ0hUcldCOGtrM212eDVtMFNlS2pzUjhPYmU4aHpLWjNTN2k5YjNhR2prOG5MOW9yWF9zeFhxSnhZUDVzVEFJN0FNNTBBc29xc2R6NXZYTnpNZGQzU3NpaGdnNGo1Q3IyUmpTdzhsa3RTMVJHcWlSX3BCaWEtN0FpbkNDZVNDMnBpcVBkWHBRNC1TY3hEUmhqZXU2aEZoZlUxTklGcVRZVkx2cjdrR3FrbXM0dnR4UmZUMm5DdVZCcGZWdzdYYmZtUEVUM2lySDNYNnBiMDdfNnpuN0I4RnExVTZ4NzU2WHdSRmI5YkJTb3dQX25DOWY2YUNDVW9kNWZ5R01fbU1VWERPWG5OMTU3Z0s?oc=5",
           "ts": 1797712702000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "GOOGL",
-              "name": "Alphabet",
-              "pct": 0.9,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "Meta usará lo que le contás a su inteligencia artificial para mostrarte publicidad en Facebook e Instagram",
-          "source": "TN",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNzVfVExMXzBEeFNBTXY1anlKdXZ3S2ZxbVdlXzVGMUJ1WkxIUGxqdVRVQmhXWU0yTHQxMXRYVDVKRnB3OTRCRUtndzY1Z3pDcjk2Y0pFdmw3YWw2NlY0R3BENFpnWXNDOWZoYVRGNEloV1duYkFQUlNXUnNkQUM1R3M1SlRJVGtOMmpnSWJ4T2lhcjdIMEJpWnVnWk5qUVN1RnZVSklNYzFfbjh2MmRjT3k3aFJ0WVN6UVJNdE9fY1pnbEwyMjg2VU1Pam5ZWFR0Mk9naTNDbGM1RTBLQWJ5a3NxNmVPTlXSAfsBQVVfeXFMT1Z1LTdtSWlGZ2t6S0FrMUhNQWU4Z3FfYlhPTVFvbDZTWTVKYnZaQ3RselY4anZhTTNfMFJacjcyU0tmMmVhcnBSdEI2aVljbU5TaW1JZkkwM0hULWluYy1NSHIwc2RZazQyR1NocmNtdEhGMEhUYlVzWExEMFdMcUt1aWNYN2JjV0FDZUVtTXducy0tVEF4dVdxX3J1S1oxLTRKZGh3UDcwR2xUVGM2SVU4dWZGbVVsZnpMWVBucUlySmJ6ZXYwSUFtZG9GX2dtaEQxOEhUUm5yWHRiSXh3TVNoOFh4ckk2NDhyc2doQjR4d1NNdkdiNUVZYkE?oc=5",
-          "ts": 1797711001000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "META",
-              "name": "Meta",
-              "pct": 1.2,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "Google impone nuevas reglas y aranceles para asistentes de inteligencia artificial externos conectados a Gm...",
-          "source": "Rosario3",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOR0R4SVJRazNsSmFqNC1GU0hiUmxMcldSTU9nOHh1YXFBMC1lT010ckNGU0JWeWozXy12Zm04d0xoeXNpYk4tejl3WDNWLTlKMzFkcTVVZG9STFE0aFlnSUhNQXZ3LXZ4TWE4OTVaR09PaF9LMC13MGZXWGdSU1FGZWl3OUVhZTJ5VVJleERwWHlRbHVKUkdlSUJwRG9iQ3NVdnZTREVJR2lIWFc1R0cyclZLZ29rTFhwRkFEcWxIMkJScFIwZGVPUnNwdUNSUzNvODNHcE4xMFhmQWtJNmpkX0ptVVZRV2xBNlNObVFjQlY3MlptNlp4VlRTc0NlNExCei1UYkM2QkVhODIwaWpj0gGPAkFVX3lxTE5HRHhJUlFrM2xKYWo0LUZTSGJSbExyV1JNT2c4eHVhcUEwLWVPTXRyQ0ZTQlZ5ajNfLXZmbTh3TGh5c2liTi16OXdYM1YtOUozMWRxNVVkb1JMUTRoWWdJSE1BdnctdnhNYTg5NVpHT09oX0swLXcwZldYZ1JTUUZlaXc5RWFlMnlVUmV4RHBYeVFsdUpSR2VJQnBEb2JDc1V2dlNERUlHaUhYVzVHRzJyVktnb2tMWHBGQURxbEgyQlJwUjBkZU9Sc3B1Q1JTM284M0dwTjEwWGZBa0k2amRfSm1VVlFXbEE2U05tUWNCVjcyWm02WnhWVFNzQ2U0TEJ6LVRiQzZCRWE4MjBpamM?oc=5",
-          "ts": 1797708180000,
           "sentiment": 0.0,
           "tickers": [
             {
@@ -550,22 +550,6 @@
           "category": "defense"
         },
         {
-          "title": "Bruselas moviliza 1.000 millones para reforzar las capacidades militares europeas en defensa antimisiles y drones",
-          "source": "Notimérica",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNN0hmTWJZTk4wQ0ZxR0gxUm5yOWg5YjJneHcyTWgtWkNkbF9EMklZUTZ0eVROSUFkNjhXWFYwaWtsZEgyRGZOVjVjVzAza0prUV9vVnVZNS1MSjQyRjJsUGVHZkx6NFJsUE96NWRPR2hIbWRhZnRMSE9CS0ZzdE5aTk1UN2Q2SEtfWHdWRHdNMDBKMVZsQTIwOXNDbEFNc21FcnF0NUNPWWRhOW9CM0NsY2tibGQ1VFBOMi1uRzlRYkJFZVM2cGtyNUJ6SzB1ZV9FNUY3NkdYeTZKSUYtVTcyWU1MT0dnZkhIT2wxUDBIaWJ1VmZa?oc=5",
-          "ts": 1797424352000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "ITA",
-              "name": "ETF Defensa/Aeroespacial",
-              "pct": 0.4,
-              "dir": 1
-            }
-          ],
-          "category": "defense"
-        },
-        {
           "title": "El rearme global llevó a las 100 mayores empresas de armas a facturar un récord de USD 766.000 millones en 2025",
           "source": "Infobae",
           "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcWZtLUFmZkhiN19xQWs5b3R1YmJLbm83ZGRkeXNraFFUTm1nVG4yMDN1eTlYTThESDE1aE4zT2R1bTdMWWxNSmdiMENKczRpTV9mQVFUS0dpV0t0WVdJOGxqZ19tOXF2bTBqbWhIOUNjXzVNSllFaHdVRGtTYnBOSXc5NEg0VlRrbmJJZlIyUWpBNmNtQ1BKWGNYT1lrVFFiSGFBT3F6czdGMHhqemNyb09GUGg5R2RBcXJHQ1Q5TkEzSnpCUUJVNHZJdHJYUjhQakFSVFNuOEx3N1FGeWZtbUZuR0hRMmQyd2JkRTNJaWx1QdIBjAJBVV95cUxQYWJ3RlYzZ0hkTWtXTlRTQktwdUstOEQ5dWNvYWV0MjF5N1c5dGsxUG1qeFV0OWxBekprTmpLWktjRGV6cHo4ak8wYzc1eUhkNzBGN2haRzZjMkJFQTdFUjFEQUJJZkdoM2l3RUVLdFBfSmNjMzh6QkFwNFFDaW9uREplS3lQRklyT1BCZ3VpTktsUGdzWGtYYlhmY0FWUlJXbHFqT3FfUkdNajlMTzc5SE5WTGZKTnU3WXRFYU9jeTlBOXlaakhMQXRXV2FwTEtSOG1JUjRRc3BZWnB5TmUwZS1rdmg0NHcxQWo0UGZ0MTRvblo5cFYyMmIxOGFVc0xMcHpKcm5TbFFuaWst?oc=5",
@@ -690,6 +674,22 @@
               "pct": 0.6,
               "dir": 1
             },
+            {
+              "sym": "ITA",
+              "name": "ETF Defensa/Aeroespacial",
+              "pct": 0.4,
+              "dir": 1
+            }
+          ],
+          "category": "defense"
+        },
+        {
+          "title": "Acciones de defensa europeas infravaloradas ante el aumento del gasto militar",
+          "source": "Morningstar",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUHg2RVc0eTVZTV9PVkVURkhRUjRRMlgteENMaGQ3RFE1WHpLNmNoSkhjTDFxNTRBTjhDc1Q5bk1BOUdreUtXUlJpZkdodkRrcVR0TVFjVkZtYWNBZVpOWjkzNWtBeWxXaDlVaXdoTEtOMWZlRXNZR1FabldERC1rY1hlV19zc1JBdFFFNHg0eW9lU0JvRWNxck9xZmZ6dDdkcE1pOXI0TUpIdTl0X2hVVm4tWEU1LVc1MFNyYnhQdEY5dm9BRkVvdVhtYzUyaUZFNWc?oc=5",
+          "ts": 1794816000000,
+          "sentiment": 0.0,
+          "tickers": [
             {
               "sym": "ITA",
               "name": "ETF Defensa/Aeroespacial",
@@ -846,10 +846,10 @@
           "category": "oil"
         },
         {
-          "title": "Precio del petróleo hoy: Brent a 85,71 $ y negación de EE.UU.",
+          "title": "Precio del petróleo hoy: Brent a 85 dólares tras el impacto en dos tanques frente a Omán",
           "source": "FinanceFeeds",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ0NzVGNGNjhCUlROM3B0ZmNNM1NFcEIzR0dWNGJZZEs1NFFmcmtkNWNVVmxIdHdxSWxYa3JGMHRpTXZxLVBPRjJyZ2tCSkJVMElzQ3Z0YXQ5Y3BqWThKZFZYZGl1ZjNQbzNCTUJLdTJHYlRxclp1NWxzU3lZcGstOUlUbkZMRnp5UUpmRkdKN1c2REdTYUR1XzZXcDFKQ2FaOXZxQ0ZYOXFTbjg?oc=5",
-          "ts": 1797240513000,
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajFHc2tLemdhY29hSGd3ZlUtdFR5amFiNHVEdlIyaTF3RWV6d2NVQjhYTS0yUEJYU1FyckdFMEpFc2MtNHFLOEV1QWNfU01XekdwTHVlbkpPN1ZaNU9VUllLMlE0STBVMU5yd29ISEdTU1dieXdtdWpqbms5YzQtR2hlc25kallGNGEtUEZB?oc=5",
+          "ts": 1797235261000,
           "sentiment": 0.0,
           "tickers": [
             {
@@ -862,10 +862,10 @@
           "category": "oil"
         },
         {
-          "title": "Precio del petróleo hoy: Brent a 85 dólares tras el impacto en dos tanques frente a Omán",
+          "title": "Precio del petróleo hoy: Brent a 84,77 $, el menor cierre desde agosto",
           "source": "FinanceFeeds",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajFHc2tLemdhY29hSGd3ZlUtdFR5amFiNHVEdlIyaTF3RWV6d2NVQjhYTS0yUEJYU1FyckdFMEpFc2MtNHFLOEV1QWNfU01XekdwTHVlbkpPN1ZaNU9VUllLMlE0STBVMU5yd29ISEdTU1dieXdtdWpqbms5YzQtR2hlc25kallGNGEtUEZB?oc=5",
-          "ts": 1797235261000,
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTBrVTd5RTFzdDFNTDhyaEs0aXVsNVBkY3RnVnB1SnA4SjNhbjZWYWFJcHJ5aHJNWE9QZmxkVlc5RUI4eF9OSkdMNWc2VWZTNnE2ZkVxSHY4VEU3TGZUdXhrMEp1ZUVCM1N1VDJwQnBwcGhCV0VJRDdjWFhBNGVGY1l1clU2M1hfTzF2UDBFb0tfMk51cW5XelFLUQ?oc=5",
+          "ts": 1797153216000,
           "sentiment": 0.0,
           "tickers": [
             {
@@ -1164,6 +1164,22 @@
       "label": "Macro / Bolsa",
       "items": [
         {
+          "title": "La trampa de los beneficios récord que trae de cabeza a Wall Street",
+          "source": "Finanzas.com",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONFJWdE9uY0ZueDZvRXJ6bFVQZG10bW12amNVVWNnNEpPS1c1UUl4S181ZnUxTFUyZnlSNnVmVXhodUxXdVRpUkZtMjUyMnNkUENRbEk3MllQbFFBYWw2X0hPVWZGUUF4N3Y5czM0U1UtXzZJQTZpYVItWjQxc1B1NzRBUzgtS0haNEdGd01ra3nSAZYBQVVfeXFMTzNhOWQtSVJkNUdzZWNaSGlIVWZXYWtUSGFDZ1pjNklUVy1QWWxyT3A4UENaaG9ONVNydGtIc3RFSElNUVJvR3BjdC1YVkp3TWk2MGJTcHZkUFY1cWVRVzY4Y2hHY3AxNEFselduczVycWIwNkt2YWxCb185OEZhQVhUNnBOQ0k2NTdNNDQ1SUtadzlIbi1B?oc=5",
+          "ts": 1797738900000,
+          "sentiment": 0.5,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": 1.3,
+              "dir": 1
+            }
+          ],
+          "category": "macro"
+        },
+        {
           "title": "Wall Street: la Fed y la IA frenan la Bolsa ante el temor a una mayor suba de tasas",
           "source": "Rosario Finanzas",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNczZUQXN3TTdlSGJEdXF4c2hYZkF4WGhKWTdERzdqSDhMUkNCSk9uSmdYT2RaWDBnNnRKZ1VPQkpZZHFzRWtlWWItcmotMXZwZWx3RFZmLVBOSUdyMWQxUXRmaXJVRTFaTkpDenV4ejhqclB1dUxXdldUQXBUMk5SdWNKQ3dBQjFNcDJqN09YLVBRaWFuc3VKbGE2Sm9hbXhwaFRLR3JmVmF3QVV1NTJSSFJzd000Q3VSRmc?oc=5",
@@ -1228,22 +1244,6 @@
           "category": "macro"
         },
         {
-          "title": "La oleada bajista de Wall Street se apodera de Europa: el Ibex 35 cae un 1% pero logra salvar los 19.000 puntos",
-          "source": "RTVE.es",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbnJPU1VGREktVTRZWC0zajZveWxNcHk5T2VuSFBUdWxraENkM0hUaVNoLWNlbmFWT0J2NUNFaEhOazBGYzRzamxpdUhENmY4WWI2eGtjQkphWVQ1d3dMNjBaRUpxNzZHYmhfUXhjYk9nUVczMHJfTnZjbVZMM0hQMVZMU0VCOFNoc2Z5RDZBSVRsMmFLMURJSm1aOFpUbHVsdzA2Yy1TalhMVFhUWW1aTmRNQWhzcXRBeExCTHE3ekFMOFZjdlE?oc=5",
-          "ts": 1796986910000,
-          "sentiment": -0.5,
-          "tickers": [
-            {
-              "sym": "QQQ",
-              "name": "Nasdaq 100",
-              "pct": -0.7,
-              "dir": -1
-            }
-          ],
-          "category": "macro"
-        },
-        {
           "title": "Wall Street pone a prueba a la red de seguridad de la Fed: ¿cuánto tendría que caer la bolsa para que actúe?",
           "source": "Bolsamania",
           "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQT0dxeXdhLXpiRnRmaFNjMEpWZldXMmhIcWFtVTNrUUhkOWdxVEZBVUEzN2tFcFI2d1pzT2NtYW1EVWJmMGFOMlpnanMwdFZWN3FpeTlEbmRvVXQwT0pGb0tUZGxZRG4tRkVmQmIwbzA5MXY3azZQV1dMZTR1WlZwSEM0RFRkam83dFByN0pWQW9PWkJBWmVKOU92M2k0azlpVkxLQmZUZWpzWHpqRWlVa0ZLdlpwbUk4Q0lFR3NnSkVaVkxWd0UwNmNVcnBIeEFVVEpmUHdaNzNEQndvRkFuZGpGV3hWOFdHQkZMUG42SE9ETzFveFJXUTdtSDdlaEg0QndVMm9kcEJFMUFiWTM3eTc4UdIBmAJBVV95cUxPM2tBUnZHVHh4aEVPLWdwdThpLUtCWUNNa1ZvVnQ2aV8xR2NpWldVekhNclhQbTFHN0tpQ0JHQlRjcF9DOGpPLTdxNmtRZm81b01zcXc4YTdkLUduQ0ItOXhMMktpQ0xick92X1MwMUlGRDRXZ0g5TzI4d3FDMTg5UUZXamlWMFNtOWVZVC1TVFVYWk80UHppR2lSX181NXBDVjdQdEduZXdjLXBDSG5vcERtcFdpcWk0c254NXJuLTBfWC10Q2hQTEFyajdtR0tnNzExTE9UdWNVUEJKMW5XVWEyN1h2MEJRSzUza2tRaHRuZ1AtbVU5ZXpEZmhFSllYWnRsdTNWc3VTbXJacS1SUldmdFJiS2VG?oc=5",
@@ -1271,6 +1271,22 @@
               "name": "Nasdaq 100",
               "pct": 0.4,
               "dir": 1
+            }
+          ],
+          "category": "macro"
+        },
+        {
+          "title": "La oleada bajista de Wall Street se apodera de Europa: el Ibex 35 cae un 1% pero logra salvar los 19.000 puntos",
+          "source": "RTVE.es",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbnJPU1VGREktVTRZWC0zajZveWxNcHk5T2VuSFBUdWxraENkM0hUaVNoLWNlbmFWT0J2NUNFaEhOazBGYzRzamxpdUhENmY4WWI2eGtjQkphWVQ1d3dMNjBaRUpxNzZHYmhfUXhjYk9nUVczMHJfTnZjbVZMM0hQMVZMU0VCOFNoc2Z5RDZBSVRsMmFLMURJSm1aOFpUbHVsdzA2Yy1TalhMVFhUWW1aTmRNQWhzcXRBeExCTHE3ekFMOFZjdlE?oc=5",
+          "ts": 1796976000000,
+          "sentiment": -0.5,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": -0.7,
+              "dir": -1
             }
           ],
           "category": "macro"
@@ -1306,22 +1322,6 @@
             }
           ],
           "category": "macro"
-        },
-        {
-          "title": "El Ibex 35 pierde los 19.400 puntos a media sesión con Europa en rojo y Wall Street bajo presión",
-          "source": "El Boletín",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVdXSGx1OUtKY3A4TjdycUt5anozWmNOZ3hTRUx2MTJFdDJabGVud24tanBGOER2ZzVFZDZ6ZDAyYmQxcTNWUHhRZmF4NHhMcU0teW9qa1BrLXZkUkhwaDlTVUZIWHVfYkNvaG90MnJJaGR6Q3hzR1g2dUpQV0s1WFNlSVp4MUloYmlWbTlkVUhscHZ3MUxQTlA1QVZKQzlQM3Y0RXVib2FUMXNWYnVSQUNlNkxPRzFJcmU3WmFZTnrSAcYBQVVfeXFMT3oxUldYci1adjY4b29meVBUYUpWVzZtZ25waWxjX1c5cERLMEgxM19vZjZxcUh4N1lFWjhIVXZJUXRUS3lRTHlrcE9pdEJuVy12OU9kelBwZmNHU2dCUklaTE1IZjdtRDdqbkp6TTcyRDZXbDVJNmd5bkdCMHY4cmh3TV9iREV3MkFLMTdvQ204ZkxlVk5KMWhPQ29QOFRkbWppOU1EYUhmdnZBTGFIWmNfRFdxbDRJRmx4YnBac3ZITXhRMnBn?oc=5",
-          "ts": 1796902425000,
-          "sentiment": -0.67,
-          "tickers": [
-            {
-              "sym": "QQQ",
-              "name": "Nasdaq 100",
-              "pct": -0.8,
-              "dir": -1
-            }
-          ],
-          "category": "macro"
         }
       ]
     }
@@ -1340,16 +1340,16 @@
       "n": 20
     },
     {
-      "sym": "NVDA",
-      "name": "NVIDIA",
-      "net": 7.1,
-      "n": 4
-    },
-    {
       "sym": "GOOGL",
       "name": "Alphabet",
-      "net": 7.1,
+      "net": 6.7,
       "n": 8
+    },
+    {
+      "sym": "NVDA",
+      "name": "NVIDIA",
+      "net": 4.3,
+      "n": 3
     },
     {
       "sym": "AAPL",
@@ -1358,16 +1358,16 @@
       "n": 3
     },
     {
+      "sym": "QQQ",
+      "name": "Nasdaq 100",
+      "net": 3.0,
+      "n": 18
+    },
+    {
       "sym": "SPY",
       "name": "S&P 500",
       "net": -3.0,
       "n": 11
-    },
-    {
-      "sym": "META",
-      "name": "Meta",
-      "net": 2.4,
-      "n": 2
     },
     {
       "sym": "AMZN",
@@ -1378,26 +1378,26 @@
     {
       "sym": "MSFT",
       "name": "Microsoft",
-      "net": 1.9,
+      "net": 1.8,
       "n": 2
-    },
-    {
-      "sym": "TSLA",
-      "name": "Tesla",
-      "net": -1.4,
-      "n": 6
-    },
-    {
-      "sym": "QQQ",
-      "name": "Nasdaq 100",
-      "net": 1.0,
-      "n": 18
     },
     {
       "sym": "SMH",
       "name": "ETF Semiconductores",
-      "net": 0.6,
+      "net": 1.6,
+      "n": 2
+    },
+    {
+      "sym": "META",
+      "name": "Meta",
+      "net": 1.0,
       "n": 1
+    },
+    {
+      "sym": "TSLA",
+      "name": "Tesla",
+      "net": -0.0,
+      "n": 7
     }
   ],
   "ecuador": [
@@ -1423,6 +1423,14 @@
           "dir": 1
         }
       ]
+    },
+    {
+      "title": "Panamá, el puente financiero del mercado bursátil para las empresas de Costa Rica",
+      "source": "Periódico Digital Centroamericano y del Caribe",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNGkwRDFJVC1HcjJGbVhEUEh1X1p0czI0WGdLSUZmRWFrTVJjYTZrSVd1Y0NEYW9XWURhSU5fRkxyVU5sTWJuUkhMTWg4WGNVbjJSSW45cW5tRXJpOElRUlRoc0xqcmNFdlNqekVBaDVzSFdhQWZNU3d1czJsVXdGWHBZdUR3c1RPVGZJMkVmY0hsc2VDc3hYWEEzT0NpU1dIMlZWdmxPb2MwY29XaDNtWnVTN2xJeUtERHlYdDNXUElvS0k?oc=5",
+      "ts": 1796672044000,
+      "sentiment": 0.0,
+      "tags": []
     },
     {
       "title": "Mercado de valores de Ecuador proyecta que las negociaciones alcancen el récord de USD 20.000 millones en 2026",
@@ -1569,21 +1577,6 @@
       "ts": 1794816000000,
       "sentiment": 0.5,
       "tags": []
-    },
-    {
-      "title": "Ecuador prepara su primera emisión de bonos verdes para 2027",
-      "source": "Diario La Hora",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONGd5ZnlkdlR6ZXdiMTdlRzh3S1NwRUx6RG5TZnBqWmktUHpKZVgybDlDX2RDejNhZkFVY1o2ZHV4UHI4ZnRoVk9VS0FqaWJtZjE4S2hNTnNaczZXR1VQREVDb1d3b3BVS0Q3Ukg3YkFkanVXc256X1pjZ3JRQVdOMndOSS15UjVySi1IMjFZU2t2Ui1Na1QzNmtZd0hpSDFhamRjUnpuR3h1ZnhmRnE4Z2pmNEg?oc=5",
-      "ts": 1794816000000,
-      "sentiment": 0.0,
-      "tags": [
-        {
-          "sym": "RIESGO PAÍS",
-          "name": "Riesgo país (EMBI)",
-          "pct": null,
-          "dir": -1
-        }
-      ]
     }
   ]
 }

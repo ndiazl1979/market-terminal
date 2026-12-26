@@ -1,10 +1,32 @@
 {
-  "updated": "2026-12-26T16:35:08.531831+00:00",
+  "updated": "2026-12-26T20:22:07.229187+00:00",
   "categories": [
     {
       "key": "tech",
       "label": "Big 7 / Tecnología",
       "items": [
+        {
+          "title": "Apple y Berkshire Hathaway resistieron mejor las caídas de las acciones de chips en 2026",
+          "source": "DiarioBitcoin",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2g3RERwWnBuY09GMGdyN3kzS3BMS3BGcjlTbURKNHZEMGdIOThQYzR2SlY0VmRkS05ncS1PLU1ZX1hKazFmM2tMTWxxbEQ2enBDZnUxZTF5QXRTUHdhSlNpY1BodzZrNGpuWHNwbG9PWmVvR0JlYXFwZmZsRVd0ZV8zXzhqODlyN0U5WS1scFFJX3p4RFhSZE9sdUVFZUJOcmVPMmtpWnVYR2tiTjVCVURnTWI5Tjk2U3BaUENfdk9IbEZ0ZFJZ?oc=5",
+          "ts": 1798305511000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "SMH",
+              "name": "ETF Semiconductores",
+              "pct": 1.0,
+              "dir": 1
+            },
+            {
+              "sym": "AAPL",
+              "name": "Apple",
+              "pct": 0.8,
+              "dir": 1
+            }
+          ],
+          "category": "tech"
+        },
         {
           "title": "Nvidia busca competir con sus clientes mientras sus acciones caen 41% desde el máximo",
           "source": "DiarioBitcoin",
@@ -31,7 +53,7 @@
             {
               "sym": "NVDA",
               "name": "NVIDIA",
-              "pct": 1.8,
+              "pct": 1.5,
               "dir": 1
             }
           ],
@@ -47,7 +69,7 @@
             {
               "sym": "META",
               "name": "Meta",
-              "pct": 1.2,
+              "pct": 1.0,
               "dir": 1
             }
           ],
@@ -160,22 +182,6 @@
             }
           ],
           "category": "tech"
-        },
-        {
-          "title": "Acciones de SpaceX a 155 dólares: ganancia por Nvidia se mantiene",
-          "source": "FinanceFeeds",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ0ktdWVGSjJxQVpTUFJnT1F6cm5WSTNjbUxyb2RKbmxPZFJURHBWWEljd2g0QmZSY3c1NU1rdzN1OUxjd2xqcGtHa3k4ZmRMNlVvc3o2QVRPNGNGdTlZQmtNUGJELUowR3phNDVRb0ItQnJFdkFRaXpheW81eS10dlRBRQ?oc=5",
-          "ts": 1798209008000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "NVDA",
-              "name": "NVIDIA",
-              "pct": 1.3,
-              "dir": 1
-            }
-          ],
-          "category": "tech"
         }
       ]
     },
@@ -183,6 +189,22 @@
       "key": "semis",
       "label": "Semiconductores / IA",
       "items": [
+        {
+          "title": "Marc Vidal, analista económico, sobre el siguiente paso de la inteligencia artificial: \"Van a querer nacionalizarla\"",
+          "source": "20 Minutos",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWHpVTnJvcllsR2pfUFlidUtscjVGX3Q5MXpkQ0NVWjR4LXphX2FUUTF1TGNpc3pibHE1WnV6TWQzS28yeXZsQWRMM2tKckJUU3hQMTNMaFFCRXhwZk5mcV92SHY3a25hR1BaSFVVbzZBSWoxSHBvVjMyMnhucnU5dXFfemlhRUVzRGJ6aHNUM0tmNzdQNlBuSGZZVXQyU2k3cGUtdVE4aWJNdFIyR3RDNzFobkd3SzhHV3pGT2xfYlhBZ1JiYlNad1djVVdHeU90ZlhXUzRhMzFwdmJ0VzMyb0o0NUluUC0xY0FyOGpwSGdVV2dSMzJqWEVrbXE4cWExR0hERg?oc=5",
+          "ts": 1798312460000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "SMH",
+              "name": "ETF Semiconductores",
+              "pct": 1.0,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
         {
           "title": "La inteligencia artificial acelera el descubrimiento de vulnerabilidades: Apple y Android disparan sus actualizaciones de seguridad",
           "source": "somoslibres.org",
@@ -201,7 +223,7 @@
         },
         {
           "title": "Hackers utilizan inteligencia artificial para atacar instituciones financieras de todo el mundo por apenas 30 dólares en cinco días",
-          "source": "somoslibres.org",
+          "source": "Somos Libres",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTERLaHZmTFAtRG5mY2JiOU9SekRueUtIV1h3NmI1c1BoSVo4U01zMkRETGpVNTV5TDRoeVV6V3dPZThueWlVRlRNNk5DemhrN3NLYmR3QTdWZmFEWlNBQ0szTk1KMlRYMGRPTVlRNWNnREpYS0NOU2JCTlpRaERscDFTc0hCNUJOSjJUcDREYlZPc1k2SVVzLTRKdDJqUlNmaG9LN3lpdHlCX2lsbU54aw?oc=5",
           "ts": 1798297373000,
           "sentiment": 0.0,
@@ -210,22 +232,6 @@
               "sym": "SMH",
               "name": "ETF Semiconductores",
               "pct": 1.0,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "Elon Musk pronostica que la inteligencia artificial superará a los humanos en 2027",
-          "source": "iProfesional",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRFgyN3dRalc5NEdoQkt2UEZxUjJISDZuS1JHNUlrVWlmcjlYSy1lZlFCZG13eUNkNUZfSFRNQ3Zxc1BNQXN3ZHFVd2pfaHp2NUdmTnBaaG9wcW9JUzYtdEJNc3VJcnlhd09SbmMwcUVzaW9mVW9fRXFEYXpUTlRSSE9HZW1tdEtNR0NtRG80ZnJlVzV0R08tOFVpNlF3cmJZWDJac2NFYUtvRGxvYTdpNi1lVkdfa3AtM1NoZGZaRVVNTUpXVmFoZNIBzgFBVV95cUxQQW02SVctc0dyendwUjJIbEZ6SHp6eHZmNHdoLWlWY2Z5V2VOZkRvU0htckVHUUtDckZpYk91eWdpenkyTmh3bkZ6LS1jX3lqUGtvY0ZTWEZrc1Ewdjc2WFRJUG9mMnZobldDclhBYTVCdnVBQW8zak5BeUdaTGRROGRVclN5N3pRamFYQkVyZVh3QWZHT2h5bGZueG5naDg5NEdIV0FpdXpDalZ1cnNaWGtkZnFvMFFUdkp5YUVWYXhBeUFEZHpLeEMwQ256UQ?oc=5",
-          "ts": 1798292880000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "TSLA",
-              "name": "Tesla",
-              "pct": 1.9,
               "dir": 1
             }
           ],
@@ -241,36 +247,14 @@
             {
               "sym": "SMH",
               "name": "ETF Semiconductores",
-              "pct": 1.0,
+              "pct": 0.8,
               "dir": 1
             },
             {
               "sym": "QQQ",
               "name": "Nasdaq 100",
-              "pct": 0.7,
+              "pct": 0.6,
               "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "Google Translate perdió 1.340 millones de visitas debido a la inteligencia artificial.",
-          "source": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xSld1a1d6UjBfcEhtcGtsNHUxWmVCbDdiam5acjgwalpDbHFGbXFhOTNpMGw0RjFYc0NBMEpiUmpXWXYwZEFSRXpNTXo0N0JOWVREb1VaZzhVbzB4TDRYSnVVWjYyNUdLX0pDQW5mblJBR3pocXVQcQ?oc=5",
-          "ts": 1798269956000,
-          "sentiment": -0.5,
-          "tickers": [
-            {
-              "sym": "SMH",
-              "name": "ETF Semiconductores",
-              "pct": -1.7,
-              "dir": -1
-            },
-            {
-              "sym": "GOOGL",
-              "name": "Alphabet",
-              "pct": -1.6,
-              "dir": -1
             }
           ],
           "category": "semis"
@@ -721,7 +705,7 @@
             {
               "sym": "WTI",
               "name": "Petróleo WTI",
-              "pct": 0.8,
+              "pct": 0.7,
               "dir": 1
             }
           ],
@@ -1362,20 +1346,32 @@
     {
       "sym": "NVDA",
       "name": "NVIDIA",
-      "net": 10.2,
-      "n": 7
+      "net": 8.6,
+      "n": 6
     },
     {
       "sym": "WTI",
       "name": "Petróleo WTI",
-      "net": 6.0,
+      "net": 5.9,
       "n": 19
+    },
+    {
+      "sym": "SMH",
+      "name": "ETF Semiconductores",
+      "net": 5.0,
+      "n": 6
     },
     {
       "sym": "SPY",
       "name": "S&P 500",
       "net": -4.7,
       "n": 13
+    },
+    {
+      "sym": "TSLA",
+      "name": "Tesla",
+      "net": -3.6,
+      "n": 6
     },
     {
       "sym": "AMZN",
@@ -1386,26 +1382,20 @@
     {
       "sym": "QQQ",
       "name": "Nasdaq 100",
-      "net": 2.8,
+      "net": 2.7,
       "n": 17
     },
     {
-      "sym": "TSLA",
-      "name": "Tesla",
-      "net": -1.7,
-      "n": 7
-    },
-    {
-      "sym": "SMH",
-      "name": "ETF Semiconductores",
-      "net": 1.5,
+      "sym": "AAPL",
+      "name": "Apple",
+      "net": 1.6,
       "n": 5
     },
     {
-      "sym": "META",
-      "name": "Meta",
+      "sym": "GOOGL",
+      "name": "Alphabet",
       "net": 1.2,
-      "n": 1
+      "n": 2
     },
     {
       "sym": "AVGO",
@@ -1414,16 +1404,10 @@
       "n": 1
     },
     {
-      "sym": "AAPL",
-      "name": "Apple",
-      "net": 0.8,
-      "n": 4
-    },
-    {
-      "sym": "GOOGL",
-      "name": "Alphabet",
-      "net": -0.4,
-      "n": 3
+      "sym": "META",
+      "name": "Meta",
+      "net": 1.0,
+      "n": 1
     }
   ],
   "ecuador": [
@@ -1446,7 +1430,7 @@
       "title": "Ecuador y Japón trazan la ruta hacia un acuerdo comercial: ¿cuánto compra y vende el país a ese mercado?",
       "source": "El Universo",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN0hxTTBmTzJnTGk1WDYzbTNscGEyNjBVbm4tSEFRMExrSFR5cTVoRVNMQ1Z5b0Mwcnp2ZHlpM0hwenJBZ1FKZS13eE1pR3lpdi1NWEdkTTUwTE9KdUZyLUdpcE13QVFiLVBhQzJRQi1PNE1pQkJFMXVGZTB4djFTbE82MDAzUTBuMXRoa1MzQXdXZy1Pa1FubjVLWHkwNE9xbWJiT25GRVJYb0J1Q0R0NVR0eURnSlFSUmlkSmRxZXVKLXNnMmp4NtIB3AFBVV95cUxPQXd4MjBYeFRnUmtvNW9XX2FKMjBVa21YekNKcTlkcGhwcnh5MEpmcHlKbHQtWmhuWkNpUU1seUhNVTVES1hYOXRiS0lvcXhVLXpINlp6Wm1BeGZvbkRKMzg0Z2pTUnhiaWhtcEdTOHZNRnVrS1pEd2Y0V2hoOGlab1JmZkRXLWQ3TmtuaFItdFVuQlZhTkNTbkJ3ZGRzYmZfSnpGc1RyU0dlc1ZtSmpjUHVReG9JS3ZVSVpOcmNUTWVnZ1pHQ21UbkVjaHVwWmxnZXdLbk9ORWIwa2JD?oc=5",
-      "ts": 1797541200000,
+      "ts": 1797494400000,
       "sentiment": 0.5,
       "tags": []
     },
@@ -1528,14 +1512,6 @@
       "tags": []
     },
     {
-      "title": "Ecuador alcanzó $7.004 millones por exportaciones petroleras entre enero y octubre de 2026",
-      "source": "El Telégrafo (por eliminar)",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbWRyRGdBU2MxSHZtaExiVDZnZlRjZG5LWDZRSGF1N3ZnNWhKcUhycC03dzFvRkk2U2NvVjVlSG1SV3ZsMUx3NDE0WXdsZDNWd3MwMVlEUXowYmVoTnNsdWF0NGlWNkVobGN5WFNaVFpmS2s5b1o4MHA2NDBlYjE1ZWFKTE10aktJV2Z4dEZYd21VbTg3WmFqY01CSlM4RmhBbUQ0QmdScmhSM3lEbFo4Q2pPQWdabGxGOTRvYTVxLWhUelQ4OUZ4dDhHb0FiZ1NiMC0yOHFBYlU1RXNVa2kxeQ?oc=5",
-      "ts": 1795593600000,
-      "sentiment": 0.0,
-      "tags": []
-    },
-    {
       "title": "El comercio exterior ecuatoriano sigue apoyado en el crudo en un año de tensiones logísticas",
       "source": "Infobae",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN1VjTGtzazYycDdjYU9uZngzWDV4Ti10ZW1NQWJpMmZkVmUzekRQdzBsYlQxblVmT3VCTFdqRFdVNk1uM3VKMkktYWViZjVSYm04LXl4bjZERTVJOVBLWWFJM3hQaG1uaEdRejJLZ1BMZlFpcFBMbkRtRDMyVGF1elB2dGFTdC11Si1hUDEzdUFnQlF0RTk5M2xKRjJCM0hLT3pja0w1R0ZzRGFUTmlzT3RuTWotQWQwcUR3bjhOOFVSOW9UenNzNldLODJ5U2N00gHrAUFVX3lxTE5pbE5uTnJGdFBsVkJVNllaRGRLZkpzQ2lzczE3aThyV3M4aWNkZmRJMDZYcFZmZWVwZXNlbFFxVzJTcHFJZTZHTXU4b0Vyb1lOcUk3d0FyREpoeFFEUDE3NmNSekQ3OWIwbk5NalZhNFVfWHJ6QjFMV2FsUmh3aHU4V1NpYldtZzdqS0xVV2VOdUN1LXJ5NE5yZUFSei13VDBwOWI2Z2hhOHB0cmVWTG9MWXVtNjJPUW9lYlZXdU1YODJpXzB2VE1CeHVTaWZrTnJSYlMzWkpmaC1IUWl3NTRwZEFaWHdPdTNJbEE?oc=5",
@@ -1549,6 +1525,14 @@
           "dir": 1
         }
       ]
+    },
+    {
+      "title": "Ecuador alcanzó $7.004 millones por exportaciones petroleras entre enero y octubre de 2026",
+      "source": "El Telégrafo (por eliminar)",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbWRyRGdBU2MxSHZtaExiVDZnZlRjZG5LWDZRSGF1N3ZnNWhKcUhycC03dzFvRkk2U2NvVjVlSG1SV3ZsMUx3NDE0WXdsZDNWd3MwMVlEUXowYmVoTnNsdWF0NGlWNkVobGN5WFNaVFpmS2s5b1o4MHA2NDBlYjE1ZWFKTE10aktJV2Z4dEZYd21VbTg3WmFqY01CSlM4RmhBbUQ0QmdScmhSM3lEbFo4Q2pPQWdabGxGOTRvYTVxLWhUelQ4OUZ4dDhHb0FiZ1NiMC0yOHFBYlU1RXNVa2kxeQ?oc=5",
+      "ts": 1795593600000,
+      "sentiment": 0.0,
+      "tags": []
     },
     {
       "title": "Exportaciones petroleras de Ecuador generan USD 7.004 millones en 10 meses de 2026",

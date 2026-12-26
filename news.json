@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T20:22:07.229187+00:00",
+  "updated": "2026-12-26T23:48:45.712264+00:00",
   "categories": [
     {
       "key": "tech",
@@ -15,13 +15,13 @@
             {
               "sym": "SMH",
               "name": "ETF Semiconductores",
-              "pct": 1.0,
+              "pct": 0.8,
               "dir": 1
             },
             {
               "sym": "AAPL",
               "name": "Apple",
-              "pct": 0.8,
+              "pct": 0.7,
               "dir": 1
             }
           ],
@@ -37,7 +37,7 @@
             {
               "sym": "NVDA",
               "name": "NVIDIA",
-              "pct": 1.8,
+              "pct": 1.5,
               "dir": 1
             }
           ],
@@ -177,7 +177,7 @@
             {
               "sym": "AAPL",
               "name": "Apple",
-              "pct": -1.4,
+              "pct": -1.1,
               "dir": -1
             }
           ],
@@ -189,6 +189,38 @@
       "key": "semis",
       "label": "Semiconductores / IA",
       "items": [
+        {
+          "title": "El despertar de la Inteligencia Artificial, anticipo de tapa de NOTICIAS",
+          "source": "Revista Noticias",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNakJfSnNJbGdpZjdMa0JWLXVFUVMtS1JmTFBMeGlGTW1fU0lxUi00dUNFdGNxSE51dUl4UUJ3VXVlZEJfeTZKNS14Q3Z0SExaTklueUhoLTdTLW9qSk5TWG0ycU9qX0F2aHBDaGVyYjYteDBvdzRiOE4xeUdKdVpZdWdRNmxNbzFlZVFiVnpndDBLcGdxSXRlRVBqLW5VZW5UYTZGcFBKaFpNWUp2OEIydjRGMjFvRDZxcTdma25seEE?oc=5",
+          "ts": 1798321996000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "SMH",
+              "name": "ETF Semiconductores",
+              "pct": 1.0,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "Compras de fin de año: inteligencia artificial y WhatsApp transforman el consumo en México",
+          "source": "Sociedad Noticias",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZEhCVk0wdXNyR1dEbXRxdXp2N1dXNk5BZXpRZlEwX2UxTlpsdXQyeU9McDNGMnVucVV0cmZXc1N1VW9UZXhLQmpYMjlfS002ZjhfeFdWeEpBUi1GV08tQkt2eU1GX2ZwREFvck5CWkNvRDFocDBMR0c4NE5JN2d6aTA2Wl9PNFlQSkpNMUU3QjlvUjVldHBaeVpyUVVtTGgwVGd6R20xc0pPRkw5bnU3T2Jqdlc4bkhBd0lhWGdFOUM1aFRNZmJEbGhFZw?oc=5",
+          "ts": 1798320600000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "META",
+              "name": "Meta",
+              "pct": 1.2,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
         {
           "title": "Marc Vidal, analista económico, sobre el siguiente paso de la inteligencia artificial: \"Van a querer nacionalizarla\"",
           "source": "20 Minutos",
@@ -207,7 +239,7 @@
         },
         {
           "title": "La inteligencia artificial acelera el descubrimiento de vulnerabilidades: Apple y Android disparan sus actualizaciones de seguridad",
-          "source": "somoslibres.org",
+          "source": "Somos Libres",
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUU9lc3FQTGdrRXRvMFRFRVJjd3JhLW9fX2hJU1NTRkUyYUtLaTVHQkxqS0I3WXNzZE9UUFYybk1mUzRURWhPNXdKUXFDMGp0a0ttWWtZcXYzcTNvbEFldHBCZmVuX2NRdEV1ajA0S21mN0ZDN0dlbjNvYUtaTEFtcEhwaUYyRW1jSXY3eXhBMVBpZmQweGliMWFkalZPeDR0RGY0a1BtYzJaN1Bqb1Yxb1g3RC1Jc04tRDhtaXFPMVhJY1AxY0dYaE1DcVhmanA2ZlZJ?oc=5",
           "ts": 1798297588000,
           "sentiment": 0.0,
@@ -215,7 +247,7 @@
             {
               "sym": "AAPL",
               "name": "Apple",
-              "pct": 0.8,
+              "pct": 0.7,
               "dir": 1
             }
           ],
@@ -231,7 +263,7 @@
             {
               "sym": "SMH",
               "name": "ETF Semiconductores",
-              "pct": 1.0,
+              "pct": 0.8,
               "dir": 1
             }
           ],
@@ -270,28 +302,6 @@
               "sym": "NVDA",
               "name": "NVIDIA",
               "pct": 1.5,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "Google desafía el dominio de Nvidia en los chips de IA: Dan Ives anticipa una nueva oportunidad para Alphabet",
-          "source": "Benzinga España",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdG1kOHBEZC1WcWRSbENSeEVScG4yZktYemhfdVZGMWJSOWZGR1RUT0NEVlZqaVYwblBhWHhENnNkU0pLX3JLeWxYMkJpOWlrdkc4Y2wwNkJyZVJJZ3AwalJCTnNzRGNKUThQTklTM0xia05MdHZDR1EyYVlpRG5MYTBaR09VeVZlMnZDVGljTHpVOW1lYTNvblhqNDhqd1dmbWhRZ3dQVQ?oc=5",
-          "ts": 1798216075000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "NVDA",
-              "name": "NVIDIA",
-              "pct": 1.3,
-              "dir": 1
-            },
-            {
-              "sym": "GOOGL",
-              "name": "Alphabet",
-              "pct": 0.7,
               "dir": 1
             }
           ],
@@ -1346,8 +1356,8 @@
     {
       "sym": "NVDA",
       "name": "NVIDIA",
-      "net": 8.6,
-      "n": 6
+      "net": 7.0,
+      "n": 5
     },
     {
       "sym": "WTI",
@@ -1358,8 +1368,8 @@
     {
       "sym": "SMH",
       "name": "ETF Semiconductores",
-      "net": 5.0,
-      "n": 6
+      "net": 5.6,
+      "n": 7
     },
     {
       "sym": "SPY",
@@ -1386,16 +1396,16 @@
       "n": 17
     },
     {
-      "sym": "AAPL",
-      "name": "Apple",
-      "net": 1.6,
-      "n": 5
+      "sym": "META",
+      "name": "Meta",
+      "net": 2.2,
+      "n": 2
     },
     {
-      "sym": "GOOGL",
-      "name": "Alphabet",
-      "net": 1.2,
-      "n": 2
+      "sym": "AAPL",
+      "name": "Apple",
+      "net": 1.7,
+      "n": 5
     },
     {
       "sym": "AVGO",
@@ -1404,9 +1414,9 @@
       "n": 1
     },
     {
-      "sym": "META",
-      "name": "Meta",
-      "net": 1.0,
+      "sym": "GOOGL",
+      "name": "Alphabet",
+      "net": 0.5,
       "n": 1
     }
   ],

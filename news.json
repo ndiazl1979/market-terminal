@@ -1,10 +1,26 @@
 {
-  "updated": "2027-01-02T01:48:35.342808+00:00",
+  "updated": "2027-01-02T08:34:11.154761+00:00",
   "categories": [
     {
       "key": "tech",
       "label": "Big 7 / Tecnología",
       "items": [
+        {
+          "title": "Acciones de Nvidia hoy: ceden un 0,00% hasta 134,85 dólares",
+          "source": "The Officer",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObDY2cURPdDZTZi1aeWlnV0cwVEtEMGVRNmRzcmJCU2kzZHRrTklwZnAtbUN1NlVxUEpJSWVmM3Z0NmljbXNwNUtxTnk1aGpwcmxqQVNBM2tOTU9ydEM1aHkxXzdJdF9kdTJYV3RUUE05MDdhZXdRd3JaSTJEWkNzOXNUR2k?oc=5",
+          "ts": 1798855200000,
+          "sentiment": -0.5,
+          "tickers": [
+            {
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": -3.1,
+              "dir": -1
+            }
+          ],
+          "category": "tech"
+        },
         {
           "title": "Acciones de Amazon hoy: avanzan un 0,00% hasta 270,02 dólares",
           "source": "The Officer",
@@ -15,23 +31,7 @@
             {
               "sym": "AMZN",
               "name": "Amazon",
-              "pct": 2.0,
-              "dir": 1
-            }
-          ],
-          "category": "tech"
-        },
-        {
-          "title": "Acciones de Tesla, hoy: avanzan un 0,00% hasta 389,99 dólares",
-          "source": "The Officer",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNEZ0R25fOWg0RC05aWNKb3V0ajU3VERDbk8tN3IzUzFFYmRESHE0MncxMnVoV1ZrT0tRVTVhTC1hbGFqNmwyZmhFOTVEdFJvTGE1UEZnYnhkeGZYVjRkSWstY25qa3lDX3lPMkgtWW1ZYnRkTjJzalhkdmtEaTlkd2dmVVQ3QQ?oc=5",
-          "ts": 1798841769000,
-          "sentiment": 0.5,
-          "tickers": [
-            {
-              "sym": "TSLA",
-              "name": "Tesla",
-              "pct": 3.8,
+              "pct": 1.7,
               "dir": 1
             }
           ],
@@ -47,7 +47,7 @@
             {
               "sym": "AAPL",
               "name": "Apple",
-              "pct": 1.6,
+              "pct": 1.4,
               "dir": 1
             }
           ],
@@ -63,7 +63,7 @@
             {
               "sym": "TSLA",
               "name": "Tesla",
-              "pct": 1.9,
+              "pct": 1.6,
               "dir": 1
             }
           ],
@@ -184,6 +184,82 @@
       "label": "Semiconductores / IA",
       "items": [
         {
+          "title": "Estados Unidos restringe el acceso de China a los chips de IA tras el escándalo de Nvidia",
+          "source": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWHNlZ2lkem1EanZLMmVHM3Z2TzRQVWkyMWJRSU1hTjVyRW5XT3BocHo2WlpLdkF3d01CT294SllIRDVPY3h1UmVIZmlTb1otdEZGYXZlYU9WRXpxNE5qaDY4MHhScUhtZXVtMkh2MW8xb3NnQVBjNHcwOGsyN2NjampIaEw1TFVZajZYU0VRUmdsQXgy?oc=5",
+          "ts": 1798874520000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": 1.8,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "Apple vuelve a ser la empresa más valiosa del mundo y Nvidia cae al cuarto puesto",
+          "source": "EL PAÍS",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcU9hbzJzLWNhbFpWRU1ISjJOUzlzUEtKd3hfNnZXQ0JaVmpjUkpMOG5hVXRSdFBORHFsU3dlb1BZREhmV3c4a29uazl6VTJ3SE1XM0Y1bm9lVXgzS25Ta2taaXN3RV9icHV0b21sTEdMSXl3WExPbEcwdzVCQUVzRFdJZTBQbXZUVWpsLWZsZU1xY3NJOW0wWEhIUEIxV3dqZ196aEtvczV1ZUp2Q1luM1duZnhZa01MZDk3UTdYVnU?oc=5",
+          "ts": 1798869300000,
+          "sentiment": -0.5,
+          "tickers": [
+            {
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": -3.6,
+              "dir": -1
+            },
+            {
+              "sym": "AAPL",
+              "name": "Apple",
+              "pct": -1.6,
+              "dir": -1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "Las 100 mayores empresas del mundo: la caída de Nvidia devuelve a Apple a lo más alto",
+          "source": "EL PAÍS",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2ZnRUpUZ1JjMXBSRTVENHlMU1NkeEg5QVRCczh2cWItLUlBZnRraXprTjI4Q01jd09qQmw0NzlDWGtVT0JYdl9VWnJYd25tU1diRTFEMURTb0hnc0xPUGNZbkZMUkJ3Qjl4WlBIeDZFYlYyUktkT3RtWlVPeUtKWnZuNTNzSlluS1UwN2VRZ01JYnNwOWRSM1BkeUxCdjcwREJZRVlPMklPZWJUVkFhMDFTTFgyTFFJZjJOQXdZbXBHSUJabV9j0gHbAUFVX3lxTE1IZDJvNjJvM2t1VDFQRUhESURLS3FtUzQ2OWh4ZzU2bDJYekdsTFZHb0daYVRXWFphWHRuUHdoT0h0RzFSR0hVUGh1WGVmaUR3UUZJQXBEQl9kZ2d1eERnRUNIQmJqY2JFRXJrUjNEeG9Mb2U4VnJFdnRDNVJENFRLMS1mUjF6bVV4RDY3NDhoenJ3dUU1X1dCc1kzZkRiSHlIbHZaZ0QxT2FydnV4SFlaU1ZyMmJfNjJtSmgxMEZCUmVYbVIxekVlQ3hJTnUxaG9YbzNIN09nVzZBWQ?oc=5",
+          "ts": 1798865100000,
+          "sentiment": -0.5,
+          "tickers": [
+            {
+              "sym": "NVDA",
+              "name": "NVIDIA",
+              "pct": -3.6,
+              "dir": -1
+            },
+            {
+              "sym": "AAPL",
+              "name": "Apple",
+              "pct": -1.6,
+              "dir": -1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "Inteligencia artificial podría transformar 834 millones de empleos en el mundo",
+          "source": "Univision",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM05ZMXczY2tqWmQ3YTBPYWhObVNENEU5c3dCa2p0X3RmV1FXRWpKeTFhUmhPc01pMkYtS0VNdnFEbF9DbWZvYW1IRnM0b19NZXFaOU5ua1RiWDBFUTJrUmFJcTdNYkNTZ3QtdXhUUzdMRm1mdGU3bUJ6ZS0zU3ItaFF2R1V0NV9GaTY2X09YZ3hSWjMtUEFKVGp2LUFiM0o3OTJLdXJDV1d4RWlFWXBvUHN1QmFycHVJU2lZ?oc=5",
+          "ts": 1798853700000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "SMH",
+              "name": "ETF Semiconductores",
+              "pct": 0.8,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
           "title": "Nvidia se enfrenta a la presión de mantener su posición en la industria de la inteligencia artificial.",
           "source": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1VicVNhdXAtQTFiQ1hKV3FDYVh5MUtDaVBVaEJ1dTNfNEw0a3BUUjcxVnVrWEUtMFhBR1M3OGJoTEMzdC1UemhqQ2RqVGVfcVNBSUNBRnloMVNFNE02RkdOUmstSFBUWUI5NXFGeFYwTTlhTnVjLVVHc05uaGNLQnMxMWxTRjN2bUZVbEViRHFpUE10?oc=5",
@@ -193,57 +269,7 @@
             {
               "sym": "NVDA",
               "name": "NVIDIA",
-              "pct": 1.8,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "Meta alquila TPU de Google: ¿cuántos pedidos de NVIDIA reemplazó?",
-          "source": "WEEX",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVzI0c1l5TVNpUXdScDV5S3VLajNvbDBJaUhobnB1c0pSTjhXdFhPM0phbFE3WlM3WjlfcUczWHh2OHNBbVdkbGFUTU1YT2RocFBHNGN4SjlTckpiTmZkV0JjMTI1N2NYTEQweVdjYWlId0xsUExKUTFqNEhVcnlhRDIxejNmRFhhbGs3LWhnS2RLQkhhbjdzMU02bEoyLVRsMGJUdnVQUnN3N3JHZDFEdFc5c1pMOUxqVC05VEVLa2Uyb0YzYzJBSA?oc=5",
-          "ts": 1798847620000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "NVDA",
-              "name": "NVIDIA",
-              "pct": 1.8,
-              "dir": 1
-            },
-            {
-              "sym": "META",
-              "name": "Meta",
-              "pct": 1.2,
-              "dir": 1
-            },
-            {
-              "sym": "GOOGL",
-              "name": "Alphabet",
-              "pct": 0.9,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "OpenAI, Google And Meta Are Now On A 72-Hour Clock. New York's AI Safety Law Has Just Taken Effect.",
-          "source": "International Business Times",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSThpdXJTY2NjdXJXTFBKaUZmSUd0LS1Yd3dFSDZLM3lEcmxCaDBteDhQbU5YVVA2SjN2aVlHTmJYWTVISkR6VkxGNHZQclpFWDlkZ09YemlNcURaWjJ2SmJHZVQ3RVhGX283ZmtOeVktN09WU3hta1dPLV9BQ181bA?oc=5",
-          "ts": 1798844836000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "META",
-              "name": "Meta",
-              "pct": 1.2,
-              "dir": 1
-            },
-            {
-              "sym": "GOOGL",
-              "name": "Alphabet",
-              "pct": 0.9,
+              "pct": 1.5,
               "dir": 1
             }
           ],
@@ -259,39 +285,7 @@
             {
               "sym": "META",
               "name": "Meta",
-              "pct": 1.2,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "Robots de Tesla y Elon Musk jugaron fútbol solos: video del partido y los goles",
-          "source": "Minuto60",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTRKdUZEMHFXMm9NVDVjcmVSeVR1eUFBVWpJemdyaFAzUHFDWE1EamU0akVVNGRqcE5yc1IzSGZXNXdUQzRpQXBvRDdvU1VMeTQzQkRXOWsxYnNiNkNTUUtKTUxNME9RejRQODF0NXpLQ1daNmNLbTZzUS1CWmZSbzFta2V6MGRaV3gxN0oyRElJTHlFQjdnRg?oc=5",
-          "ts": 1798831954000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "TSLA",
-              "name": "Tesla",
-              "pct": 1.6,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "Loterías, Mundial de fútbol e inteligencia artificial: lo que buscaron los dominicanos en Google en 2026",
-          "source": "atardecer.com.do",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43OFpqdkg0eDNzUVV3b2EyREtOLVM4c1JuS2xSRzNLTVM0cS1PYVFuM0xVbHJhT0lXcWZXelFMRkstaTh6eWR4Qm5fSmt5MFhtaU1fZTYyeW5IQ2prZV9ZRUVtY1FUV2ZzTUxmRXNxdC1FVEVHRTNV?oc=5",
-          "ts": 1798830761000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "GOOGL",
-              "name": "Alphabet",
-              "pct": 0.8,
+              "pct": 1.0,
               "dir": 1
             }
           ],
@@ -320,38 +314,6 @@
           "category": "semis"
         },
         {
-          "title": "El mercado financiero global mira con preocupación las guerras, la inteligencia artificial y los ciberataques",
-          "source": "Ambito",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMGZpOTdXVjd5RWlpaTBWWnBOSWFiZDkzLXZiWC0xUnZYWjlnRVdkMGJ5cmEtMW04MTFlb21USjFONENWaEoxS0Fpc05Qd1FvVGRya2ZJYmpyVDJ2MkU0SzVUX25UQ0R5WkhhX0Q5WmxnUkh5eGdmaXR0Zm9CM3lhWnBuTjhQX1ExZDM2RmZQa3RIS1NveFlJOTR3a3hFX2NPZUZoVWxEWFlFNmVmRUNrWjJEaTgwTnYwQktKbDdSWDNsdW1iOGlodDB5by03T1RqQ19jQzg0OTM5SV93MWp5ejV2c3BQVVR20gHuAUFVX3lxTFBFWDlXVzdoNmZFVTYxbTdEbFQ1ZkpPYzk3dS1qdlRka29SVDJzOGNNRW1Bc1VKeXRFREdnUlM3REtrTHlUekZ1em80ODZvNWtNTFpwc3I2cmdUSHpRUTc4b3BBT1ZnOHM0dnFrWjVVSVlITjlVa3hxVXVQTVZaU1cwanRqZGxITE05RGZmNWcyTUhJSFgwUjhncmMxVFRfUlEzakM0OHloRGgzSTVFTF9ldjItT01reGRsa1Zmc25kY19rcFNMNm0wb18zbTVDU0lfSlF0XzJXRFh2cUJUVVk0Ml9uMzRMRFRfT0ZjWnc?oc=5",
-          "ts": 1798827076000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "SMH",
-              "name": "ETF Semiconductores",
-              "pct": 0.8,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
-          "title": "Elon Musk quiere que aprendas inteligencia artificial: lanza Grok University con cursos gratuitos",
-          "source": "Howl.Link",
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1xZ3haaXlHbGxWYTF3RG9jcDBxU1hZaXVROEd2NlpOU3FTRl9YRFFETEh0VjZ2bkFHcHlz?oc=5",
-          "ts": 1798824011000,
-          "sentiment": 0.0,
-          "tickers": [
-            {
-              "sym": "TSLA",
-              "name": "Tesla",
-              "pct": 1.6,
-              "dir": 1
-            }
-          ],
-          "category": "semis"
-        },
-        {
           "title": "Google confirma el robo de dos de sus modelos de inteligencia artificial",
           "source": "Oronoticias Puebla",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ3U3emNQby1sNEh3eWJLZFdUeldCQVBKLU1UcUd2YTc4WHNxMUpUUDlJZHI1bUxhWW5INUgxa21ZUG9Jcm9LMXVtUlVCb01WZE5Ob1BWYzljWEcwU3VfZjNhSjZ1cVdsaGlFZGNTamc1dGxra3VXc2FCUWpjQkkxWTJaNkxyVW01ZTdoUW1STzZja01rZm5ydm9TeDgxeVVWLXhtZXJB0gGrAUFVX3lxTE1UN3NaSzFwb0VuNGkxSGQ4Ul9iQkMyclNxV2xlZVp2c0VlRFY3YTVQM1ZySHFHSnBZTmpGUF85ZmNuUHh1REg1M0l6dlJJLV9SQV9BdkVVRVhOUTYybFhZa2xYZVpET2VLTldUZTZNNjZiRGgwc3RhcE9ZOWRKSFEtRkQ5dTdMdGg4Z01KajFPYmE1ZjNOcXREeXd6WmQtUVRYZTBFQzF2anNjMA?oc=5",
@@ -361,6 +323,38 @@
             {
               "sym": "GOOGL",
               "name": "Alphabet",
+              "pct": 0.8,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "OpenAI, Meta y Anthropic contratan auditores externos para revisar la seguridad de sus modelos de inteligencia artificial",
+          "source": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOV1ZUVzhaZVhzclpZWHI4VU9JVlB6VXJzbUtHUG5UX2dubDhEaDFRMUVROHJhZ1dZcHVxMTR3alFLZy1KNS1YQURrenZwNEtjV3dSRTZoLXlMbm1DQ3F2Skdwcmk0THpadFE3VWl4cE1TNy13alBDbmZfR2YyMjgxeHNYMThUSUc5VTdaS29XdkxadVdDUlNzNzJxejJUV2U2dXUtdjh1T2s2dUdGbFRmYzI1dG9EQnBxQV9HcHVfeTBSa1dSVHltaXh0WXVnVlVMUEhRVHpVT2IxbjZRNDZqVlhJVHlsWTVvc0ZsT2dKak9zbnVW0gGPAkFVX3lxTE8walRBQ2VFTFlhTldEY3ZhRUluSW1fZ1BWTXBYRXQzNW1mdzhVZm1pQWRmRVBsdVhiRzlodlE2WkxfdEh6akxqR2I1a1NrN2tRUGtXTGhGb0M0MHdOQVZhS1JrQUVGcWZlLW1WT0xVcm9uY3NIeWRMRWNTX2dqd3hTYUZKdzFaMlpHZGF4WG0yQVVmU1RBRElRVS1RVWhuVWUyR1Y1SXB2Z0FNbU1VM0tqekt5aW1wcmVCVi16b3NZSmtZT1JZVVBTWE1TOTZnSjd2WVdqd0RQVmdaTGdwVnhFTDdDOWpDeDE3ZS14VHN6OEMwZEpYdzFJS0hDbW13LUtIR3laNFlVbVE3WkRlSVk?oc=5",
+          "ts": 1798816500000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "META",
+              "name": "Meta",
+              "pct": 1.0,
+              "dir": 1
+            }
+          ],
+          "category": "semis"
+        },
+        {
+          "title": "La inteligencia artificial frente al trabajo invisible de millones de familias",
+          "source": "Gente de Salta",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORV8yMUpvOUJ5dzUtMm1zZkpYTzV3VmVXT0dMVUhYb2x5X0NIZXhVSm1ubHdkNnctUk04MXJubGZWcnQ2UkhRdkNZUHhXQUlQbVplejltQ1pXQlFzdlVXdXdJeUkzdmRrWWE5Wkp1NVc3T29JUWtWZVM1WHFfb0tidW1wRHRXOWJkZHh6Qlc5MjBlczJLWlFnSzVOR3FhdEhIMnJMTjBLTU9OUFh6M3ZjSHN5UFnSAboBQVVfeXFMTUNsUEk4akphUzZvbW9VX0puN1FibldpRXJlV3QzRE1HU1BDTlUzV2dyM2R6Y2Jmc2FlR0FVQi1lUkZpQXp6dzZrdDMxMHc5aVh3TFpEUDZJbWViblA5V1pFaVFVcExiRFBEaGx6RlFLeTNWdGZDa0dkLWMtMm54MjBmc1RHSTY1cnVHVGd6X1QxMDlmQTJXUGV6VU1pX1Fuc2FRR2luczdWVW9aN2ZXbk10SW9HZ0tUejN3?oc=5",
+          "ts": 1798816440000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "SMH",
+              "name": "ETF Semiconductores",
               "pct": 0.8,
               "dir": 1
             }
@@ -555,19 +549,19 @@
             {
               "sym": "WTI",
               "name": "Petróleo WTI",
-              "pct": 1.7,
+              "pct": 1.3,
               "dir": 1
             },
             {
               "sym": "ITA",
               "name": "ETF Defensa/Aeroespacial",
-              "pct": -1.1,
+              "pct": -0.9,
               "dir": -1
             },
             {
               "sym": "SPY",
               "name": "S&P 500",
-              "pct": -0.7,
+              "pct": -0.6,
               "dir": -1
             }
           ],
@@ -739,7 +733,7 @@
             {
               "sym": "WTI",
               "name": "Petróleo WTI",
-              "pct": 0.8,
+              "pct": 0.7,
               "dir": 1
             }
           ],
@@ -755,19 +749,19 @@
             {
               "sym": "WTI",
               "name": "Petróleo WTI",
-              "pct": 1.7,
+              "pct": 1.3,
               "dir": 1
             },
             {
               "sym": "ITA",
               "name": "ETF Defensa/Aeroespacial",
-              "pct": -1.1,
+              "pct": -0.9,
               "dir": -1
             },
             {
               "sym": "SPY",
               "name": "S&P 500",
-              "pct": 0.7,
+              "pct": 0.6,
               "dir": 1
             }
           ],
@@ -801,22 +795,6 @@
               "name": "Petróleo WTI",
               "pct": 1.3,
               "dir": 1
-            }
-          ],
-          "category": "oil"
-        },
-        {
-          "title": "Los precios globales del petróleo bajo presión tras el festivo mientras el crudo WTI vuelve a caer por debajo de los $80",
-          "source": "TradingKey",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSjdYekk4c05pZE5QM0ZEaUZaQk5ZMmlFdHRsSEZ0QlFNMWFsaWRpaE81V3ZjaWpESHlpWndsaEhrRDNJeWU1VlREVGhBMjNBRU0ySW5YQkphaHVNbUE0R1RtRVk1UTlsbXlqRkRER1l4VUVrQ1F0VnNENXIyQW0wdnZ4R0lPeFBnczJEc1BIQy1xczM3TTNsb05BZl9RbjdfZ0xhOHhndlA?oc=5",
-          "ts": 1798422583000,
-          "sentiment": -0.5,
-          "tickers": [
-            {
-              "sym": "WTI",
-              "name": "Petróleo WTI",
-              "pct": -1.3,
-              "dir": -1
             }
           ],
           "category": "oil"
@@ -887,9 +865,25 @@
         },
         {
           "title": "Petróleo cae tras alzas provocadas por los ataques a petroleros en Medio Oriente",
-          "source": "Milenio",
+          "source": "MILENIO",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWktGQ2FBWXRNWkVzMERKaWdsWEtmY3dEdFVzQ2EtbkFRaGNrdnhiMmNudTN2WjJtMmFIdldBREJQY00xakhrYW5DZ0s4NXF3TVJmN3cydWpHbFBlV0NjY2NvLXhDbGw4b3duaHBtdjhZOTVVel9oSnB6OFJqb3ZoLWFDb0UwLUZBZWdpTkhhTy1lbnlUSktkbNIBmAFBVV95cUxQRmU0WHVteC1PcVpEbG0tV25JWWllYXVIdGkwTlNfRjJTRUhDWE5BdjdReW1JTnpCRGZBTkxHRWczb1pRRzF2MWp5NEoxa1JGM2UyUjZxaThnTTlqWV9CQVlMTi1vM3F3Z2tiajZpR3k4TUUwek9weVB3TkpQRnFSX2RzLVBLRk1lMURIdU81NHUwdXJzUVhmNQ?oc=5",
           "ts": 1797580800000,
+          "sentiment": -0.5,
+          "tickers": [
+            {
+              "sym": "WTI",
+              "name": "Petróleo WTI",
+              "pct": -1.3,
+              "dir": -1
+            }
+          ],
+          "category": "oil"
+        },
+        {
+          "title": "Precio del petróleo hoy: Brent a 85,54 $ tras caída sorpresa en reservas de EE.UU.",
+          "source": "FinanceFeeds",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWFhEeEt4aFk1aVJJQWRZa2FHWE0yWW1XNVFpZ01nUC1kcFBwMWxMYUwtUVhIUXVLYlFidWQ3RFdRWDNVWmRHSk5RcXdvLXlfblFKY1JjeFlvVHNGSXVzcnF5QkJWWDR5ZE1uUU1MMm1XOGtWUVFWaTc4TGZvMGtXVTNLdXU?oc=5",
+          "ts": 1797445089000,
           "sentiment": -0.5,
           "tickers": [
             {
@@ -1251,7 +1245,7 @@
         },
         {
           "title": "Wall Street cierra 2026 en positivo en un año marcado por conflicto en Medio Oriente y la IA",
-          "source": "Milenio",
+          "source": "MILENIO",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTkdSOHp0emJfYnVzMjB3VnZMTXIzOW5xbHdUT196ZGFNMWZ5bDFaaVpzSjJlQ3JkcUpnUzM5UkExWmQ5YWxtLTJoQ0hWeWZ5SklHdGRSZUJUdnBlN1RTdHpKRThvbl9yUkdDLW5sdUUyUDZqRjFUbktiUGZ5aEppN05kTk5wU1A1bDkxRGJaRVdPdG910gGUAUFVX3lxTE9WRTBkazJLNEhSNnpCcmNscTRnemtlRzF6aTZmUms3aTBQN1liQzNqU0tsMjlqc3FmUWZsQi1lTEI5c2R2SUpGMml3SEFCblk0R1FGdFdlYUltQU9aWFdISGZneGs0TWhMbUVNMkM3enhWekdrV3ZEYjJZbktXMVZkMHpHTGRmN0J6WERwVVR4eWc4MHY?oc=5",
           "ts": 1798757100000,
           "sentiment": -0.5,
@@ -1310,6 +1304,22 @@
               "sym": "QQQ",
               "name": "Nasdaq 100",
               "pct": 0.9,
+              "dir": 1
+            }
+          ],
+          "category": "macro"
+        },
+        {
+          "title": "Wall Street cierra en rojo, arrastrado por las tecnológicas",
+          "source": "El Informador",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTWhCYlNKWDRZNUFObUF3RS1QUUtDSWlmaEZtSGdvSFFqNVhkcUtMTDRZSDNLd0RLSlJrTXlEODd3eGl1QUY5S3ZOcmtveGhiTGpJRkkzZWpBeXAxS0JJc0ppS2tGQzdOZU92VEZuQkhUOVhUcjMxc0pBTVk0TEtPOFoySmxUTDhnR2FVdXZjSG9VUV9HUXVNUmRyTVVVbzV4a05yMzRyU1lPNDZXOERueENB0gG3AUFVX3lxTE5XLWRBRlJkMkFxWm54cHJmQzByNmx3dU5kQU8xNFlaNDVNNkhUa1JUUjE0UTdFVWpOZnJicURMeU1HWWJvVkRxVlhBY3VVZGNsVTVkaE94dGVLczFuVGhfV2x3dFN0V0xVSDJ1U1hiVnc5cGVXSjB3dVR4MkNld2YtZkg1aW5iRlpkTjdPcmZJblN6dWFrSnNJdC03SjFKOXp3bW5XREZ3YXdhemo5WnRMbzV6TkFNUQ?oc=5",
+          "ts": 1798669494000,
+          "sentiment": 0.0,
+          "tickers": [
+            {
+              "sym": "QQQ",
+              "name": "Nasdaq 100",
+              "pct": 0.4,
               "dir": 1
             }
           ],
@@ -1378,28 +1388,6 @@
             }
           ],
           "category": "macro"
-        },
-        {
-          "title": "Las bolsas mundiales y Wall Street ceden terreno a la espera de las actas de la Reserva Federal",
-          "source": "MarketScreener España",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM1hyVE9sRnlzZzRBczBaS3U5V3ZMTVVna2NkQUZnQXNMTm5ZaEx6X0MwbjE2RTJfNlFFR2xrajY2OWVMTl9CNVZvVURqMFR0WmhTdzBMUFk2RnVKQUJYQ0phTDVMUFB3VWZ5aVdSOHZpRml2bWlJeFRyQ3BBeExObXFiQkVPUm02MjdlUUVLVklKbkhyRzd4X0JUa0VaYUxzR1ZSZkhleUIxbmhUOTdqcXN5MlYwbXhsZGNGeHpjeUZsU1Q5V1ZOcTFVWXl0VTdSamY3UVMtZWFHMWlWQXB4NjJabEJWdw?oc=5",
-          "ts": 1798647199000,
-          "sentiment": -0.5,
-          "tickers": [
-            {
-              "sym": "QQQ",
-              "name": "Nasdaq 100",
-              "pct": -0.7,
-              "dir": -1
-            },
-            {
-              "sym": "SPY",
-              "name": "S&P 500",
-              "pct": -0.6,
-              "dir": -1
-            }
-          ],
-          "category": "macro"
         }
       ]
     }
@@ -1414,50 +1402,26 @@
     {
       "sym": "ITA",
       "name": "ETF Defensa/Aeroespacial",
-      "net": 11.5,
+      "net": 11.9,
       "n": 22
-    },
-    {
-      "sym": "NVDA",
-      "name": "NVIDIA",
-      "net": 9.6,
-      "n": 6
     },
     {
       "sym": "SPY",
       "name": "S&P 500",
-      "net": -5.4,
-      "n": 14
-    },
-    {
-      "sym": "TSLA",
-      "name": "Tesla",
-      "net": 5.0,
-      "n": 15
-    },
-    {
-      "sym": "META",
-      "name": "Meta",
-      "net": 3.6,
-      "n": 3
-    },
-    {
-      "sym": "GOOGL",
-      "name": "Alphabet",
-      "net": 3.4,
-      "n": 4
+      "net": -4.8,
+      "n": 13
     },
     {
       "sym": "SMH",
       "name": "ETF Semiconductores",
-      "net": 2.8,
-      "n": 4
+      "net": 3.6,
+      "n": 5
     },
     {
-      "sym": "AAPL",
-      "name": "Apple",
-      "net": 2.3,
-      "n": 2
+      "sym": "TSLA",
+      "name": "Tesla",
+      "net": -2.3,
+      "n": 12
     },
     {
       "sym": "AVGO",
@@ -1466,22 +1430,46 @@
       "n": 1
     },
     {
+      "sym": "META",
+      "name": "Meta",
+      "net": 2.0,
+      "n": 2
+    },
+    {
       "sym": "AMZN",
       "name": "Amazon",
-      "net": 2.0,
+      "net": 1.7,
       "n": 1
     },
     {
-      "sym": "QQQ",
-      "name": "Nasdaq 100",
-      "net": -1.6,
-      "n": 13
+      "sym": "AAPL",
+      "name": "Apple",
+      "net": -1.1,
+      "n": 4
+    },
+    {
+      "sym": "NVDA",
+      "name": "NVIDIA",
+      "net": -1.0,
+      "n": 9
+    },
+    {
+      "sym": "GOOGL",
+      "name": "Alphabet",
+      "net": 0.8,
+      "n": 1
     },
     {
       "sym": "MSFT",
       "name": "Microsoft",
       "net": 0.7,
       "n": 1
+    },
+    {
+      "sym": "QQQ",
+      "name": "Nasdaq 100",
+      "net": -0.5,
+      "n": 13
     }
   ],
   "ecuador": [
